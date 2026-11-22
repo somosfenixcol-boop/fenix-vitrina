@@ -993,7 +993,44 @@ function mostrarProductosFenix(categoria = null) {
     </article>
   `).join("");
 }
-mostrarProductosFenix();
+
+async function cargarCatalogoFenix() {
+  const contenedor = document.getElementById("productosFenix");
+
+  try {
+    const respuesta = await fetch(
+      "https://fenix-catalogo-api.somosfenix-col.workers.dev/productos"
+    );
+
+    if (!respuesta.ok) {
+      throw new Error("No fue posible consultar el catálogo.");
+    }
+
+    const resultado = await respuesta.json();
+
+    if (!resultado.ok || !Array.isArray(resultado.productos)) {
+      throw new Error("La respuesta del catálogo no es válida.");
+    }
+
+    resultado.productos.forEach(producto => {
+      if (!catalogoFenix.some(p => p.id === producto.id)) {
+        registrarProductoFenix(producto);
+      }
+    });
+
+    mostrarProductosFenix();
+
+  } catch (error) {
+    console.error("Error cargando catálogo FÉNIX:", error);
+
+    if (contenedor) {
+      contenedor.innerHTML =
+        "<p>No fue posible cargar los productos. Intenta más tarde.</p>";
+    }
+  }
+}
+
+cargarCatalogoFenix();
     
     // ABRIR CATEGORÍAS DEL CATÁLOGO FÉNIX
 products.forEach(tarjeta => {
