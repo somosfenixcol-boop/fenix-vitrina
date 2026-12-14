@@ -1,0 +1,3980 @@
+[
+  {
+    "id": "ACONDICIONADOR DE CEBOLLA Y JENGIBRE",
+    "nombre": "Acondicionador De Cebolla Y Jengibre",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/acondicionador-de-cebolla-y-jengibre.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "ANUNCIO DE SHAMPOO CAPILAR LAMINADO",
+    "nombre": "Anuncio De Shampoo Capilar Laminado",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/anuncio-de-shampoo-capilar-laminado.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP001",
+    "nombre": "Perfume Capilar Fantiluna",
+    "marca": "",
+    "precio": 30000,
+    "imagen": "catalogo/imagenes/cap001.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP002",
+    "nombre": "Shampoo leche",
+    "marca": "Click Hair",
+    "precio": 48500,
+    "imagen": "catalogo/imagenes/cap002.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP003",
+    "nombre": "Acondicionador Leche",
+    "marca": "",
+    "precio": 48500,
+    "imagen": "catalogo/imagenes/cap003.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP004",
+    "nombre": "Mascarilla Milagros",
+    "marca": "",
+    "precio": 67000,
+    "imagen": "catalogo/imagenes/cap004.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP005",
+    "nombre": "Acondicionador Milagros",
+    "marca": "",
+    "precio": 63000,
+    "imagen": "catalogo/imagenes/cap005.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP006",
+    "nombre": "Shampoo Milagros",
+    "marca": "",
+    "precio": 60500,
+    "imagen": "catalogo/imagenes/cap006.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP007",
+    "nombre": "Kit Cebolla",
+    "marca": "",
+    "precio": 127500,
+    "imagen": "catalogo/imagenes/cap007.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP008",
+    "nombre": "Kit Ultranutritivo",
+    "marca": "",
+    "precio": 190000,
+    "imagen": "catalogo/imagenes/cap008.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP009",
+    "nombre": "Kit Emergencia",
+    "marca": "",
+    "precio": 200000,
+    "imagen": "catalogo/imagenes/cap009.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP010",
+    "nombre": "Kit Herbal",
+    "marca": "",
+    "precio": 249500,
+    "imagen": "catalogo/imagenes/cap010.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP011",
+    "nombre": "Karseell Rojo",
+    "marca": "",
+    "precio": 71000,
+    "imagen": "catalogo/imagenes/cap011.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP012",
+    "nombre": "Acondicionador Karseell",
+    "marca": "",
+    "precio": 67500,
+    "imagen": "catalogo/imagenes/cap012.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP013",
+    "nombre": "Shampoo Karseell",
+    "marca": "",
+    "precio": 67500,
+    "imagen": "catalogo/imagenes/cap013.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP014",
+    "nombre": "Mascarilla Karseell",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap014.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP015",
+    "nombre": "Aceite Karseell",
+    "marca": "",
+    "precio": 60500,
+    "imagen": "catalogo/imagenes/cap015.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP016",
+    "nombre": "Skala Frutal",
+    "marca": "",
+    "precio": 26000,
+    "imagen": "catalogo/imagenes/cap016.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP017",
+    "nombre": "Gelatina Skala",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap017.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP018",
+    "nombre": "Skala Cremas Tratamientos",
+    "marca": "",
+    "precio": 26000,
+    "imagen": "catalogo/imagenes/cap018.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP019",
+    "nombre": "Tratamiento Pocion Sport",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/cap019.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP020",
+    "nombre": "Oleo Pocion D8",
+    "marca": "",
+    "precio": 48000,
+    "imagen": "catalogo/imagenes/cap020.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP021",
+    "nombre": "Termo Protector Pocion D8",
+    "marca": "",
+    "precio": 49500,
+    "imagen": "catalogo/imagenes/cap021.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP022",
+    "nombre": "Duotonic Pocion",
+    "marca": "",
+    "precio": 57500,
+    "imagen": "catalogo/imagenes/cap022.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP023",
+    "nombre": "Mascarilla Control Caida",
+    "marca": "",
+    "precio": 49000,
+    "imagen": "catalogo/imagenes/cap023.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP024",
+    "nombre": "Tratamiento Control Caida",
+    "marca": "",
+    "precio": 44500,
+    "imagen": "catalogo/imagenes/cap024.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP025",
+    "nombre": "Shampoo Crecimiento Pocion",
+    "marca": "",
+    "precio": 51000,
+    "imagen": "catalogo/imagenes/cap025.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP026",
+    "nombre": "Shampoo Control Grasa",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap026.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP027",
+    "nombre": "Mascarilla Ancestral",
+    "marca": "",
+    "precio": 45500,
+    "imagen": "catalogo/imagenes/cap027.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP028",
+    "nombre": "Tratamiento La Pocion",
+    "marca": "",
+    "precio": 44500,
+    "imagen": "catalogo/imagenes/cap028.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP029",
+    "nombre": "Shampoo Limpieza Profunda",
+    "marca": "",
+    "precio": 44500,
+    "imagen": "catalogo/imagenes/cap029.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP030",
+    "nombre": "Crema Peinar Tongole",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap030.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP031",
+    "nombre": "Shampoo Tongole",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap031.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP032",
+    "nombre": "Tratamiento Tongole",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap032.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP033",
+    "nombre": "Gel Definidor Tongole",
+    "marca": "",
+    "precio": 49000,
+    "imagen": "catalogo/imagenes/cap033.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP034",
+    "nombre": "Mascarilla Tongole",
+    "marca": "",
+    "precio": 44500,
+    "imagen": "catalogo/imagenes/cap034.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP035",
+    "nombre": "Gel Definidor Etniker",
+    "marca": "",
+    "precio": 24500,
+    "imagen": "catalogo/imagenes/cap035.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP036",
+    "nombre": "Tonico Anticaida Anyeluz",
+    "marca": "",
+    "precio": 65500,
+    "imagen": "catalogo/imagenes/cap036.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP037",
+    "nombre": "Repotencializador Romero Anyeluz",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap037.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP038",
+    "nombre": "Termo Protector Blinda Gem Anyeluz",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/cap038.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP039",
+    "nombre": "Terapia Cebolla Anyeluz",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap039.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP040",
+    "nombre": "Bioterapia Romero Anyeluz",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap040.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP041",
+    "nombre": "Coctel Frutal Anyeluz",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/cap041.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP042",
+    "nombre": "Acondicionador Cebolla Anyeluz",
+    "marca": "",
+    "precio": 38000,
+    "imagen": "catalogo/imagenes/cap042.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP043",
+    "nombre": "Acondicionador Argan Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap043.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP044",
+    "nombre": "Acondicionador Romero Anyeluz",
+    "marca": "",
+    "precio": 38000,
+    "imagen": "catalogo/imagenes/cap044.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP045",
+    "nombre": "Shampoo Banano Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap045.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP046",
+    "nombre": "Acondicionador Banano Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap046.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP047",
+    "nombre": "Mascarilla Banano Anyeluz",
+    "marca": "",
+    "precio": 40500,
+    "imagen": "catalogo/imagenes/cap047.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP048",
+    "nombre": "Shampoo Aguacate Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap048.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP049",
+    "nombre": "Shampoo Aloe Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap049.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP050",
+    "nombre": "Shampoo Manzanilla Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap050.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP051",
+    "nombre": "Shampoo Cafe Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap051.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP052",
+    "nombre": "Shampoo Gusano Seda Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap052.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP053",
+    "nombre": "Shampoo Romero Anyeluz",
+    "marca": "",
+    "precio": 41500,
+    "imagen": "catalogo/imagenes/cap053.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP054",
+    "nombre": "Shampoo Anticaspa Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap054.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP055",
+    "nombre": "Shampoo Coctel Frutal Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap055.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP056",
+    "nombre": "Crema Peinar Coco Anyeluz",
+    "marca": "",
+    "precio": 35000,
+    "imagen": "catalogo/imagenes/cap056.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP057",
+    "nombre": "Shampoo Cebolla Anyeluz",
+    "marca": "",
+    "precio": 41500,
+    "imagen": "catalogo/imagenes/cap057.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP058",
+    "nombre": "Tratamiento Nutritivo Anyeluz",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap058.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP059",
+    "nombre": "Locion Capilar Hair Parfum Anyeluz",
+    "marca": "",
+    "precio": 59000,
+    "imagen": "catalogo/imagenes/cap059.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP060",
+    "nombre": "Shampoo Afro Curly Anyeluz",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap060.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP061",
+    "nombre": "Crema Peinar Afro Curly Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap061.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP062",
+    "nombre": "Mascarilla Afro Curly Anyeluz",
+    "marca": "",
+    "precio": 50500,
+    "imagen": "catalogo/imagenes/cap062.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP063",
+    "nombre": "Acondicionador Afro Curly Anyeluz",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap063.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP064",
+    "nombre": "Oleo Capilar Argan Anyeluz",
+    "marca": "",
+    "precio": 66000,
+    "imagen": "catalogo/imagenes/cap064.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP065",
+    "nombre": "Shampoo Aji Ritual Anyeluz",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap065.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP066",
+    "nombre": "Shampoo Cebolla Argan Ritual",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap066.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP067",
+    "nombre": "Termo Protector Mini Origen Botanico",
+    "marca": "",
+    "precio": 19000,
+    "imagen": "catalogo/imagenes/cap067.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP068",
+    "nombre": "Shampoo Romero Ritual",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap068.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP070",
+    "nombre": "Tratamiento Aguacate Ritual",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap070.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP071",
+    "nombre": "Keratina 120Ml Ritual Botanico",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap071.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP072",
+    "nombre": "Keratina 250Ml Ritual Botanico",
+    "marca": "",
+    "precio": 62500,
+    "imagen": "catalogo/imagenes/cap072.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP073",
+    "nombre": "Keratina 1Litro Ritual Botanico",
+    "marca": "",
+    "precio": 159500,
+    "imagen": "catalogo/imagenes/cap073.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP074",
+    "nombre": "Tratamiento Jalea Real Origen Botanico",
+    "marca": "",
+    "precio": 39000,
+    "imagen": "catalogo/imagenes/cap074.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP075",
+    "nombre": "Mascarilla Jalea Real Origen Botanico",
+    "marca": "",
+    "precio": 42000,
+    "imagen": "catalogo/imagenes/cap075.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP076",
+    "nombre": "Shampoo Jalea Real Origen Botanico",
+    "marca": "",
+    "precio": 40000,
+    "imagen": "catalogo/imagenes/cap076.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP077",
+    "nombre": "Termoprotector Ritual Botanico",
+    "marca": "",
+    "precio": 24500,
+    "imagen": "catalogo/imagenes/cap077.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP078",
+    "nombre": "Mantequilla Capilar Ritual Botanico",
+    "marca": "",
+    "precio": 29500,
+    "imagen": "catalogo/imagenes/cap078.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP079",
+    "nombre": "Mascarilla Capilar Ritual Botanico",
+    "marca": "",
+    "precio": 39000,
+    "imagen": "catalogo/imagenes/cap079.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP080",
+    "nombre": "Perfume Capilar Kaba",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap080.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP081",
+    "nombre": "Kit Capilar Mariana Zapata",
+    "marca": "",
+    "precio": 76500,
+    "imagen": "catalogo/imagenes/cap081.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP082",
+    "nombre": "Mascarilla Frutas Mariana Zapata",
+    "marca": "",
+    "precio": 52500,
+    "imagen": "catalogo/imagenes/cap082.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP083",
+    "nombre": "Kit Viajero Mariana Zapata",
+    "marca": "",
+    "precio": 29000,
+    "imagen": "catalogo/imagenes/cap083.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP084",
+    "nombre": "Perfume Capilar Mariana Zapata",
+    "marca": "",
+    "precio": 26000,
+    "imagen": "catalogo/imagenes/cap084.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP085",
+    "nombre": "Shampoo Kids Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap085.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP086",
+    "nombre": "Shampoo Herbal Milagros",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap086.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP087",
+    "nombre": "Acondicionador Romero Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap087.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP088",
+    "nombre": "Shampoo Arroz Milagros",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap088.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP089",
+    "nombre": "Shampoo Magia Capilar Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap089.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP090",
+    "nombre": "Acondicionador Arroz Linaza Milagros",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap090.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP091",
+    "nombre": "Ampolletas Milagros",
+    "marca": "",
+    "precio": 15500,
+    "imagen": "catalogo/imagenes/cap091.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP092",
+    "nombre": "Gotas Capilares Milagros",
+    "marca": "",
+    "precio": 29000,
+    "imagen": "catalogo/imagenes/cap092.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP093",
+    "nombre": "Biorepolarizador Milagros",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/cap093.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP094",
+    "nombre": "Tratamiento Frutas Milagros",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/cap094.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP095",
+    "nombre": "Tratamiento Emergencia Milagros",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/cap095.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP097",
+    "nombre": "Acondicionador Ultranutritivo Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap097.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP098",
+    "nombre": "Cera Antifrizz Milagros",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap098.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP099",
+    "nombre": "Tratamiento Rizos Milagros",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/cap099.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP100",
+    "nombre": "Acondicionador Cebolla Milagros",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap100.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP101",
+    "nombre": "Shampoo Cebolla Milagros",
+    "marca": "",
+    "precio": 44500,
+    "imagen": "catalogo/imagenes/cap101.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP102",
+    "nombre": "Mascarilla Cebolla Milagros",
+    "marca": "",
+    "precio": 43500,
+    "imagen": "catalogo/imagenes/cap102.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP103",
+    "nombre": "Shampoo Ultranutritivo Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap103.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP104",
+    "nombre": "Shampoo Biorepolarizador Milagros",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap104.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP105",
+    "nombre": "Shampoo Exfoliante Milagros",
+    "marca": "",
+    "precio": 38000,
+    "imagen": "catalogo/imagenes/cap105.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP106",
+    "nombre": "Mascarilla Multivitaminica Milagros",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/cap106.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP108",
+    "nombre": "Mascarilla Reparacion Profesional Milagros",
+    "marca": "",
+    "precio": 67000,
+    "imagen": "catalogo/imagenes/cap108.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP109",
+    "nombre": "Termoprotector Milagros",
+    "marca": "",
+    "precio": 39500,
+    "imagen": "catalogo/imagenes/cap109.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP111",
+    "nombre": "Shampoo Anticaspa Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap111.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP114",
+    "nombre": "Perfume Capilar Milagros",
+    "marca": "",
+    "precio": 30500,
+    "imagen": "catalogo/imagenes/cap114.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP115",
+    "nombre": "Suero Revitalizante Milagros",
+    "marca": "",
+    "precio": 42000,
+    "imagen": "catalogo/imagenes/cap115.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP116",
+    "nombre": "Tonico Revitalizante Herbal Milagros",
+    "marca": "",
+    "precio": 53500,
+    "imagen": "catalogo/imagenes/cap116.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP117",
+    "nombre": "Tratamiento Magia Capilar Milagros",
+    "marca": "",
+    "precio": 40500,
+    "imagen": "catalogo/imagenes/cap117.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP118",
+    "nombre": "Shampoo Emergencia Milagros",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap118.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP120",
+    "nombre": "Termoprotector Laminado",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/cap120.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP122",
+    "nombre": "Mascarilla Laminado Maca",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap122.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP123",
+    "nombre": "Crema Alisados Laminado",
+    "marca": "",
+    "precio": 35000,
+    "imagen": "catalogo/imagenes/cap123.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP125",
+    "nombre": "Shampoo Cebolla Jengibre Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap125.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP127",
+    "nombre": "Acondicionador Pilostrong Calendula Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap127.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP129",
+    "nombre": "Shampoo Crecimiento Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap129.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP130",
+    "nombre": "Acondicionador Crecimiento Intensivo Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap130.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP132",
+    "nombre": "Acondicionador Canela Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap132.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP133",
+    "nombre": "Shampoo Amino Banano Pina Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap133.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP134",
+    "nombre": "Acondicionador Amino Banano Pina Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap134.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP135",
+    "nombre": "Shampoo Kids Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap135.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP136",
+    "nombre": "Acondicionador Kids Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap136.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP137",
+    "nombre": "Shampoo Crecimiento Cabello Seco Magic Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap137.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP138",
+    "nombre": "Tratamiento Nocturno Magic Hair",
+    "marca": "",
+    "precio": 46500,
+    "imagen": "catalogo/imagenes/cap138.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP139",
+    "nombre": "Tratamiento Diurno Magic Hair",
+    "marca": "",
+    "precio": 46500,
+    "imagen": "catalogo/imagenes/cap139.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP140",
+    "nombre": "Tratamiento Repolarizador Magic Hair",
+    "marca": "",
+    "precio": 46500,
+    "imagen": "catalogo/imagenes/cap140.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP141",
+    "nombre": "Tratamiento Calendula Magic Hair",
+    "marca": "",
+    "precio": 46500,
+    "imagen": "catalogo/imagenes/cap141.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP142",
+    "nombre": "Perfume Capilar 22 Magic Hair",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/cap142.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP143",
+    "nombre": "Perfume Capilar 11 Magic Hair",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/cap143.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP144",
+    "nombre": "Shampoo Reparador Mango Sense",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap144.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP145",
+    "nombre": "Shampoo Turquesa Sense",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap145.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP147",
+    "nombre": "Shampoo Granate Sense",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap147.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP148",
+    "nombre": "Acondicionador Amatista Sense",
+    "marca": "",
+    "precio": 40500,
+    "imagen": "catalogo/imagenes/cap148.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP149",
+    "nombre": "Shampoo Nanotecnologia Sense",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/cap149.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP150",
+    "nombre": "Tratamiento Nanotecnologia Sense",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/cap150.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP151",
+    "nombre": "Acondicionador Reparador Mangosantal Sense",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap151.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP152",
+    "nombre": "Perfume Dani Click Hair",
+    "marca": "",
+    "precio": 73000,
+    "imagen": "catalogo/imagenes/cap152.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP153",
+    "nombre": "Energizante Capilar Click Hair",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap153.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP154",
+    "nombre": "Shampoo Cabello Graso Click Hair",
+    "marca": "",
+    "precio": 42000,
+    "imagen": "catalogo/imagenes/cap154.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP155",
+    "nombre": "Shampoo Miel Click Hair",
+    "marca": "",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/cap155.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP156",
+    "nombre": "Kit Mini Perfumes X3 Click Hair",
+    "marca": "",
+    "precio": 45000,
+    "imagen": "catalogo/imagenes/cap156.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP157",
+    "nombre": "Acondicionador Miel Click Hair",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap157.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP158",
+    "nombre": "Miel Para El Cabello Click Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap158.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP159",
+    "nombre": "Mascarilla Capilar Miel Click Hair",
+    "marca": "",
+    "precio": 47500,
+    "imagen": "catalogo/imagenes/cap159.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP160",
+    "nombre": "Acondicionador Aji 4 En 1 Click Hair",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap160.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP161",
+    "nombre": "Suero Reconstructor Capilar Click Hair",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap161.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP162",
+    "nombre": "Termoprotector Leche Y Miel Click Hair",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/cap162.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP163",
+    "nombre": "Perfume Capilar Click Hair",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/cap163.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP164",
+    "nombre": "Perfumes Capilares Nueva Coleccion Click Hair",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap164.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP165",
+    "nombre": "Perfumes Capilares Flowers Violeta Candy Click Hair",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap165.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP166",
+    "nombre": "Perfume Capilar Masmelo Click Hair",
+    "marca": "",
+    "precio": 57500,
+    "imagen": "catalogo/imagenes/cap166.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP167",
+    "nombre": "Perfume Capilar Pistacho Click Hair",
+    "marca": "",
+    "precio": 57500,
+    "imagen": "catalogo/imagenes/cap167.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP168",
+    "nombre": "Shampoo Antioxidante Frutas Ole",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap168.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP169",
+    "nombre": "Shampoo Acondicionador Control Frizz Ole",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap169.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP170",
+    "nombre": "Proteina Arroz Aminoacidos Ole",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap170.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP171",
+    "nombre": "Tratamiento Pulpa Coco Ole",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap171.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP176",
+    "nombre": "Mi Dulce Pelo Soy Crespa",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap176.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP177",
+    "nombre": "Mi Dulce Pelo Somos Ninos",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap177.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP178",
+    "nombre": "Mi Dulce Pelo Soy Lisa",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap178.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP179",
+    "nombre": "Hidroleo Frutos Mi Dulce Pelo",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/cap179.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP180",
+    "nombre": "Gelly Fest Fijador Alta Fijacion Ponto",
+    "marca": "",
+    "precio": 29500,
+    "imagen": "catalogo/imagenes/cap180.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP181",
+    "nombre": "Gelly Fest Fijacion Ligera Ponto",
+    "marca": "",
+    "precio": 29500,
+    "imagen": "catalogo/imagenes/cap181.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP182",
+    "nombre": "Gelly Fest Fijacion Media Ponto",
+    "marca": "",
+    "precio": 29500,
+    "imagen": "catalogo/imagenes/cap182.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP183",
+    "nombre": "Baby Hair Gel Ponto",
+    "marca": "",
+    "precio": 22500,
+    "imagen": "catalogo/imagenes/cap183.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP184",
+    "nombre": "Crema Para Peinar Afro Ponto",
+    "marca": "",
+    "precio": 36000,
+    "imagen": "catalogo/imagenes/cap184.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP185",
+    "nombre": "Gel Fluido Ponto",
+    "marca": "",
+    "precio": 47500,
+    "imagen": "catalogo/imagenes/cap185.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP186",
+    "nombre": "Crema Para Peinar Ondulada Crespo Ponto",
+    "marca": "",
+    "precio": 36000,
+    "imagen": "catalogo/imagenes/cap186.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP187",
+    "nombre": "Shampoo Rizos Ponto",
+    "marca": "",
+    "precio": 36000,
+    "imagen": "catalogo/imagenes/cap187.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP188",
+    "nombre": "Tratamientos 3 En 1 Ponto",
+    "marca": "",
+    "precio": 49000,
+    "imagen": "catalogo/imagenes/cap188.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP189",
+    "nombre": "Bomba Antifrizz Grande Ponto",
+    "marca": "",
+    "precio": 29500,
+    "imagen": "catalogo/imagenes/cap189.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP190",
+    "nombre": "Bomba Antifrizz Pequena Ponto",
+    "marca": "",
+    "precio": 19500,
+    "imagen": "catalogo/imagenes/cap190.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP191",
+    "nombre": "Espuma Moldeadora Suspiros Ponto",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/cap191.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP192",
+    "nombre": "Mi Dulce Pelo Soy Ondulada Ponto",
+    "marca": "",
+    "precio": 46000,
+    "imagen": "catalogo/imagenes/cap192.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP194",
+    "nombre": "Shampoo Pro Crecimiento Arroz Menta Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap194.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP195",
+    "nombre": "Shampoo Colageno Menta Hair",
+    "marca": "",
+    "precio": 37500,
+    "imagen": "catalogo/imagenes/cap195.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP196",
+    "nombre": "Shampoo Acido Hialuronico Menta Hair",
+    "marca": "",
+    "precio": 35000,
+    "imagen": "catalogo/imagenes/cap196.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP197",
+    "nombre": "Shampoo Cebolla Fortalecedor Menta Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap197.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP198",
+    "nombre": "Shampoo Anticaspa Menta Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap198.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP200",
+    "nombre": "Gelatina Natural Rizos Menta Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap200.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP201",
+    "nombre": "Shampoo Rizos Chocotella Menta Hair",
+    "marca": "",
+    "precio": 37500,
+    "imagen": "catalogo/imagenes/cap201.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP202",
+    "nombre": "Acondicionador Romero Menta Hair",
+    "marca": "",
+    "precio": 35000,
+    "imagen": "catalogo/imagenes/cap202.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP203",
+    "nombre": "Tratamiento Acondicionador Cebolla Menta Hair",
+    "marca": "",
+    "precio": 35000,
+    "imagen": "catalogo/imagenes/cap203.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP204",
+    "nombre": "Tratamiento Detox Menta Hair",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap204.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP205",
+    "nombre": "Tratamiento Acido Hialuronico Menta Hair",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap205.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP206",
+    "nombre": "Tratamiento Coctel De Frutas Menta Hair",
+    "marca": "",
+    "precio": 40500,
+    "imagen": "catalogo/imagenes/cap206.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP207",
+    "nombre": "Tratamiento Rizos Menta Hair",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap207.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP208",
+    "nombre": "Repolarizador Capilar Menta Hair",
+    "marca": "",
+    "precio": 40500,
+    "imagen": "catalogo/imagenes/cap208.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP209",
+    "nombre": "Tratamiento Acondicionador Aclarante Menta Hair",
+    "marca": "",
+    "precio": 38500,
+    "imagen": "catalogo/imagenes/cap209.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP210",
+    "nombre": "Crema De Peinar Dual Argan Menta Hair",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/cap210.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP211",
+    "nombre": "Shampoo Romero 1000Ml Menta Hair",
+    "marca": "",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/cap211.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP212",
+    "nombre": "Shampoo Aminoacidos Colageno 1000Ml Menta Hair",
+    "marca": "",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/cap212.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP213",
+    "nombre": "Shampoo Fortalecedor Cebolla 1000Ml Menta Hair",
+    "marca": "",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/cap213.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP214",
+    "nombre": "Shampoo Chocotella Rizos Grande Menta Hair",
+    "marca": "",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/cap214.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP215",
+    "nombre": "Shampoo Anticaspa Carbon Grande Menta Hair",
+    "marca": "",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/cap215.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP216",
+    "nombre": "Bombonera Rizos Explosivos Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap216.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP217",
+    "nombre": "Bombonera Miracle Barro Milagroso Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap217.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP218",
+    "nombre": "Bombonera Mayonesa Capilar Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap218.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP219",
+    "nombre": "Bombonera Coctel De Frutas Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap219.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP220",
+    "nombre": "Bombonera Zanahoria Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap220.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP221",
+    "nombre": "Bombonera Coco Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap221.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP222",
+    "nombre": "Bombonera Cebolla Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap222.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP223",
+    "nombre": "Bombonera Repolarizador Menta Hair",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/cap223.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP224",
+    "nombre": "Tonico Capilar Capilmax Menta Hair",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/cap224.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP225",
+    "nombre": "Ampolleta Acido Hialuronico",
+    "marca": "",
+    "precio": 10500,
+    "imagen": "catalogo/imagenes/cap225.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP226",
+    "nombre": "Ampolleta Argan",
+    "marca": "",
+    "precio": 10500,
+    "imagen": "catalogo/imagenes/cap226.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP227",
+    "nombre": "Shampoo Hya Plex Fantiluna",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap227.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP228",
+    "nombre": "Acondicionador Hya Plex Fantiluna",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/cap228.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP229",
+    "nombre": "Proteina Capilar Hya Plex Fantiluna",
+    "marca": "",
+    "precio": 38500,
+    "imagen": "catalogo/imagenes/cap229.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP_CEPILLO_ANTIFRIZZ_FLEXIBLE",
+    "nombre": "Cepillo antifrizz",
+    "marca": "",
+    "precio": 6500,
+    "imagen": "catalogo/imagenes/cap-cepillo-antifrizz-flexible.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP_CERA_CAPILAR_ANTIFRIZZ_IKT_75G",
+    "nombre": "Cera Capilar Antifrizz Ikt 75G",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/cap-cera-capilar-antifrizz-ikt-75g.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP_ESTUCHE_PEQUENO_NASY_60G",
+    "nombre": "Estuche Pequeno Nasy 60G",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/cap-estuche-pequeno-nasy-60g.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP_GEL_FIJADOR_GOT2B_GLUED_35G",
+    "nombre": "Gel Fijador Got2B Glued 35G",
+    "marca": "",
+    "precio": 18500,
+    "imagen": "catalogo/imagenes/cap-gel-fijador-got2b-glued-35g.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP_GORRO_SATIN_DOBLE_FAZ_CON_MONO",
+    "nombre": "Gorro doble faz con moño",
+    "marca": "",
+    "precio": 13000,
+    "imagen": "catalogo/imagenes/cap-gorro-satin-doble-faz-con-mono.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CC112",
+    "nombre": "Cepillo Anti Enredos Milagros",
+    "marca": "",
+    "precio": 27000,
+    "imagen": "catalogo/imagenes/cc112.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "SHAMPOO MAGIC HAIR CON CANELA",
+    "nombre": "Shampoo Magic Hair Con Canela",
+    "marca": "",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/shampoo-magic-hair-con-canela.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "SKALA_450G",
+    "nombre": "Skala 450 g",
+    "marca": "Skala",
+    "precio": 28000,
+    "imagen": "catalogo/imagenes/skala-450g.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "TRATAMIENTO CAPILAR KABA EN NATURALEZA",
+    "nombre": "Tratamiento Capilar Kaba En Naturaleza",
+    "marca": "",
+    "precio": 37500,
+    "imagen": "catalogo/imagenes/tratamiento-capilar-kaba-en-naturaleza.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Capilar"
+  },
+  {
+    "id": "CAP069",
+    "nombre": "Bronceador Zanahoria Origen Botanico",
+    "marca": "",
+    "precio": 39000,
+    "imagen": "catalogo/imagenes/cap069.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "CAP174",
+    "nombre": "Locion Aclaradora Corporal Carotone",
+    "marca": "",
+    "precio": 81000,
+    "imagen": "catalogo/imagenes/cap174.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "CAP193",
+    "nombre": "Desodorante Intimo Summers Eve",
+    "marca": "",
+    "precio": 31000,
+    "imagen": "catalogo/imagenes/cap193.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR001",
+    "nombre": "Exfoliante Corporal Viasy 1L",
+    "marca": "",
+    "precio": 20500,
+    "imagen": "catalogo/imagenes/cor001.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR002",
+    "nombre": "Estuche Grande Splash Crema Valsy 250Ml",
+    "marca": "",
+    "precio": 28500,
+    "imagen": "catalogo/imagenes/cor002.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR003",
+    "nombre": "Crema Corporal Vals 1L",
+    "marca": "",
+    "precio": 16500,
+    "imagen": "catalogo/imagenes/cor003.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR004",
+    "nombre": "Exfoliante Corporal Valsy 120Ml",
+    "marca": "",
+    "precio": 5500,
+    "imagen": "catalogo/imagenes/cor004.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR005",
+    "nombre": "Crema Manos Valsy 250Ml",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/cor005.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR006",
+    "nombre": "Splash Corporal Valsy 250Ml",
+    "marca": "",
+    "precio": 13000,
+    "imagen": "catalogo/imagenes/cor006.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR007",
+    "nombre": "Gel Corporal Aloe Vera Lula",
+    "marca": "",
+    "precio": 24500,
+    "imagen": "catalogo/imagenes/cor007.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR008",
+    "nombre": "Desinfectante Hidratante Manos Atenea 30Ml",
+    "marca": "",
+    "precio": 15500,
+    "imagen": "catalogo/imagenes/cor008.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR009",
+    "nombre": "Mantequilla Corporal Gold Fantiluna",
+    "marca": "",
+    "precio": 23500,
+    "imagen": "catalogo/imagenes/cor009.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR010",
+    "nombre": "Mini Cremas Corporales Fantiluna 120Ml",
+    "marca": "",
+    "precio": 13000,
+    "imagen": "catalogo/imagenes/cor010.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR011",
+    "nombre": "Mantequilla Corporal Fantiluna 220Ml",
+    "marca": "",
+    "precio": 19500,
+    "imagen": "catalogo/imagenes/cor011.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR012",
+    "nombre": "Splash Corporal Fantiluna 250Ml",
+    "marca": "",
+    "precio": 19500,
+    "imagen": "catalogo/imagenes/cor012.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR013",
+    "nombre": "Crema Corporal Fantiluna 280Ml",
+    "marca": "",
+    "precio": 20000,
+    "imagen": "catalogo/imagenes/cor013.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "CORP001",
+    "nombre": "Mantequilla",
+    "marca": "",
+    "precio": 54000,
+    "imagen": "catalogo/imagenes/corp001.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "CORP002",
+    "nombre": "Exfoliante",
+    "marca": "",
+    "precio": 54000,
+    "imagen": "catalogo/imagenes/corp002.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "CORP003",
+    "nombre": "Jabon",
+    "marca": "",
+    "precio": 45000,
+    "imagen": "catalogo/imagenes/corp003.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR_ACEITE_CORPORAL_SOFT_SERVE_TRULY",
+    "nombre": "Aceite Corporal Soft Serve Truly",
+    "marca": "",
+    "precio": 21500,
+    "imagen": "catalogo/imagenes/cor-aceite-corporal-soft-serve-truly.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR_MANTEQUILLA_CORPORAL_GLITTER_DM",
+    "nombre": "Mantequilla corporal glitter",
+    "marca": "D&M",
+    "precio": 19000,
+    "imagen": "catalogo/imagenes/cor-mantequilla-corporal-glitter-dm.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "COR_SERUM_CORPORAL_UNICORN_FRUIT_TRULY_100ML",
+    "nombre": "Serum Corporal Unicorn Fruit Truly 100Ml",
+    "marca": "",
+    "precio": 21500,
+    "imagen": "catalogo/imagenes/cor-serum-corporal-unicorn-fruit-truly-100ml.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Corporal"
+  },
+  {
+    "id": "CAP172",
+    "nombre": "Crema Aclarante Carotone 3 En 1",
+    "marca": "",
+    "precio": 38500,
+    "imagen": "catalogo/imagenes/cap172.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "CAP173",
+    "nombre": "Jabon Aclarante Carotone",
+    "marca": "",
+    "precio": 25000,
+    "imagen": "catalogo/imagenes/cap173.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "CAP175",
+    "nombre": "Crema Aclarante Carotone 3 En 1",
+    "marca": "",
+    "precio": 38500,
+    "imagen": "catalogo/imagenes/cap175.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC001",
+    "nombre": "Suero Facial Acido Hialuronico Lb",
+    "marca": "",
+    "precio": 31500,
+    "imagen": "catalogo/imagenes/fac001.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC001_BRUMA_PENKALOE",
+    "nombre": "Bruma Penkaloe",
+    "marca": "",
+    "precio": 53500,
+    "imagen": "catalogo/imagenes/fac001-bruma-penkaloe.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC002",
+    "nombre": "Tonico Despigmentante Lb",
+    "marca": "",
+    "precio": 30500,
+    "imagen": "catalogo/imagenes/fac002.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC002_GEL_PENKALOE",
+    "nombre": "Gel Penkaloe",
+    "marca": "",
+    "precio": 53500,
+    "imagen": "catalogo/imagenes/fac002-gel-penkaloe.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC003",
+    "nombre": "Jalea Facial Anyeluz",
+    "marca": "",
+    "precio": 44000,
+    "imagen": "catalogo/imagenes/fac003.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC004",
+    "nombre": "Oleo Antiedad Anyeluz",
+    "marca": "",
+    "precio": 66000,
+    "imagen": "catalogo/imagenes/fac004.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC005",
+    "nombre": "Set Rosen Mura Rose Anyeluz",
+    "marca": "",
+    "precio": 102500,
+    "imagen": "catalogo/imagenes/fac005.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC006",
+    "nombre": "Kit Vitamina C Bioaqua",
+    "marca": "",
+    "precio": 41500,
+    "imagen": "catalogo/imagenes/fac006.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC007",
+    "nombre": "Kit Arroz Bioaqua",
+    "marca": "",
+    "precio": 41500,
+    "imagen": "catalogo/imagenes/fac007.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC008",
+    "nombre": "Parches Acne Transparentes X72",
+    "marca": "",
+    "precio": 9000,
+    "imagen": "catalogo/imagenes/fac008.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC009",
+    "nombre": "Parches Ojeras Bioaqua",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/fac009.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC010",
+    "nombre": "Espuma Facial Aloe Vera Bioaqua",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/fac010.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC011",
+    "nombre": "Espuma Facial Durazno Bioaqua",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/fac011.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC012",
+    "nombre": "Mascarillas Faciales Infantiles",
+    "marca": "",
+    "precio": 2500,
+    "imagen": "catalogo/imagenes/fac012.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC013",
+    "nombre": "Tonico Facial Rosas Lula",
+    "marca": "",
+    "precio": 19500,
+    "imagen": "catalogo/imagenes/fac013.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC014",
+    "nombre": "Parches Puntos Negros X8 Lula",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/fac014.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC015",
+    "nombre": "Protector Solar Aqua Waves Atenea",
+    "marca": "",
+    "precio": 49500,
+    "imagen": "catalogo/imagenes/fac015.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC016",
+    "nombre": "Agua Micelar Samy 260Ml",
+    "marca": "",
+    "precio": 16500,
+    "imagen": "catalogo/imagenes/fac016.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC017",
+    "nombre": "Exfoliante Labios Lip Scrub Atenea",
+    "marca": "",
+    "precio": 21500,
+    "imagen": "catalogo/imagenes/fac017.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC019",
+    "nombre": "Gel Limpiador Facial Lula",
+    "marca": "",
+    "precio": 22500,
+    "imagen": "catalogo/imagenes/fac019.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC020",
+    "nombre": "Serum Facial Ceramidas Lula",
+    "marca": "",
+    "precio": 12000,
+    "imagen": "catalogo/imagenes/fac020.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC021",
+    "nombre": "Espuma Limpiadora Arroz Bioaqua",
+    "marca": "",
+    "precio": 11500,
+    "imagen": "catalogo/imagenes/fac021.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC022",
+    "nombre": "Contorno Ojos Arroz Bioaqua",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/fac022.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC023",
+    "nombre": "Crema Hidratante Arroz Bioaqua",
+    "marca": "",
+    "precio": 14500,
+    "imagen": "catalogo/imagenes/fac023.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC024",
+    "nombre": "Jabon Facial Arroz Bioaqua",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/fac024.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC025",
+    "nombre": "Desmaquillante Bifasico Lula",
+    "marca": "",
+    "precio": 28500,
+    "imagen": "catalogo/imagenes/fac025.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC026",
+    "nombre": "Agua Micelar Facial Lula",
+    "marca": "",
+    "precio": 16000,
+    "imagen": "catalogo/imagenes/fac026.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC027",
+    "nombre": "Hidratante Facial Gel Perlas Lula",
+    "marca": "",
+    "precio": 17000,
+    "imagen": "catalogo/imagenes/fac027.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC028",
+    "nombre": "Panitos Desmaquillantes Lula",
+    "marca": "",
+    "precio": 9500,
+    "imagen": "catalogo/imagenes/fac028.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC096",
+    "nombre": "Protector Solar Sin Color Milagros",
+    "marca": "",
+    "precio": 64500,
+    "imagen": "catalogo/imagenes/fac096.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "FAC119",
+    "nombre": "Protector Solar Con Color Milagros",
+    "marca": "",
+    "precio": 64500,
+    "imagen": "catalogo/imagenes/fac119.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "PES110",
+    "nombre": "Suero Pestanas Milagros",
+    "marca": "",
+    "precio": 45000,
+    "imagen": "catalogo/imagenes/pes110.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Facial"
+  },
+  {
+    "id": "HER003",
+    "nombre": "Kit Viajero",
+    "marca": "",
+    "precio": 13000,
+    "imagen": "catalogo/imagenes/her003.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER004",
+    "nombre": "Brocha Para Polvos",
+    "marca": "",
+    "precio": 13500,
+    "imagen": "catalogo/imagenes/her004.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER005",
+    "nombre": "Kit Balacas",
+    "marca": "",
+    "precio": 11500,
+    "imagen": "catalogo/imagenes/her005.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER006",
+    "nombre": "Borla Lemon Beauty",
+    "marca": "",
+    "precio": 3000,
+    "imagen": "catalogo/imagenes/her006.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER007",
+    "nombre": "Juego Brochas X10 Pretty Heart",
+    "marca": "",
+    "precio": 47500,
+    "imagen": "catalogo/imagenes/her007.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER008",
+    "nombre": "Kit Peinillas 4 En 1 Aimeisi",
+    "marca": "",
+    "precio": 34500,
+    "imagen": "catalogo/imagenes/her008.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER009",
+    "nombre": "Cepillo Redondo",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/her009.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER010",
+    "nombre": "Cepillo Antifrizz Metalizado",
+    "marca": "",
+    "precio": 8500,
+    "imagen": "catalogo/imagenes/her010.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER011",
+    "nombre": "Esponja Base Lula Beauty",
+    "marca": "",
+    "precio": 6000,
+    "imagen": "catalogo/imagenes/her011.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER012",
+    "nombre": "Brocha Cejas Atenea Jl11",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/her012.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER013",
+    "nombre": "Borlas X2 Anik Makeup",
+    "marca": "",
+    "precio": 11500,
+    "imagen": "catalogo/imagenes/her013.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER014",
+    "nombre": "Encrespador Pestanas Lula",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/her014.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER015",
+    "nombre": "Brocha Corrector Anik",
+    "marca": "",
+    "precio": 16000,
+    "imagen": "catalogo/imagenes/her015.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER016",
+    "nombre": "Pomos Desmaquillantes Atenea X180",
+    "marca": "",
+    "precio": 21500,
+    "imagen": "catalogo/imagenes/her016.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER017",
+    "nombre": "Cepillo Antifrizz Shulimei",
+    "marca": "",
+    "precio": 9500,
+    "imagen": "catalogo/imagenes/her017.webp",
+    "categoria": "Cuidado capilar",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER018",
+    "nombre": "Set pomos mini maquillaje",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/her018.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER019",
+    "nombre": "Kit Brochas Marshmallow Lula X13",
+    "marca": "",
+    "precio": 71500,
+    "imagen": "catalogo/imagenes/her019.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER020",
+    "nombre": "Kit Brochas Bubblegum Lula X10",
+    "marca": "",
+    "precio": 66000,
+    "imagen": "catalogo/imagenes/her020.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER021",
+    "nombre": "Kit Brochas Lula Negro X10",
+    "marca": "",
+    "precio": 61000,
+    "imagen": "catalogo/imagenes/her021.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER022",
+    "nombre": "Limpiador Brochas Lula",
+    "marca": "",
+    "precio": 22500,
+    "imagen": "catalogo/imagenes/her022.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER023",
+    "nombre": "Brocha Dual Duo Glam Atenea",
+    "marca": "",
+    "precio": 21500,
+    "imagen": "catalogo/imagenes/her023.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER024",
+    "nombre": "Brocha Dual Iluminador Polvo Atenea",
+    "marca": "",
+    "precio": 20500,
+    "imagen": "catalogo/imagenes/her024.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER025",
+    "nombre": "Kit Brochas Viajeras",
+    "marca": "",
+    "precio": 56500,
+    "imagen": "catalogo/imagenes/her025.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER026",
+    "nombre": "Kit Brochas Rosy Lula X8",
+    "marca": "",
+    "precio": 47000,
+    "imagen": "catalogo/imagenes/her026.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER027",
+    "nombre": "Brocha Base Atenea",
+    "marca": "",
+    "precio": 47500,
+    "imagen": "catalogo/imagenes/her027.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER028",
+    "nombre": "Kit Brochas Cookies Lula",
+    "marca": "",
+    "precio": 47500,
+    "imagen": "catalogo/imagenes/her028.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER029",
+    "nombre": "Borlas Polvo Atenea X2",
+    "marca": "",
+    "precio": 7500,
+    "imagen": "catalogo/imagenes/her029.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER030",
+    "nombre": "Brocha Doble Polvo Rubor",
+    "marca": "",
+    "precio": 32500,
+    "imagen": "catalogo/imagenes/her030.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER031",
+    "nombre": "Brocha Polvo Rubor Miss Cosmetics",
+    "marca": "",
+    "precio": 24500,
+    "imagen": "catalogo/imagenes/her031.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER032",
+    "nombre": "Beauty Blender Lula",
+    "marca": "",
+    "precio": 6000,
+    "imagen": "catalogo/imagenes/her032.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "HER033",
+    "nombre": "Brocha base AK2",
+    "marca": "Ani-K",
+    "precio": 19000,
+    "imagen": "catalogo/imagenes/her033.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Herramientas"
+  },
+  {
+    "id": "MAQ001",
+    "nombre": "Kit Brochas Ojos Anik",
+    "marca": "",
+    "precio": 19000,
+    "imagen": "catalogo/imagenes/maq001.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ002",
+    "nombre": "Paleta Sombras X9",
+    "marca": "",
+    "precio": 11000,
+    "imagen": "catalogo/imagenes/maq002.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ003",
+    "nombre": "Paleta Sombras X9 Nude",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/maq003.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ004",
+    "nombre": "Brillo Cereza Llavero",
+    "marca": "",
+    "precio": 15500,
+    "imagen": "catalogo/imagenes/maq004.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ005",
+    "nombre": "Paleta Sombras X4 Corazones",
+    "marca": "",
+    "precio": 10500,
+    "imagen": "catalogo/imagenes/maq005.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ006",
+    "nombre": "Paleta Sombras X15",
+    "marca": "",
+    "precio": 15000,
+    "imagen": "catalogo/imagenes/maq006.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ007",
+    "nombre": "Fijador Naba Extreme Fix 120Ml",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/maq007.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ008",
+    "nombre": "Fijador Naba Extreme Fix 60Ml",
+    "marca": "",
+    "precio": 25000,
+    "imagen": "catalogo/imagenes/maq008.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ009",
+    "nombre": "Brillo Magico Yumbo",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq009.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ010",
+    "nombre": "Brillo Magico Apple Yumbo",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq010.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ011",
+    "nombre": "Tintas Labios Gogo Tint",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq011.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ012",
+    "nombre": "Lapiz Cejas Dark Brown",
+    "marca": "",
+    "precio": 6000,
+    "imagen": "catalogo/imagenes/maq012.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ013",
+    "nombre": "Pestanas We Lash Clusters",
+    "marca": "",
+    "precio": 24500,
+    "imagen": "catalogo/imagenes/maq013.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ014",
+    "nombre": "Rubor Sublime Sunset",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq014.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ015",
+    "nombre": "Rubor Sublime Sundown",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq015.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ016",
+    "nombre": "Rubor Sublime Radiant",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq016.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ017",
+    "nombre": "Contorno Sublime Sahara",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq017.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ018",
+    "nombre": "Iluminador Sublime Lily",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq018.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ019",
+    "nombre": "Iluminador Sublime Petal",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq019.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ020",
+    "nombre": "Iluminador Sublime Gleam Atenea",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq020.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ021",
+    "nombre": "Iluminador Sublime Ivory Atenea",
+    "marca": "",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq021.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ022",
+    "nombre": "Polvo Suelto Rosado Pequeno Atenea",
+    "marca": "",
+    "precio": 29000,
+    "imagen": "catalogo/imagenes/maq022.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ023",
+    "nombre": "Polvo Suelto Grande Atenea",
+    "marca": "",
+    "precio": 56000,
+    "imagen": "catalogo/imagenes/maq023.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ024",
+    "nombre": "Paleta Mocca Lush",
+    "marca": "",
+    "precio": 109000,
+    "imagen": "catalogo/imagenes/maq024.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ026",
+    "nombre": "Paleta Rubor Polvo Crema Atenea",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/maq026.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ027",
+    "nombre": "Lip Balm Peptido Atenea",
+    "marca": "",
+    "precio": 28500,
+    "imagen": "catalogo/imagenes/maq027.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ028",
+    "nombre": "Kit Cejas Crema Polvo Atenea",
+    "marca": "",
+    "precio": 23000,
+    "imagen": "catalogo/imagenes/maq028.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ029",
+    "nombre": "Paleta Todo En Uno Lula",
+    "marca": "",
+    "precio": 27000,
+    "imagen": "catalogo/imagenes/maq029.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ030",
+    "nombre": "Brillo Labial Sublime Atenea",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/maq030.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ031",
+    "nombre": "Lapiz Labios Sublime Atenea",
+    "marca": "",
+    "precio": 15000,
+    "imagen": "catalogo/imagenes/maq031.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ032",
+    "nombre": "Gummy Primer Niacinamida Atenea",
+    "marca": "",
+    "precio": 35500,
+    "imagen": "catalogo/imagenes/maq032.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ033",
+    "nombre": "Serum Blush Anik",
+    "marca": "",
+    "precio": 24000,
+    "imagen": "catalogo/imagenes/maq033.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ034",
+    "nombre": "Lapiz Ojos Atenea 1St Scene",
+    "marca": "",
+    "precio": 22500,
+    "imagen": "catalogo/imagenes/maq034.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ035",
+    "nombre": "Kit Labios Lula",
+    "marca": "",
+    "precio": 17000,
+    "imagen": "catalogo/imagenes/maq035.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ036",
+    "nombre": "Labial Barra Golden Secret Atenea",
+    "marca": "",
+    "precio": 34500,
+    "imagen": "catalogo/imagenes/maq036.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ037",
+    "nombre": "Iluminador Duo Aurora",
+    "marca": "",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/maq037.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ038",
+    "nombre": "Polvo 4 Tonos Lula",
+    "marca": "",
+    "precio": 20500,
+    "imagen": "catalogo/imagenes/maq038.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ039",
+    "nombre": "Gel Fijador Cejas",
+    "marca": "",
+    "precio": 7000,
+    "imagen": "catalogo/imagenes/maq039.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ040",
+    "nombre": "Brillo Magico Rimocoo",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq040.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ041",
+    "nombre": "Brillo 3D Fruit Lip Oil Yumbo",
+    "marca": "",
+    "precio": 6000,
+    "imagen": "catalogo/imagenes/maq041.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ042",
+    "nombre": "Brillo Magico Donas Rimocoo",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq042.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ043",
+    "nombre": "Brillo mágico frutal",
+    "marca": "Rimocoo",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq043.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ044",
+    "nombre": "Sombra Cejas Lula 3 En 1",
+    "marca": "",
+    "precio": 9500,
+    "imagen": "catalogo/imagenes/maq044.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ045",
+    "nombre": "Matte Powder Matificante Atenea",
+    "marca": "",
+    "precio": 37000,
+    "imagen": "catalogo/imagenes/maq045.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ046",
+    "nombre": "Sombra Individual Atenea",
+    "marca": "",
+    "precio": 18500,
+    "imagen": "catalogo/imagenes/maq046.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ047",
+    "nombre": "Lip Balm Coconut Atenea",
+    "marca": "",
+    "precio": 22500,
+    "imagen": "catalogo/imagenes/maq047.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ048",
+    "nombre": "Aceite Labial Llavero Corazones Lula",
+    "marca": "",
+    "precio": 15500,
+    "imagen": "catalogo/imagenes/maq048.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ049",
+    "nombre": "Pestanas Punto A Punto Focus Atenea",
+    "marca": "",
+    "precio": 8000,
+    "imagen": "catalogo/imagenes/maq049.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ050",
+    "nombre": "Pestanas Enteras Focus Atenea",
+    "marca": "",
+    "precio": 8000,
+    "imagen": "catalogo/imagenes/maq050.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ051",
+    "nombre": "Gel Fijador Cejas Atenea",
+    "marca": "",
+    "precio": 22000,
+    "imagen": "catalogo/imagenes/maq051.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ052",
+    "nombre": "Brillo Labial Vitamina E Lula",
+    "marca": "",
+    "precio": 12000,
+    "imagen": "catalogo/imagenes/maq052.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ053",
+    "nombre": "Balsamo Labial Barra Lula",
+    "marca": "",
+    "precio": 10500,
+    "imagen": "catalogo/imagenes/maq053.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ054",
+    "nombre": "Suero Tinta 1St Scene Atenea",
+    "marca": "",
+    "precio": 51000,
+    "imagen": "catalogo/imagenes/maq054.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ055",
+    "nombre": "Balsamo Labial Ph Lula",
+    "marca": "",
+    "precio": 12000,
+    "imagen": "catalogo/imagenes/maq055.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ056",
+    "nombre": "Iluminador Glaseado Lula",
+    "marca": "",
+    "precio": 15000,
+    "imagen": "catalogo/imagenes/maq056.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ057",
+    "nombre": "Rubor Satinado Lula",
+    "marca": "",
+    "precio": 15000,
+    "imagen": "catalogo/imagenes/maq057.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ058",
+    "nombre": "Base Liquida Matte Myk",
+    "marca": "",
+    "precio": 26500,
+    "imagen": "catalogo/imagenes/maq058.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ059",
+    "nombre": "Pestanina Prosa 4 En 1",
+    "marca": "",
+    "precio": 14500,
+    "imagen": "catalogo/imagenes/maq059.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ060",
+    "nombre": "Polvo Suelto Procolores 30G",
+    "marca": "",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/maq060.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ061",
+    "nombre": "Corrector Proconcealer Procolors",
+    "marca": "",
+    "precio": 30000,
+    "imagen": "catalogo/imagenes/maq061.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ062",
+    "nombre": "Polvo Suelto Pequeno Procolors",
+    "marca": "",
+    "precio": 27000,
+    "imagen": "catalogo/imagenes/maq062.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ063",
+    "nombre": "Fijador Extreme Fix Naba 120Ml",
+    "marca": "",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/maq063.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ064",
+    "nombre": "Fijador Extreme Fix Naba 250Ml",
+    "marca": "",
+    "precio": 54500,
+    "imagen": "catalogo/imagenes/maq064.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ065",
+    "nombre": "Primer Siliconado Matte Engol",
+    "marca": "",
+    "precio": 21000,
+    "imagen": "catalogo/imagenes/maq065.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ066",
+    "nombre": "Delineador Plumon 36H",
+    "marca": "",
+    "precio": 4000,
+    "imagen": "catalogo/imagenes/maq066.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ067",
+    "nombre": "Duo Rubor Iluminador Lula",
+    "marca": "",
+    "precio": 17000,
+    "imagen": "catalogo/imagenes/maq067.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ068",
+    "nombre": "Polvo Suelto Translucido Atenea Pequeno",
+    "marca": "",
+    "precio": 29000,
+    "imagen": "catalogo/imagenes/maq068.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ069",
+    "nombre": "Corrector Liquido Lula",
+    "marca": "",
+    "precio": 13500,
+    "imagen": "catalogo/imagenes/maq069.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ070",
+    "nombre": "Base Liquida Mate Lula",
+    "marca": "",
+    "precio": 21500,
+    "imagen": "catalogo/imagenes/maq070.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ071",
+    "nombre": "Polvo Suelto Lula",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/maq071.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ072",
+    "nombre": "Fijador Maquillaje Lula",
+    "marca": "",
+    "precio": 15500,
+    "imagen": "catalogo/imagenes/maq072.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ073",
+    "nombre": "Primer Facial Lula",
+    "marca": "",
+    "precio": 20000,
+    "imagen": "catalogo/imagenes/maq073.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ074",
+    "nombre": "Rubor En Polvo Lula",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/maq074.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ075",
+    "nombre": "Lapiz Delineador Negro Lula",
+    "marca": "",
+    "precio": 9500,
+    "imagen": "catalogo/imagenes/maq075.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ076",
+    "nombre": "Iluminador Compacto Lula",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/maq076.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ077",
+    "nombre": "Base Corrector 2En1 Bonita Anik",
+    "marca": "",
+    "precio": 39000,
+    "imagen": "catalogo/imagenes/maq077.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ078",
+    "nombre": "Polvo Suelto Anik",
+    "marca": "",
+    "precio": 33500,
+    "imagen": "catalogo/imagenes/maq078.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ079",
+    "nombre": "Brillo Bonita",
+    "marca": "Ani-K",
+    "precio": 18000,
+    "imagen": "catalogo/imagenes/maq079.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ080",
+    "nombre": "Delineador plumón",
+    "marca": "Ani-K",
+    "precio": 18000,
+    "imagen": "catalogo/imagenes/maq080.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ081",
+    "nombre": "Pestañina Flash Lash",
+    "marca": "Ani-K",
+    "precio": 21000,
+    "imagen": "catalogo/imagenes/maq081.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ082",
+    "nombre": "Rubor líquido Bonita",
+    "marca": "Ani-K",
+    "precio": 24500,
+    "imagen": "catalogo/imagenes/maq082.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ083",
+    "nombre": "Kit betún de cejas",
+    "marca": "Ani-K",
+    "precio": 18000,
+    "imagen": "catalogo/imagenes/maq083.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ084",
+    "nombre": "Corrector ojeras tonos 1–4",
+    "marca": "Ani-K",
+    "precio": 20000,
+    "imagen": "catalogo/imagenes/maq084.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ085",
+    "nombre": "Pestañina Eternal Lash",
+    "marca": "Ani-K",
+    "precio": 21000,
+    "imagen": "catalogo/imagenes/maq085.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ086",
+    "nombre": "Iluminador crema",
+    "marca": "Ani-K",
+    "precio": 27000,
+    "imagen": "catalogo/imagenes/maq086.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ087",
+    "nombre": "Gel cejas Freeze Babes",
+    "marca": "Ani-K",
+    "precio": 18500,
+    "imagen": "catalogo/imagenes/maq087.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ088",
+    "nombre": "Rubor en polvo",
+    "marca": "Ani-K",
+    "precio": 16500,
+    "imagen": "catalogo/imagenes/maq088.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ089",
+    "nombre": "Lápiz cejas",
+    "marca": "Ani-K",
+    "precio": 13500,
+    "imagen": "catalogo/imagenes/maq089.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ090",
+    "nombre": "Base 1st Scene 50 ml",
+    "marca": "Atenea",
+    "precio": 53000,
+    "imagen": "catalogo/imagenes/maq090.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ091",
+    "nombre": "Lip Oil 5 ml",
+    "marca": "Atenea",
+    "precio": 25500,
+    "imagen": "catalogo/imagenes/maq091.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ092",
+    "nombre": "Corrector mini",
+    "marca": "Atenea",
+    "precio": 15000,
+    "imagen": "catalogo/imagenes/maq092.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ093",
+    "nombre": "Paleta Blushed Cheeks x9",
+    "marca": "Atenea",
+    "precio": 81000,
+    "imagen": "catalogo/imagenes/maq093.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ094",
+    "nombre": "Paleta correctores contornos e iluminador",
+    "marca": "Atenea",
+    "precio": 96500,
+    "imagen": "catalogo/imagenes/maq094.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ095",
+    "nombre": "Iluminador barra Sublime",
+    "marca": "Atenea",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq095.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ096",
+    "nombre": "Rubor barra Sublime (tono por verificar)",
+    "marca": "Atenea",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq096.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ097",
+    "nombre": "Rubor barra Sublime Sunbaked",
+    "marca": "Atenea",
+    "precio": 33000,
+    "imagen": "catalogo/imagenes/maq097.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ098",
+    "nombre": "Pestañina Supreme",
+    "marca": "Atenea",
+    "precio": 23500,
+    "imagen": "catalogo/imagenes/maq098.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ099",
+    "nombre": "Base 1st Scene 30 ml",
+    "marca": "Atenea",
+    "precio": 43000,
+    "imagen": "catalogo/imagenes/maq099.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ100",
+    "nombre": "Fijador maquillaje",
+    "marca": "Atenea",
+    "precio": 30500,
+    "imagen": "catalogo/imagenes/maq100.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ101",
+    "nombre": "Rubor barra",
+    "marca": "Atenea",
+    "precio": 34500,
+    "imagen": "catalogo/imagenes/maq101.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ102",
+    "nombre": "Paleta rubor Atemporal",
+    "marca": "Atenea",
+    "precio": 49000,
+    "imagen": "catalogo/imagenes/maq102.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ103",
+    "nombre": "Corrector 1st Scene",
+    "marca": "Atenea",
+    "precio": 36500,
+    "imagen": "catalogo/imagenes/maq103.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ104",
+    "nombre": "Lip Gloss",
+    "marca": "Atenea",
+    "precio": 31500,
+    "imagen": "catalogo/imagenes/maq104.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ105",
+    "nombre": "Iluminador compacto",
+    "marca": "Atenea",
+    "precio": 27500,
+    "imagen": "catalogo/imagenes/maq105.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ106",
+    "nombre": "Iluminador Sublime",
+    "marca": "Atenea",
+    "precio": 29000,
+    "imagen": "catalogo/imagenes/maq106.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ107",
+    "nombre": "Paleta contorno e iluminadores",
+    "marca": "Atenea",
+    "precio": 41000,
+    "imagen": "catalogo/imagenes/maq107.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ108",
+    "nombre": "Contorno barra",
+    "marca": "Atenea",
+    "precio": 34500,
+    "imagen": "catalogo/imagenes/maq108.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ109",
+    "nombre": "Paleta cejas Native",
+    "marca": "Atenea",
+    "precio": 42500,
+    "imagen": "catalogo/imagenes/maq109.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ110",
+    "nombre": "Paleta Hawaii",
+    "marca": "Atenea",
+    "precio": 71500,
+    "imagen": "catalogo/imagenes/maq110.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ111",
+    "nombre": "Paleta Bird",
+    "marca": "Atenea",
+    "precio": 71500,
+    "imagen": "catalogo/imagenes/maq111.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ112",
+    "nombre": "Paleta Classic",
+    "marca": "Atenea",
+    "precio": 89000,
+    "imagen": "catalogo/imagenes/maq112.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ113",
+    "nombre": "Paleta sombras Atemporal",
+    "marca": "Atenea",
+    "precio": 74500,
+    "imagen": "catalogo/imagenes/maq113.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ114",
+    "nombre": "Paleta Marvelous",
+    "marca": "Atenea",
+    "precio": 71500,
+    "imagen": "catalogo/imagenes/maq114.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ115",
+    "nombre": "Paleta Majestic",
+    "marca": "Atenea",
+    "precio": 71500,
+    "imagen": "catalogo/imagenes/maq115.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ116",
+    "nombre": "Paleta rubor x4",
+    "marca": "Atenea",
+    "precio": 33500,
+    "imagen": "catalogo/imagenes/maq116.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ117",
+    "nombre": "Delineador plumón",
+    "marca": "Atenea",
+    "precio": 16500,
+    "imagen": "catalogo/imagenes/maq117.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ118",
+    "nombre": "Tratamiento pestañas",
+    "marca": "Bioaqua",
+    "precio": 7500,
+    "imagen": "catalogo/imagenes/maq118.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ119",
+    "nombre": "Brillo mágico",
+    "marca": "Magic",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq119.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ120",
+    "nombre": "Betún cejas",
+    "marca": "Samy",
+    "precio": 11500,
+    "imagen": "catalogo/imagenes/maq120.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ121",
+    "nombre": "Parches colágeno ojos y labios",
+    "marca": "",
+    "precio": 2000,
+    "imagen": "catalogo/imagenes/maq121.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ122",
+    "nombre": "Hidratante mágico",
+    "marca": "Doy",
+    "precio": 3000,
+    "imagen": "catalogo/imagenes/maq122.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ123",
+    "nombre": "Labial matte barra",
+    "marca": "Hold Morning",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq123.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ124",
+    "nombre": "Lápiz cejas 36H",
+    "marca": "",
+    "precio": 4000,
+    "imagen": "catalogo/imagenes/maq124.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ125",
+    "nombre": "Pestañina 4D",
+    "marca": "Million Pauline",
+    "precio": 8500,
+    "imagen": "catalogo/imagenes/maq125.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ126",
+    "nombre": "Pestañina transparente ácido hialurónico",
+    "marca": "",
+    "precio": 5000,
+    "imagen": "catalogo/imagenes/maq126.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ127",
+    "nombre": "Polvo compacto",
+    "marca": "Samy",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/maq127.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ128",
+    "nombre": "Polvo suelto grande Matte Touch",
+    "marca": "Samy",
+    "precio": 22500,
+    "imagen": "catalogo/imagenes/maq128.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ129",
+    "nombre": "Rubor compacto",
+    "marca": "Samy",
+    "precio": 9500,
+    "imagen": "catalogo/imagenes/maq129.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ130",
+    "nombre": "Tinta labial paleta",
+    "marca": "Magic Your Life",
+    "precio": 4500,
+    "imagen": "catalogo/imagenes/maq130.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "MAQ131",
+    "nombre": "Tinta labial vino",
+    "marca": "Romantic Bear",
+    "precio": 4500,
+    "imagen": "catalogo/imagenes/maq131.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Maquillaje"
+  },
+  {
+    "id": "PER113",
+    "nombre": "Perfume Mini Milagros",
+    "marca": "",
+    "precio": 12500,
+    "imagen": "catalogo/imagenes/per113.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Perfumería"
+  },
+  {
+    "id": "PER_BODY_SPLASH_CORPORAL_DM",
+    "nombre": "Body Splash Corporal Dm",
+    "marca": "",
+    "precio": 19000,
+    "imagen": "catalogo/imagenes/per-body-splash-corporal-dm.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Perfumería"
+  },
+  {
+    "id": "PER_LOCION_INFANTIL_DM",
+    "nombre": "Loción infantil",
+    "marca": "DM",
+    "precio": 7500,
+    "imagen": "catalogo/imagenes/per-locion-infantil-dm.webp",
+    "categoria": "Maquillaje",
+    "subcategoria": "Perfumería"
+  }
+]
