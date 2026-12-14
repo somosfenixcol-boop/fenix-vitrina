@@ -1734,29 +1734,41 @@
   {
     "id": "CAP030",
     "nombre": "Crema Peinar Tongole",
-    "marca": "",
+    "marca": "Tongole",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap030.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Peina tu textura con libertad.",
+    "descripcion": "Crema para peinar Tongole para facilitar el manejo del cabello y acompañar la definición de su textura durante el peinado.",
+    "mensaje": "Tu autenticidad no necesita seguir ningún molde.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ortografía comercial de la marca, composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP031",
     "nombre": "Shampoo Tongole",
-    "marca": "",
+    "marca": "Tongole",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap031.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "La belleza comienza con el cuidado.",
+    "descripcion": "Shampoo Tongole para limpiar el cabello y el cuero cabelludo, preparando la melena para los siguientes pasos de la línea.",
+    "mensaje": "Cada mañana es una oportunidad para elegirte de nuevo.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ortografía comercial de la marca, composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP032",
     "nombre": "Tratamiento Tongole",
-    "marca": "",
+    "marca": "Tongole",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap032.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz espacio para consentir tus hebras.",
+    "descripcion": "Tratamiento capilar Tongole para complementar el lavado con un paso de cuidado dedicado a la melena.",
+    "mensaje": "La constancia también puede ser amable contigo.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ortografía comercial de la marca, composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP039",
@@ -1921,11 +1933,15 @@
   {
     "id": "CAP034",
     "nombre": "Mascarilla Tongole",
-    "marca": "",
+    "marca": "Tongole",
     "precio": 44500,
     "imagen": "catalogo/imagenes/cap034.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un instante de suavidad para ti.",
+    "descripcion": "Mascarilla capilar Tongole para incorporar un tratamiento acondicionador a tu rutina y favorecer el manejo del cabello.",
+    "mensaje": "No necesitas esperar una ocasión especial para regalarte bienestar.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ortografía comercial de la marca, composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP101",
@@ -2259,11 +2275,15 @@
   {
     "id": "CAP033",
     "nombre": "Gel Definidor Tongole",
-    "marca": "",
+    "marca": "Tongole",
     "precio": 49000,
     "imagen": "catalogo/imagenes/cap033.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Define tu estilo, no tus límites.",
+    "descripcion": "Gel definidor Tongole para moldear el cabello y acompañar la definición de ondas y rizos durante el peinado.",
+    "mensaje": "Celebra aquello que te hace diferente sin pedir permiso.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ortografía comercial de la marca, composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP188",
