@@ -1645,11 +1645,15 @@
   {
     "id": "CAP179",
     "nombre": "Hidroleo Frutos Mi Dulce Pelo",
-    "marca": "",
+    "marca": "Mi Dulce Pelo",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap179.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un toque de frescura para tu melena.",
+    "descripcion": "Hidróleo Frutos de Mi Dulce Pelo, una referencia para complementar tu rutina de cuidado capilar con un toque de inspiración frutal.",
+    "mensaje": "Haz de los pequeños momentos una oportunidad para volver a ti.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; tipo exacto de producto, composición, instrucciones, edades de uso y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP030",
@@ -1927,29 +1931,41 @@
   {
     "id": "CAP176",
     "nombre": "Mi Dulce Pelo Soy Crespa",
-    "marca": "",
+    "marca": "Mi Dulce Pelo",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap176.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cada crespo cuenta tu historia.",
+    "descripcion": "Soy Crespa de Mi Dulce Pelo, una referencia pensada para acompañar el cuidado del cabello crespo y celebrar su textura natural.",
+    "mensaje": "No necesitas cambiar tu esencia para descubrir tu belleza.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; tipo exacto de producto, composición, instrucciones, edades de uso y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP177",
     "nombre": "Mi Dulce Pelo Somos Ninos",
-    "marca": "",
+    "marca": "Mi Dulce Pelo",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap177.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Pequeños rituales, grandes sonrisas.",
+    "descripcion": "Somos Niños de Mi Dulce Pelo, una referencia de cuidado capilar infantil para acompañar las rutinas de los más pequeños, siguiendo las indicaciones del envase.",
+    "mensaje": "El cariño también se construye en los pequeños gestos de cada día.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; tipo exacto de producto, composición, instrucciones, edades de uso y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP178",
     "nombre": "Mi Dulce Pelo Soy Lisa",
-    "marca": "",
+    "marca": "Mi Dulce Pelo",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap178.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Deja que tu cabello fluya.",
+    "descripcion": "Soy Lisa de Mi Dulce Pelo, una referencia destinada a complementar la rutina de cuidado del cabello liso.",
+    "mensaje": "Avanza a tu ritmo, sin compararte con el camino de nadie.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; tipo exacto de producto, composición, instrucciones, edades de uso y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP192",
