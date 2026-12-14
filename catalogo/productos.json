@@ -181,11 +181,15 @@
   {
     "id": "CAP092",
     "nombre": "Gotas Capilares Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 29000,
     "imagen": "catalogo/imagenes/cap092.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un pequeño gesto para tus raíces.",
+    "descripcion": "Las Gotas Mágicas de Milagros complementan las rutinas enfocadas en el crecimiento capilar y el cuidado frente a la caída, según la marca.",
+    "mensaje": "Los pequeños esfuerzos también construyen futuros extraordinarios.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP078",
@@ -244,11 +248,15 @@
   {
     "id": "CAP114",
     "nombre": "Perfume Capilar Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 30500,
     "imagen": "catalogo/imagenes/cap114.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz que tu presencia tenga su propia esencia.",
+    "descripcion": "La colección de perfumes capilares y corporales Milagros ofrece perfiles florales, cítricos, frutales y herbales para perfumar el cabello y acompañar tu estilo.",
+    "mensaje": "Tu presencia vale mucho más que cualquier impresión que puedas causar.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "ANUNCIO DE SHAMPOO CAPILAR LAMINADO",
@@ -878,11 +886,15 @@
   {
     "id": "CAP109",
     "nombre": "Termoprotector Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 39500,
     "imagen": "catalogo/imagenes/cap109.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Protege lo que estás construyendo.",
+    "descripcion": "El desenredante termoprotector Milagros acompaña el peinado y ayuda a proteger el cabello durante el uso de herramientas térmicas.",
+    "mensaje": "Poner límites también es una manera de proteger tus sueños.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP076",
@@ -905,11 +917,15 @@
   {
     "id": "CAP117",
     "nombre": "Tratamiento Magia Capilar Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 40500,
     "imagen": "catalogo/imagenes/cap117.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Que nada opaque tu luz.",
+    "descripcion": "Magia Capilar de Milagros es un tratamiento orientado a controlar el frizz y aportar luminosidad al cabello.",
+    "mensaje": "Incluso en los días grises puedes encontrar una razón para agradecer.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP148",
@@ -1035,11 +1051,15 @@
   {
     "id": "CAP115",
     "nombre": "Suero Revitalizante Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 42000,
     "imagen": "catalogo/imagenes/cap115.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una pausa para recuperar la suavidad.",
+    "descripcion": "El sérum revitalizante Milagros complementa el acabado del peinado con un cuidado enfocado en suavidad y control del frizz.",
+    "mensaje": "No tienes que resolver tu vida entera en una sola tarde.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP154",
@@ -1353,20 +1373,28 @@
   {
     "id": "CAP094",
     "nombre": "Tratamiento Frutas Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 44000,
     "imagen": "catalogo/imagenes/cap094.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un ritual inspirado en las frutas.",
+    "descripcion": "El tratamiento frutal Milagros está orientado a hidratar y nutrir el cabello, como complemento de tu rutina de lavado.",
+    "mensaje": "Cultiva aquello que te devuelve la ilusión de vivir.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP095",
     "nombre": "Tratamiento Emergencia Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 44000,
     "imagen": "catalogo/imagenes/cap095.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "El cuidado también es una segunda oportunidad.",
+    "descripcion": "Emergencia Capilar de Milagros es un tratamiento enfocado en la reparación cosmética del cabello y el cuidado de su crecimiento.",
+    "mensaje": "Volver a intentarlo no borra tus avances; demuestra que sigues creyendo en ti.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP099",
@@ -1478,11 +1506,15 @@
   {
     "id": "CAP098",
     "nombre": "Cera Antifrizz Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap098.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Define tu estilo sin perder tu esencia.",
+    "descripcion": "Hair Wax Stick de Milagros es una cera para fijar el peinado y controlar los cabellos rebeldes y el frizz.",
+    "mensaje": "Organiza tus prioridades sin dejar que otros escriban tus sueños.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP176",
@@ -1770,11 +1802,15 @@
   {
     "id": "CAP116",
     "nombre": "Tonico Revitalizante Herbal Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 53500,
     "imagen": "catalogo/imagenes/cap116.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una nueva etapa comienza en tus raíces.",
+    "descripcion": "El tónico Milagro Herbal con romero está destinado a complementar el cuidado capilar enfocado en crecimiento y caída.",
+    "mensaje": "Aunque nadie vea tus raíces, sigue cultivando aquello que te sostiene.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP014",
@@ -1968,11 +2004,15 @@
   {
     "id": "CAP108",
     "nombre": "Mascarilla Reparacion Profesional Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 67000,
     "imagen": "catalogo/imagenes/cap108.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz espacio para una renovación profunda.",
+    "descripcion": "La mascarilla profesional de Milagros está orientada a la hidratación y reconstrucción cosmética del cabello maltratado.",
+    "mensaje": "Reconocer que necesitas cuidado también es un acto de fortaleza.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP012",
@@ -2274,11 +2314,15 @@
   {
     "id": "PER113",
     "nombre": "Perfume Mini Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 12500,
     "imagen": "catalogo/imagenes/per113.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Perfumería"
+    "subcategoria": "Perfumería",
+    "frase": "Una pequeña esencia para grandes momentos.",
+    "descripcion": "Los mini perfumes capilares y corporales Milagros ofrecen fragancias en formato compacto, ideal para llevar contigo.",
+    "mensaje": "Los recuerdos más valiosos no siempre nacen de los planes más grandes.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "PER_BODY_SPLASH_CORPORAL_DM",
