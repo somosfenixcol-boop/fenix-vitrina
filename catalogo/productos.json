@@ -4445,16 +4445,24 @@
     "precio": 2500,
     "imagen": "catalogo/imagenes/fac012.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Pequeños rituales, grandes sonrisas.",
+    "descripcion": "Mascarillas faciales infantiles; confirma edad recomendada e ingredientes antes de usarlas, con supervisión adulta.",
+    "mensaje": "Crecer también significa aprender a cuidarse.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC022",
     "nombre": "Contorno Ojos Arroz Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 5000,
     "imagen": "catalogo/imagenes/fac022.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Una mirada que merece cuidado.",
+    "descripcion": "Contorno de ojos Arroz Bioaqua para complementar el cuidado de la delicada zona del contorno ocular.",
+    "mensaje": "Mira tu historia con cariño.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC008",
@@ -4463,142 +4471,206 @@
     "precio": 9000,
     "imagen": "catalogo/imagenes/fac008.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Cuida tu piel sin esconderte.",
+    "descripcion": "Parches transparentes para acné, presentación de 72 unidades; confirma material e instrucciones de aplicación.",
+    "mensaje": "Un brote no define tu belleza.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC028",
     "nombre": "Panitos Desmaquillantes Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 9500,
     "imagen": "catalogo/imagenes/fac028.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Despídete del maquillaje con delicadeza.",
+    "descripcion": "Pañitos desmaquillantes Lula para retirar maquillaje superficial siguiendo las indicaciones del envase.",
+    "mensaje": "Termina el día con un gesto amable contigo.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC009",
     "nombre": "Parches Ojeras Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 11000,
     "imagen": "catalogo/imagenes/fac009.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Regálale una pausa a tu mirada.",
+    "descripcion": "Parches para ojeras Bioaqua para complementar el cuidado del contorno de ojos.",
+    "mensaje": "Tu cansancio merece descanso, no juicios.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC014",
     "nombre": "Parches Puntos Negros X8 Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 11000,
     "imagen": "catalogo/imagenes/fac014.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Limpieza en los pequeños detalles.",
+    "descripcion": "Parches para puntos negros Lula, ocho unidades, para uso localizado según etiqueta; evita piel irritada.",
+    "mensaje": "La perfección no es requisito para sentirte bien.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC024",
     "nombre": "Jabon Facial Arroz Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 11000,
     "imagen": "catalogo/imagenes/fac024.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Empieza con una piel limpia.",
+    "descripcion": "Jabón facial Arroz Bioaqua para la limpieza cotidiana del rostro.",
+    "mensaje": "Cada mañana trae una posibilidad distinta.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC021",
     "nombre": "Espuma Limpiadora Arroz Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 11500,
     "imagen": "catalogo/imagenes/fac021.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Una espuma para renovar tu rutina.",
+    "descripcion": "Espuma limpiadora Arroz Bioaqua para retirar impurezas superficiales durante el lavado facial.",
+    "mensaje": "Haz sencillo aquello que te hace bien.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC020",
     "nombre": "Serum Facial Ceramidas Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 12000,
     "imagen": "catalogo/imagenes/fac020.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Dale atención a tu barrera cutánea.",
+    "descripcion": "Sérum facial Ceramidas Lula para complementar una rutina orientada a la hidratación y cuidado de la barrera de la piel.",
+    "mensaje": "Cuidar tus límites es cuidar tu bienestar.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC010",
     "nombre": "Espuma Facial Aloe Vera Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 12500,
     "imagen": "catalogo/imagenes/fac010.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Frescura en tu primer paso.",
+    "descripcion": "Espuma facial Aloe Vera Bioaqua para la limpieza del rostro.",
+    "mensaje": "Encuentra calma en tus propios rituales.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC011",
     "nombre": "Espuma Facial Durazno Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 12500,
     "imagen": "catalogo/imagenes/fac011.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Una limpieza con inspiración frutal.",
+    "descripcion": "Espuma facial Durazno Bioaqua para acompañar el lavado cotidiano del rostro.",
+    "mensaje": "Disfruta los detalles sin apresurarte.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC023",
     "nombre": "Crema Hidratante Arroz Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 14500,
     "imagen": "catalogo/imagenes/fac023.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Hidratación para acompañar tu día.",
+    "descripcion": "Crema hidratante Arroz Bioaqua para complementar el cuidado diario de la piel.",
+    "mensaje": "También floreces en los días tranquilos.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC026",
     "nombre": "Agua Micelar Facial Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 16000,
     "imagen": "catalogo/imagenes/fac026.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Retira el día, conserva tu esencia.",
+    "descripcion": "Agua micelar facial Lula para retirar maquillaje e impurezas superficiales.",
+    "mensaje": "No cargues mañana con todo lo de hoy.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC016",
     "nombre": "Agua Micelar Samy 260Ml",
-    "marca": "",
+    "marca": "Samy",
     "precio": 16500,
     "imagen": "catalogo/imagenes/fac016.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Limpieza que acompaña tu ritmo.",
+    "descripcion": "Agua micelar Samy de 260 ml para complementar la limpieza facial y el desmaquillado.",
+    "mensaje": "Tu tiempo también es valioso.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC027",
     "nombre": "Hidratante Facial Gel Perlas Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 17000,
     "imagen": "catalogo/imagenes/fac027.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Un toque de hidratación diferente.",
+    "descripcion": "Hidratante facial Lula en presentación de gel con perlas para complementar el cuidado de la piel.",
+    "mensaje": "Atrévete a disfrutar tus pequeñas elecciones.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC013",
     "nombre": "Tonico Facial Rosas Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 19500,
     "imagen": "catalogo/imagenes/fac013.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Un ritual inspirado en las rosas.",
+    "descripcion": "Tónico facial Rosas Lula para incorporar un paso posterior a la limpieza según las instrucciones del fabricante.",
+    "mensaje": "Trátate con delicadeza mientras creces.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC017",
     "nombre": "Exfoliante Labios Lip Scrub Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 21500,
     "imagen": "catalogo/imagenes/fac017.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Labios cuidados, sonrisas auténticas.",
+    "descripcion": "Lip Scrub Atenea para exfoliación suave de labios intactos según etiqueta; evita aplicarlo sobre grietas o irritación.",
+    "mensaje": "Que tu voz nunca pierda su autenticidad.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC019",
     "nombre": "Gel Limpiador Facial Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 22500,
     "imagen": "catalogo/imagenes/fac019.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Limpia tu rostro, renueva tu momento.",
+    "descripcion": "Gel limpiador facial Lula para retirar impurezas superficiales durante el lavado.",
+    "mensaje": "Comenzar de nuevo también puede ser sencillo.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "CAP173",
@@ -4616,29 +4688,41 @@
   {
     "id": "FAC025",
     "nombre": "Desmaquillante Bifasico Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 28500,
     "imagen": "catalogo/imagenes/fac025.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Despídete del maquillaje, no de tu brillo.",
+    "descripcion": "Desmaquillante bifásico Lula para retirar maquillaje siguiendo las indicaciones de su envase.",
+    "mensaje": "Tu esencia permanece cuando termina el día.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC002",
     "nombre": "Tonico Despigmentante Lb",
-    "marca": "",
+    "marca": "LB",
     "precio": 30500,
     "imagen": "catalogo/imagenes/fac002.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Cuida tu tono con respeto.",
+    "descripcion": "Tónico despigmentante LB comercializado para el aspecto de manchas; confirma composición y seguridad antes de usarlo, sin promesas de aclaramiento.",
+    "mensaje": "Tu tono natural merece respeto.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC001",
     "nombre": "Suero Facial Acido Hialuronico Lb",
-    "marca": "",
+    "marca": "LB",
     "precio": 31500,
     "imagen": "catalogo/imagenes/fac001.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Un paso dedicado a la hidratación.",
+    "descripcion": "Suero facial Ácido Hialurónico LB para complementar una rutina orientada a la hidratación cutánea.",
+    "mensaje": "Nutre también aquello que te da alegría.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "CAP172",
@@ -4669,20 +4753,28 @@
   {
     "id": "FAC006",
     "nombre": "Kit Vitamina C Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 41500,
     "imagen": "catalogo/imagenes/fac006.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Un ritual inspirado en la luminosidad.",
+    "descripcion": "Kit Vitamina C Bioaqua para complementar el cuidado facial; confirma productos incluidos y composición.",
+    "mensaje": "Tu luz no depende de la opinión ajena.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC007",
     "nombre": "Kit Arroz Bioaqua",
-    "marca": "",
+    "marca": "Bioaqua",
     "precio": 41500,
     "imagen": "catalogo/imagenes/fac007.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Encuentra armonía en tu rutina.",
+    "descripcion": "Kit Arroz Bioaqua, conjunto de cuidado facial cuyo contenido exacto debe confirmarse antes de comprar.",
+    "mensaje": "Construye hábitos que te acerquen a tu bienestar.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC003",
@@ -4714,11 +4806,15 @@
   {
     "id": "FAC015",
     "nombre": "Protector Solar Aqua Waves Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 49500,
     "imagen": "catalogo/imagenes/fac015.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Protege tu piel mientras disfrutas el día.",
+    "descripcion": "Protector solar Aqua Waves Atenea para incorporar fotoprotección a tu rutina; confirma FPS, protección UVA y modo de reaplicación en la etiqueta.",
+    "mensaje": "Cuidarte hoy es un regalo para tu futuro.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
   },
   {
     "id": "FAC001_BRUMA_PENKALOE",
