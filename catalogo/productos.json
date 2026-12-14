@@ -3459,20 +3459,28 @@
   {
     "id": "MAQ049",
     "nombre": "Pestanas Punto A Punto Focus Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 8000,
     "imagen": "catalogo/imagenes/maq049.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Define tu mirada por pequeños detalles.",
+    "descripcion": "Pestañas Focus punto a punto para personalizar la distribución de las pestañas postizas. Referencia Atenea.",
+    "mensaje": "Cada detalle puede contar una historia.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ050",
     "nombre": "Pestanas Enteras Focus Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 8000,
     "imagen": "catalogo/imagenes/maq050.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Una mirada con protagonismo.",
+    "descripcion": "Pestañas enteras Focus para complementar el maquillaje de ojos con una banda de pestañas postizas. Referencia Atenea.",
+    "mensaje": "Atrévete a ocupar tu espacio.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ125",
@@ -3648,11 +3656,15 @@
   {
     "id": "MAQ031",
     "nombre": "Lapiz Labios Sublime Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 15000,
     "imagen": "catalogo/imagenes/maq031.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Dibuja el contorno de tu sonrisa.",
+    "descripcion": "Lápiz labial Sublime para perfilar los labios y complementar el color. Referencia Atenea.",
+    "mensaje": "Expresa lo que llevas dentro.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ056",
@@ -3679,7 +3691,11 @@
     "precio": 15000,
     "imagen": "catalogo/imagenes/maq092.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Pequeño formato, grandes posibilidades.",
+    "descripcion": "Corrector mini para aplicar cobertura localizada en el rostro. Referencia Atenea.",
+    "mensaje": "Lo esencial no necesita ocupar mucho espacio.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ004",
@@ -3724,7 +3740,11 @@
     "precio": 16500,
     "imagen": "catalogo/imagenes/maq117.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Traza tu mirada a tu manera.",
+    "descripcion": "Delineador tipo plumón para dibujar líneas y detalles en el maquillaje de ojos. Referencia Atenea.",
+    "mensaje": "Tu camino no tiene que ser recto.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ035",
@@ -3774,11 +3794,15 @@
   {
     "id": "MAQ046",
     "nombre": "Sombra Individual Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 18500,
     "imagen": "catalogo/imagenes/maq046.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un color, muchas posibilidades.",
+    "descripcion": "Sombra individual para crear un punto de color en los párpados. Referencia Atenea.",
+    "mensaje": "Una sola decisión puede abrir nuevas puertas.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ087",
@@ -3855,29 +3879,41 @@
   {
     "id": "MAQ051",
     "nombre": "Gel Fijador Cejas Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 22000,
     "imagen": "catalogo/imagenes/maq051.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cejas en su lugar, estilo libre.",
+    "descripcion": "Gel fijador para peinar y acomodar las cejas. Referencia Atenea.",
+    "mensaje": "Encuentra orden sin perder espontaneidad.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ034",
     "nombre": "Lapiz Ojos Atenea 1St Scene",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 22500,
     "imagen": "catalogo/imagenes/maq034.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Enmarca tus ojos con intención.",
+    "descripcion": "Lápiz de ojos 1st Scene para delinear y complementar el maquillaje ocular. Referencia Atenea.",
+    "mensaje": "Mira hacia aquello que te inspira.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ047",
     "nombre": "Lip Balm Coconut Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 22500,
     "imagen": "catalogo/imagenes/maq047.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un gesto de cuidado para tus labios.",
+    "descripcion": "Bálsamo Coconut para complementar el cuidado labial. Referencia Atenea.",
+    "mensaje": "Reserva un momento para ti.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ128",
@@ -3891,11 +3927,15 @@
   {
     "id": "MAQ028",
     "nombre": "Kit Cejas Crema Polvo Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 23000,
     "imagen": "catalogo/imagenes/maq028.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Dos texturas para definir tus cejas.",
+    "descripcion": "Kit de cejas con crema y polvo para rellenar y dar forma. Referencia Atenea.",
+    "mensaje": "Combina tus fortalezas sin compararte.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ098",
@@ -3904,7 +3944,11 @@
     "precio": 23500,
     "imagen": "catalogo/imagenes/maq098.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Haz de tu mirada el centro.",
+    "descripcion": "Pestañina Supreme para realzar las pestañas con maquillaje. Referencia Atenea.",
+    "mensaje": "Tu presencia tiene valor por sí misma.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ033",
@@ -3949,7 +3993,11 @@
     "precio": 25500,
     "imagen": "catalogo/imagenes/maq091.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un toque oleoso para tu sonrisa.",
+    "descripcion": "Lip Oil de 5 ml para complementar el acabado de los labios. Referencia Atenea.",
+    "mensaje": "Disfruta lo sencillo sin pedir permiso.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ058",
@@ -3994,34 +4042,50 @@
     "precio": 27500,
     "imagen": "catalogo/imagenes/maq105.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Luz donde tú la elijas.",
+    "descripcion": "Iluminador compacto para resaltar puntos del rostro. Referencia Atenea.",
+    "mensaje": "Reconoce tus propios logros.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ027",
     "nombre": "Lip Balm Peptido Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 28500,
     "imagen": "catalogo/imagenes/maq027.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cuida tus labios con intención.",
+    "descripcion": "Lip Balm Péptido para complementar el cuidado labial; composición pendiente de confirmar. Referencia Atenea.",
+    "mensaje": "Tu bienestar merece constancia.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ022",
     "nombre": "Polvo Suelto Rosado Pequeno Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 29000,
     "imagen": "catalogo/imagenes/maq022.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un velo rosado para tu maquillaje.",
+    "descripcion": "Polvo suelto rosado pequeño para complementar el sellado del rostro. Referencia Atenea.",
+    "mensaje": "Permítete descubrir nuevas versiones de ti.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ068",
     "nombre": "Polvo Suelto Translucido Atenea Pequeno",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 29000,
     "imagen": "catalogo/imagenes/maq068.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Sella sin elegir un color protagonista.",
+    "descripcion": "Polvo suelto translúcido pequeño para finalizar el maquillaje. Referencia Atenea.",
+    "mensaje": "No necesitas demostrar nada para ser suficiente.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ106",
@@ -4030,7 +4094,11 @@
     "precio": 29000,
     "imagen": "catalogo/imagenes/maq106.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Encuentra tu punto de luz.",
+    "descripcion": "Iluminador Sublime para destacar zonas del rostro. Referencia Atenea.",
+    "mensaje": "Tu brillo nace de tus decisiones.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ061",
@@ -4048,7 +4116,11 @@
     "precio": 30500,
     "imagen": "catalogo/imagenes/maq100.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "El último gesto de tu maquillaje.",
+    "descripcion": "Fijador de maquillaje para complementar el acabado final según etiqueta. Referencia Atenea.",
+    "mensaje": "Cierra cada etapa con gratitud.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ104",
@@ -4057,7 +4129,11 @@
     "precio": 31500,
     "imagen": "catalogo/imagenes/maq104.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Una sonrisa con acabado brillante.",
+    "descripcion": "Lip Gloss para aportar un acabado de brillo a los labios. Referencia Atenea.",
+    "mensaje": "Sonríe cuando nazca de ti.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ014",
@@ -4116,20 +4192,28 @@
   {
     "id": "MAQ020",
     "nombre": "Iluminador Sublime Gleam Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 33000,
     "imagen": "catalogo/imagenes/maq020.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Gleam: un acento de luz.",
+    "descripcion": "Iluminador Sublime Gleam para resaltar puntos del rostro en su variante identificada. Referencia Atenea.",
+    "mensaje": "Haz visible aquello que te entusiasma.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ021",
     "nombre": "Iluminador Sublime Ivory Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 33000,
     "imagen": "catalogo/imagenes/maq021.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Ivory: luz a tu manera.",
+    "descripcion": "Iluminador Sublime Ivory para complementar el maquillaje con puntos de luminosidad. Referencia Atenea.",
+    "mensaje": "Tu identidad no necesita moldes.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ095",
@@ -4138,7 +4222,11 @@
     "precio": 33000,
     "imagen": "catalogo/imagenes/maq095.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Ilumina con un gesto preciso.",
+    "descripcion": "Iluminador Sublime en barra para aplicar directamente en zonas seleccionadas. Referencia Atenea.",
+    "mensaje": "Los gestos pequeños también transforman.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ096",
@@ -4147,7 +4235,11 @@
     "precio": 33000,
     "imagen": "catalogo/imagenes/maq096.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Color en un solo gesto.",
+    "descripcion": "Rubor Sublime en barra para dar color a las mejillas; tono pendiente de confirmar. Referencia Atenea.",
+    "mensaje": "Elige sin miedo a cambiar de opinión.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ097",
@@ -4156,7 +4248,11 @@
     "precio": 33000,
     "imagen": "catalogo/imagenes/maq097.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Sunbaked: color con personalidad.",
+    "descripcion": "Rubor Sublime Sunbaked en barra para realzar las mejillas. Referencia Atenea.",
+    "mensaje": "Lleva contigo la calidez que deseas compartir.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ078",
@@ -4174,16 +4270,24 @@
     "precio": 33500,
     "imagen": "catalogo/imagenes/maq116.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cuatro opciones para tus mejillas.",
+    "descripcion": "Paleta de cuatro rubores para alternar o combinar colores. Referencia Atenea.",
+    "mensaje": "No tienes que elegir una sola versión de ti.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ036",
     "nombre": "Labial Barra Golden Secret Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 34500,
     "imagen": "catalogo/imagenes/maq036.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Golden Secret: labios protagonistas.",
+    "descripcion": "Labial en barra Golden Secret para complementar el maquillaje de labios. Referencia Atenea.",
+    "mensaje": "Guarda tiempo para tus propios sueños.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ101",
@@ -4192,7 +4296,11 @@
     "precio": 34500,
     "imagen": "catalogo/imagenes/maq101.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un toque de color directo.",
+    "descripcion": "Rubor en barra para aplicar color localizado en las mejillas. Referencia Atenea.",
+    "mensaje": "Haz espacio para la alegría inesperada.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ108",
@@ -4201,25 +4309,37 @@
     "precio": 34500,
     "imagen": "catalogo/imagenes/maq108.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Define tus facciones a tu gusto.",
+    "descripcion": "Contorno en barra para crear dimensión mediante maquillaje. Referencia Atenea.",
+    "mensaje": "Tu rostro no necesita correcciones para ser valioso.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ030",
     "nombre": "Brillo Labial Sublime Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 35500,
     "imagen": "catalogo/imagenes/maq030.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Sublime: brillo que acompaña.",
+    "descripcion": "Brillo labial Sublime para finalizar el maquillaje de labios con luminosidad. Referencia Atenea.",
+    "mensaje": "Que tus palabras reflejen lo que eres.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ032",
     "nombre": "Gummy Primer Niacinamida Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 35500,
     "imagen": "catalogo/imagenes/maq032.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Prepara el lienzo de tu creatividad.",
+    "descripcion": "Gummy Primer Niacinamida para preparar el rostro antes del maquillaje. Referencia Atenea.",
+    "mensaje": "Prepararte también es avanzar.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ103",
@@ -4228,25 +4348,37 @@
     "precio": 36500,
     "imagen": "catalogo/imagenes/maq103.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "1st Scene: cobertura donde la elijas.",
+    "descripcion": "Corrector 1st Scene para aplicar cobertura localizada. Referencia Atenea.",
+    "mensaje": "No confundas una imperfección con tu identidad.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ026",
     "nombre": "Paleta Rubor Polvo Crema Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 37000,
     "imagen": "catalogo/imagenes/maq026.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Juega con dos acabados.",
+    "descripcion": "Paleta de rubores en polvo y crema para combinar texturas. Referencia Atenea.",
+    "mensaje": "La diversidad enriquece tu forma de expresarte.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ045",
     "nombre": "Matte Powder Matificante Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 37000,
     "imagen": "catalogo/imagenes/maq045.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un acabado mate a tu estilo.",
+    "descripcion": "Matte Powder matificante para complementar el sellado y reducir visualmente el brillo. Referencia Atenea.",
+    "mensaje": "Encuentra comodidad en tus propias elecciones.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ077",
@@ -4282,7 +4414,11 @@
     "precio": 41000,
     "imagen": "catalogo/imagenes/maq107.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Dimensión y luz en una paleta.",
+    "descripcion": "Paleta de contorno e iluminadores para crear contrastes en el rostro. Referencia Atenea.",
+    "mensaje": "Tus contrastes también cuentan tu historia.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ109",
@@ -4291,7 +4427,11 @@
     "precio": 42500,
     "imagen": "catalogo/imagenes/maq109.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Native: cejas con identidad.",
+    "descripcion": "Paleta Native para definir y rellenar las cejas. Referencia Atenea.",
+    "mensaje": "Honra aquello que te hace diferente.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ037",
@@ -4309,7 +4449,11 @@
     "precio": 43000,
     "imagen": "catalogo/imagenes/maq099.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "1st Scene: tu lienzo cotidiano.",
+    "descripcion": "Base 1st Scene de 30 ml para unificar visualmente el tono del rostro. Referencia Atenea.",
+    "mensaje": "Cada día puedes elegir cómo presentarte.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ102",
@@ -4318,16 +4462,24 @@
     "precio": 49000,
     "imagen": "catalogo/imagenes/maq102.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Atemporal: color que expresa.",
+    "descripcion": "Paleta de rubores Atemporal para crear distintos maquillajes de mejillas. Referencia Atenea.",
+    "mensaje": "Tu esencia va más allá de las tendencias.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ054",
     "nombre": "Suero Tinta 1St Scene Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 51000,
     "imagen": "catalogo/imagenes/maq054.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Una nueva forma de llevar color.",
+    "descripcion": "Suero Tinta 1st Scene para complementar el maquillaje del rostro según su etiqueta. Referencia Atenea.",
+    "mensaje": "Explora sin exigirte certezas.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ060",
@@ -4345,7 +4497,11 @@
     "precio": 53000,
     "imagen": "catalogo/imagenes/maq090.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "1st Scene: espacio para crear.",
+    "descripcion": "Base 1st Scene de 50 ml para unificar visualmente el tono del rostro. Referencia Atenea.",
+    "mensaje": "Invierte tiempo en aquello que disfrutas.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ064",
@@ -4359,11 +4515,15 @@
   {
     "id": "MAQ023",
     "nombre": "Polvo Suelto Grande Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 56000,
     "imagen": "catalogo/imagenes/maq023.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Tu maquillaje, con un toque final.",
+    "descripcion": "Polvo suelto grande para complementar el sellado del maquillaje. Referencia Atenea.",
+    "mensaje": "Celebra también los procesos terminados.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ110",
@@ -4372,7 +4532,11 @@
     "precio": 71500,
     "imagen": "catalogo/imagenes/maq110.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Hawaii: despierta tu creatividad.",
+    "descripcion": "Paleta Hawaii para explorar combinaciones de maquillaje según los colores incluidos. Referencia Atenea.",
+    "mensaje": "Date permiso de imaginar otros horizontes.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ111",
@@ -4381,7 +4545,11 @@
     "precio": 71500,
     "imagen": "catalogo/imagenes/maq111.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Bird: libertad para combinar.",
+    "descripcion": "Paleta Bird para experimentar con los tonos de su presentación. Referencia Atenea.",
+    "mensaje": "No dejes que el miedo decida tus límites.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ114",
@@ -4390,7 +4558,11 @@
     "precio": 71500,
     "imagen": "catalogo/imagenes/maq114.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Marvelous: crea algo especial.",
+    "descripcion": "Paleta Marvelous para explorar diferentes combinaciones de maquillaje. Referencia Atenea.",
+    "mensaje": "Encuentra belleza en lo inesperado.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ115",
@@ -4399,7 +4571,11 @@
     "precio": 71500,
     "imagen": "catalogo/imagenes/maq115.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Majestic: expresa tu presencia.",
+    "descripcion": "Paleta Majestic para construir maquillajes con los tonos incluidos. Referencia Atenea.",
+    "mensaje": "Reconoce la dignidad de tu propia historia.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ113",
@@ -4408,7 +4584,11 @@
     "precio": 74500,
     "imagen": "catalogo/imagenes/maq113.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Atemporal: miradas sin etiquetas.",
+    "descripcion": "Paleta de sombras Atemporal para combinar colores en los párpados. Referencia Atenea.",
+    "mensaje": "Tu creatividad no tiene fecha de vencimiento.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ093",
@@ -4417,7 +4597,11 @@
     "precio": 81000,
     "imagen": "catalogo/imagenes/maq093.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Nueve maneras de dar color.",
+    "descripcion": "Paleta Blushed Cheeks de nueve rubores para variar el maquillaje de mejillas. Referencia Atenea.",
+    "mensaje": "Hay muchas maneras de disfrutar un mismo día.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ112",
@@ -4426,7 +4610,11 @@
     "precio": 89000,
     "imagen": "catalogo/imagenes/maq112.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Classic: vuelve a lo que te inspira.",
+    "descripcion": "Paleta Classic para crear combinaciones con los tonos de su presentación. Referencia Atenea.",
+    "mensaje": "Lo que amas no necesita estar de moda.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ094",
@@ -4435,7 +4623,11 @@
     "precio": 96500,
     "imagen": "catalogo/imagenes/maq094.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Tres funciones, infinitas ideas.",
+    "descripcion": "Paleta de correctores, contornos e iluminador para combinar cobertura localizada, dimensión y luz. Referencia Atenea.",
+    "mensaje": "Tus posibilidades no se reducen a una sola elección.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ024",
