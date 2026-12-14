@@ -2949,29 +2949,41 @@
   {
     "id": "COR004",
     "nombre": "Exfoliante Corporal Valsy 120Ml",
-    "marca": "",
+    "marca": "Valsy",
     "precio": 5500,
     "imagen": "catalogo/imagenes/cor004.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Renueva tu piel con pequeños rituales.",
+    "descripcion": "Exfoliante corporal Valsy de 120 ml para retirar células superficiales mediante exfoliación, siguiendo la frecuencia de uso del envase.",
+    "mensaje": "Date permiso de empezar de nuevo cuantas veces lo necesites.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR005",
     "nombre": "Crema Manos Valsy 250Ml",
-    "marca": "",
+    "marca": "Valsy",
     "precio": 12500,
     "imagen": "catalogo/imagenes/cor005.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Manos suaves, momentos de cuidado.",
+    "descripcion": "Crema de manos Valsy de 250 ml para complementar la hidratación cotidiana de las manos.",
+    "mensaje": "Las manos que tanto hacen por otros también merecen cuidado.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR006",
     "nombre": "Splash Corporal Valsy 250Ml",
-    "marca": "",
+    "marca": "Valsy",
     "precio": 13000,
     "imagen": "catalogo/imagenes/cor006.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Deja que tu aroma cuente tu historia.",
+    "descripcion": "Splash corporal Valsy de 250 ml para perfumar la piel y acompañar tus momentos cotidianos.",
+    "mensaje": "Haz de lo cotidiano algo que quieras recordar.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR010",
@@ -2989,20 +3001,28 @@
   {
     "id": "COR008",
     "nombre": "Desinfectante Hidratante Manos Atenea 30Ml",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 15500,
     "imagen": "catalogo/imagenes/cor008.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Cuidado que te acompaña a todas partes.",
+    "descripcion": "Desinfectante hidratante de manos Atenea de 30 ml, presentación compacta para la higiene de manos según las instrucciones de su etiqueta.",
+    "mensaje": "Tu tranquilidad también merece un lugar entre tus prioridades.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR003",
     "nombre": "Crema Corporal Vals 1L",
-    "marca": "",
+    "marca": "Vals",
     "precio": 16500,
     "imagen": "catalogo/imagenes/cor003.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Convierte la hidratación en tu ritual favorito.",
+    "descripcion": "Crema corporal Vals de 1 litro para complementar el cuidado hidratante diario de la piel.",
+    "mensaje": "La constancia nace de los gestos que eliges repetir.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR_MANTEQUILLA_CORPORAL_GLITTER_DM",
@@ -3011,7 +3031,11 @@
     "precio": 19000,
     "imagen": "catalogo/imagenes/cor-mantequilla-corporal-glitter-dm.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Brilla sin pedir permiso.",
+    "descripcion": "Mantequilla corporal D&M con glitter, una propuesta de cuidado corporal con acabado brillante para destacar tu estilo.",
+    "mensaje": "No disminuyas tu luz para encajar.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR011",
@@ -3055,29 +3079,41 @@
   {
     "id": "COR001",
     "nombre": "Exfoliante Corporal Viasy 1L",
-    "marca": "",
+    "marca": "Viasy",
     "precio": 20500,
     "imagen": "catalogo/imagenes/cor001.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Una piel cuidada, un momento para ti.",
+    "descripcion": "Exfoliante corporal Viasy de 1 litro para complementar la limpieza y exfoliación corporal conforme a las indicaciones de uso.",
+    "mensaje": "Haz espacio para disfrutar el presente.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR_ACEITE_CORPORAL_SOFT_SERVE_TRULY",
     "nombre": "Aceite Corporal Soft Serve Truly",
-    "marca": "",
+    "marca": "Truly",
     "precio": 21500,
     "imagen": "catalogo/imagenes/cor-aceite-corporal-soft-serve-truly.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Envuelve tu piel en un ritual de suavidad.",
+    "descripcion": "Aceite corporal Soft Serve Truly para complementar el cuidado de la piel con una textura oleosa.",
+    "mensaje": "Tu cuerpo merece cuidado, no comparaciones.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR_SERUM_CORPORAL_UNICORN_FRUIT_TRULY_100ML",
     "nombre": "Serum Corporal Unicorn Fruit Truly 100Ml",
-    "marca": "",
+    "marca": "Truly",
     "precio": 21500,
     "imagen": "catalogo/imagenes/cor-serum-corporal-unicorn-fruit-truly-100ml.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Dale un toque extraordinario a tu rutina.",
+    "descripcion": "Sérum corporal Unicorn Fruit Truly de 100 ml para incorporar un paso adicional de cuidado corporal según las indicaciones del fabricante.",
+    "mensaje": "Celebra tu autenticidad sin esperar aprobación.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR009",
@@ -3095,29 +3131,41 @@
   {
     "id": "COR007",
     "nombre": "Gel Corporal Aloe Vera Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 24500,
     "imagen": "catalogo/imagenes/cor007.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Un instante de frescura para tu piel.",
+    "descripcion": "Gel corporal Aloe Vera Lula, una presentación en gel para complementar el cuidado corporal cotidiano.",
+    "mensaje": "Encuentra momentos de serenidad en medio del movimiento.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "COR002",
     "nombre": "Estuche Grande Splash Crema Valsy 250Ml",
-    "marca": "",
+    "marca": "Valsy",
     "precio": 28500,
     "imagen": "catalogo/imagenes/cor002.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Combina cuidado y aroma en un mismo ritual.",
+    "descripcion": "Estuche grande Valsy de splash y crema, con presentación de 250 ml indicada en el catálogo; confirma el volumen individual de cada producto.",
+    "mensaje": "Regalarte detalles también es una forma de celebrar tu camino.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "CAP193",
     "nombre": "Desodorante Intimo Summers Eve",
-    "marca": "",
+    "marca": "Summer's Eve",
     "precio": 31000,
     "imagen": "catalogo/imagenes/cap193.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "El cuidado íntimo empieza por respetarte.",
+    "descripcion": "Desodorante íntimo Summer's Eve. Verifica la etiqueta antes de usarlo; no aplicar dentro de la vagina. Los productos perfumados pueden irritar la zona íntima y no son necesarios para su higiene.",
+    "mensaje": "Escuchar las necesidades de tu cuerpo es una forma de respeto.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "CAP069",
@@ -3139,7 +3187,11 @@
     "precio": 45000,
     "imagen": "catalogo/imagenes/corp003.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Haz de tu ducha un momento especial.",
+    "descripcion": "Jabón corporal para la limpieza cotidiana de la piel; marca, formato y composición pendientes de confirmar.",
+    "mensaje": "Incluso los comienzos más sencillos tienen valor.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "CORP001",
@@ -3148,7 +3200,11 @@
     "precio": 54000,
     "imagen": "catalogo/imagenes/corp001.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Un abrazo de cuidado para tu piel.",
+    "descripcion": "Mantequilla corporal para complementar la hidratación con una presentación de textura tipo mantequilla.",
+    "mensaje": "Trátate con la misma ternura que ofreces a quienes amas.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "CORP002",
@@ -3157,7 +3213,11 @@
     "precio": 54000,
     "imagen": "catalogo/imagenes/corp002.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Dedica un momento a renovar tu rutina.",
+    "descripcion": "Exfoliante corporal para complementar la limpieza de la piel mediante exfoliación según las indicaciones del envase.",
+    "mensaje": "Cada etapa trae una oportunidad de conocerte mejor.",
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
   },
   {
     "id": "CAP174",
