@@ -123,20 +123,30 @@
   {
     "id": "CAP016",
     "nombre": "Skala Frutal",
-    "marca": "",
+    "marca": "Skala",
     "precio": 26000,
     "imagen": "catalogo/imagenes/cap016.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una explosión de frescura para tu rutina.",
+    "descripcion": "La colección frutal de Skala Brasil reúne fórmulas inspiradas en frutas como uva, sandía, aguacate y maracuyá. Según la variante, ofrece cuidado hidratante, nutrición o definición para el cabello.",
+    "mensaje": "Que nunca pierdas la capacidad de sorprenderte con las pequeñas alegrías de la vida.",
+    "fuente": "https://skalabrasil.com.br/cabelo/creme-para-pentear-22",
+    "verificacion": "Línea contrastada con catálogo oficial; variantes concretas comercializadas pendientes de confirmar."
   },
   {
     "id": "CAP018",
     "nombre": "Skala Cremas Tratamientos",
-    "marca": "",
+    "marca": "Skala",
     "precio": 26000,
     "imagen": "catalogo/imagenes/cap018.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cada cabello merece su propio ritual.",
+    "descripcion": "Las cremas de tratamiento Skala Brasil ofrecen alternativas para distintas necesidades capilares, desde hidratación con almidón de maíz hasta cuidado con ceramidas y definición de rizos. Elige la fórmula según las necesidades de tu cabello.",
+    "mensaje": "No existe una única manera de florecer; encuentra la que tenga sentido para ti.",
+    "fuente": "https://skalabrasil.com.br/cabelo/creme-de-tratamento-11",
+    "verificacion": "Línea contrastada con catálogo oficial; variantes concretas comercializadas pendientes de confirmar."
   },
   {
     "id": "CAP084",
@@ -171,7 +181,12 @@
     "precio": 28000,
     "imagen": "catalogo/imagenes/skala-450g.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tres caminos para cuidar tu esencia.",
+    "descripcion": "La colección de mascarillas Skala de 450 g incluye fórmulas de hidratación, nutrición y reconstrucción, diseñadas para complementar distintas etapas del cronograma capilar.",
+    "mensaje": "Aprender a reconocer lo que necesitas es una de las formas más bonitas de madurar.",
+    "fuente": "https://skalabrasil.com.br/cabelo/gelatinas-e-gel",
+    "verificacion": "Línea contrastada con catálogo oficial; variantes concretas comercializadas pendientes de confirmar."
   },
   {
     "id": "CAP083",
@@ -365,11 +380,16 @@
   {
     "id": "CAP017",
     "nombre": "Gelatina Skala",
-    "marca": "",
+    "marca": "Skala",
     "precio": 35500,
     "imagen": "catalogo/imagenes/cap017.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Define tu estilo con libertad.",
+    "descripcion": "La gelatina capilar Skala acompaña la finalización del peinado y la definición de rizos. La marca ofrece diferentes versiones, incluidas opciones frutales.",
+    "mensaje": "Que ninguna expectativa ajena limite la forma en que decides expresarte.",
+    "fuente": "https://www.skalabrasil.com/es/catalogos/2024/catalogo-2024-es.pdf",
+    "verificacion": "Línea contrastada con catálogo oficial; variantes concretas comercializadas pendientes de confirmar."
   },
   {
     "id": "CAP122",
