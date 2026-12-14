@@ -1189,6 +1189,23 @@ function actualizarEntregaFenix(panel,subtotal){
  [m,c,d].forEach(x=>x.addEventListener("input",render));render();
 }
 
+// Preparación comercial: ninguna cotización local autoriza pagos.
+const FENIX_CHECKOUT_HABILITADO=false;
+function prepararCotizacionFenix(solicitud,confirmacion){
+ if(!solicitud||!Array.isArray(solicitud.productos)||!solicitud.productos.length||!solicitud.referencia)throw Error("Solicitud inválida.");
+ if(!confirmacion||confirmacion.existenciasConfirmadas!==true)throw Error("Existencias pendientes.");
+ const envio=confirmacion.envio;
+ if(!Number.isSafeInteger(envio)||envio<0||(solicitud.modalidad==="recogida"&&envio!==0))throw Error("Tarifa inválida.");
+ if(!solicitud.productos.every(p=>Number.isSafeInteger(p.precio)&&p.precio>0&&Number.isSafeInteger(p.cantidad)&&p.cantidad>0&&p.cantidad<=99))throw Error("Productos inválidos.");
+ const subtotal=solicitud.productos.reduce((s,p)=>s+p.precio*p.cantidad,0),total=subtotal+envio;
+ if(!Number.isSafeInteger(total)||!Number.isSafeInteger(total*100))throw Error("Total inválido.");
+ return {referencia:solicitud.referencia,subtotal,envio,total,moneda:"COP",estado:"cotizacion_preparada",pagoHabilitado:false};
+}
+function descargarSolicitudFenix(texto,referencia){
+ const blob=new Blob([texto],{type:"text/plain;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download=referencia+".txt";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+
 function abrirSolicitudFenix(){
  if(!entregaFenix.modalidad){alert("Selecciona una modalidad de entrega.");return;}
  const entrega={...entregaFenix},items=cart.map(x=>({...x})),e=escapeFenix;
@@ -1204,10 +1221,11 @@ function abrirSolicitudFenix(){
  const datos=Object.fromEntries(new FormData(event.currentTarget));
  if(!datos.consentimiento)return;
  const ref="SOL-"+crypto.randomUUID().toUpperCase();
- const mensaje=["Solicitud FÉNIX "+ref,"Pendiente de confirmación. No constituye pago ni reserva.","Entrega: "+modalidadesFenix[entrega.modalidad],...Object.entries(datos).filter(([k])=>k!=="consentimiento").map(([k,v])=>k+": "+v),"Autorización de datos: aceptada para gestionar esta solicitud.",summary].join("\n");
+ const mensaje=["Solicitud FÉNIX "+ref, "Fecha: "+new Date().toISOString(),"Pendiente de confirmación. No constituye pago ni reserva.","Entrega: "+modalidadesFenix[entrega.modalidad],...Object.entries(datos).filter(([k])=>k!=="consentimiento").map(([k,v])=>k+": "+v),"Autorización de datos: aceptada para gestionar esta solicitud.",summary,"","CONFIRMACIÓN POR FÉNIX (pendiente)","Disponibilidad de todas las referencias: por confirmar","Costo definitivo de entrega: por confirmar","Total definitivo: por confirmar","Plazo de entrega: por confirmar","Pago: no autorizado hasta confirmación de FÉNIX"].join("\n");
  const panel=document.getElementById("fenixPanel");
- panel.querySelector("#fenixPanelBody").innerHTML='<p>Solicitud preparada: '+e(ref)+'</p><p>Copia el resumen y pégalo en nuestro WhatsApp oficial. Aún no hemos recibido tu solicitud.</p><textarea id="fenixSolicitudTexto" readonly rows="12" style="width:100%"></textarea><button type="button" id="fenixCopiarSolicitud">Copiar solicitud</button><p id="fenixCopiaEstado" role="status"></p><a href="https://wa.me/message/FNSRH6O3RMZLD1" target="_blank" rel="noopener">Abrir WhatsApp de FÉNIX</a><p>Espera la confirmación antes de pagar. Tu carrito se conserva.</p>';
+ panel.querySelector("#fenixPanelBody").innerHTML='<p>Solicitud preparada: '+e(ref)+'</p><p>Copia el resumen y pégalo en nuestro WhatsApp oficial. Aún no hemos recibido tu solicitud.</p><textarea id="fenixSolicitudTexto" readonly rows="12" style="width:100%"></textarea><button type="button" id="fenixCopiarSolicitud">Copiar solicitud</button><button type="button" id="fenixDescargarSolicitud">Guardar copia de solicitud</button><p id="fenixCopiaEstado" role="status"></p><a href="https://wa.me/message/FNSRH6O3RMZLD1" target="_blank" rel="noopener">Abrir WhatsApp de FÉNIX</a><p>Espera la confirmación antes de pagar. Tu carrito se conserva.</p>';
  const area=panel.querySelector("#fenixSolicitudTexto");area.value=mensaje;
+ panel.querySelector("#fenixDescargarSolicitud").onclick=()=>descargarSolicitudFenix(mensaje,ref);
  panel.querySelector("#fenixCopiarSolicitud").onclick=async()=>{try{await navigator.clipboard.writeText(mensaje);panel.querySelector("#fenixCopiaEstado").textContent="Solicitud copiada.";}catch(_){area.focus();area.select();panel.querySelector("#fenixCopiaEstado").textContent="Copia manualmente el texto seleccionado.";}};
  });
 }
@@ -1262,6 +1280,7 @@ function generarReferenciaFenix() {
 // ENVIAR PEDIDO AL SERVIDOR FÉNIX
 
 async function enviarPedidoFenix(pedido) {
+  if(!FENIX_CHECKOUT_HABILITADO)throw new Error("Checkout deshabilitado durante la preparación.");
   const entorno = FENIX_PAYMENT_ENDPOINTS[FENIX_PAYMENT_ENV];
 
   if (!entorno || FENIX_PAYMENT_ENV !== "sandbox") {
@@ -1311,6 +1330,7 @@ async function enviarPedidoFenix(pedido) {
 }
 
 function abrirFormularioCompra() {
+  if(!FENIX_CHECKOUT_HABILITADO){alert("El pago en línea aún no está habilitado. Envía tu solicitud a FÉNIX para confirmar el pedido.");return;}
   if(entregaFenix.modalidad!=="recogida"){alert("La tarifa de entrega debe confirmarse antes del pago.");return;}
   if(!puedePagarInventario(cart,catalogoFenix)){alert("Confirma la disponibilidad de todos los productos antes de pagar.");return;}
   if (!cart.length) {
@@ -1353,6 +1373,7 @@ function abrirFormularioCompra() {
       boton.textContent = "Conectando con Wompi...";
 
       try {
+        if(!FENIX_CHECKOUT_HABILITADO)throw new Error("Checkout deshabilitado.");
         if(entregaFenix.modalidad!=="recogida")throw new Error("Envío pendiente de cotizar.");
         if(!puedePagarInventario(cart,catalogoFenix))throw new Error("Disponibilidad pendiente de confirmar.");
         const datos = Object.fromEntries(
@@ -1667,7 +1688,7 @@ if (clearFiltersButton) clearFiltersButton.addEventListener('click', () => {
 (function () {
   const mensajes = [
     "10% de descuento en tu segunda compra*",
-    "Envío gratis por compras superiores a $100.000"
+    "Envíos cotizados antes de confirmar tu pedido"
   ];
 
   const elemento = document.getElementById("promoRotativo");
@@ -1762,11 +1783,9 @@ if (clearFiltersButton) clearFiltersButton.addEventListener('click', () => {
     </details>
 
     <details>
-      <summary>¿Cuándo tengo envío gratis?</summary>
+      <summary>¿Cómo se calcula el envío?</summary>
       <p>
-        En FÉNIX ofrecemos envío gratuito en compras superiores
-        a $100.000 COP, sujeto a las condiciones de cobertura
-        informadas en nuestra política de envíos.
+        La recogida en punto acordado no tiene costo de transporte. Los domicilios y envíos nacionales se cotizan antes de confirmar el pedido.
       </p>
     </details>
 
