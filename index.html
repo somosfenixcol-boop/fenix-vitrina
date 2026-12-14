@@ -666,10 +666,10 @@ body.fenix-catalog-page #productosFenix .add-to-cart{background:#2b2016;color:#e
   FÉNIX&nbsp; →</a><a class="button button-outline" href="https://wa.me/message/FNSRH6O3RMZLD1" target="_blank" rel="noopener">Hablemos</a></div></div></section>
 <section class="section dark-decor" id="categorias"><div class="section-heading"><p class="kicker">Explora tu estilo</p><h2>Nuestras categorías</h2><div class="flourish">♧</div><p class="section-subtitle">Pequeños detalles, grandes formas de expresar quién eres.</p></div>
 <div class="product-grid">
-<a class="product-card" href="#productos"><img src="manillas.jpg" alt="Manillas tejidas en tonos neutros y dorados"><div class="card-body"><p class="card-label">Diseños únicos</p><h3>Manillas</h3><p>Diseños que conectan contigo.</p><span class="arrow-circle">→</span></div></a>
-<a class="product-card" href="#productos"><img src="capilar.jpg" alt="Productos de cuidado capilar"><div class="card-body"><p class="card-label">Tu ritual de cuidado</p><h3>Cuidado capilar</h3><p>Productos que resaltan tu esencia.</p><span class="arrow-circle">→</span></div></a>
-<a class="product-card" href="#productos"><img src="accesorios.jpg" alt="Joyería y accesorios dorados"><div class="card-body"><p class="card-label">Detalles que inspiran</p><h3>Accesorios</h3><p>Detalles que expresan tu estilo.</p><span class="arrow-circle">→</span></div></a>
-<a class="product-card" href="#productos"><img src="maquillaje.jpg" alt="Maquillaje en tonos cálidos"><div class="card-body"><p class="card-label">Belleza sin límites</p><h3>Maquillaje</h3><p>Color y belleza para cada momento.</p><span class="arrow-circle">→</span></div></a>
+<a class="product-card" data-category="manillas" href="./index.html?categoria=manillas"><img src="manillas.jpg" alt="Manillas tejidas en tonos neutros y dorados"><div class="card-body"><p class="card-label">Diseños únicos</p><h3>Manillas</h3><p>Diseños que conectan contigo.</p><span class="arrow-circle">→</span></div></a>
+<a class="product-card" data-category="capilar" href="./index.html?categoria=capilar"><img src="capilar.jpg" alt="Productos de cuidado capilar"><div class="card-body"><p class="card-label">Tu ritual de cuidado</p><h3>Cuidado capilar</h3><p>Productos que resaltan tu esencia.</p><span class="arrow-circle">→</span></div></a>
+<a class="product-card" data-category="accesorios" href="./index.html?categoria=accesorios"><img src="accesorios.jpg" alt="Joyería y accesorios dorados"><div class="card-body"><p class="card-label">Detalles que inspiran</p><h3>Accesorios</h3><p>Detalles que expresan tu estilo.</p><span class="arrow-circle">→</span></div></a>
+<a class="product-card" data-category="maquillaje" href="./index.html?categoria=maquillaje"><img src="maquillaje.jpg" alt="Maquillaje en tonos cálidos"><div class="card-body"><p class="card-label">Belleza sin límites</p><h3>Maquillaje</h3><p>Color y belleza para cada momento.</p><span class="arrow-circle">→</span></div></a>
 </div></section>
 <section class="section dark-decor featured" id="productos"><div class="section-heading"><p class="kicker">Detalles con intención</p><h2>Productos destacados</h2><div class="flourish">♧</div><p class="section-subtitle">Una selección pensada para ti. Calidad, estilo y propósito en cada detalle.</p></div>
   <div class="product-grid">
@@ -984,7 +984,7 @@ function mostrarProductosFenix(categoria = categoriaCatalogoFenix) {
 
   if (!contenedor || !categoriaCatalogoFenix) return;
 
-  const base = categoria ? catalogoFenix.filter(p => p.categoria === categoria) : catalogoFenix;
+  const base = catalogoFenix.filter(p => p.categoria === rutaCatalogo);
   const filtro = document.getElementById("fenixCatalogType");
   const busqueda = document.getElementById("fenixCatalogSearch");
   const normalizar = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -1075,7 +1075,7 @@ cargarCatalogoFenix();
     // ABRIR CATEGORÍAS DEL CATÁLOGO FÉNIX
 document.querySelectorAll("#categorias .product-card, #productos .product-card").forEach(tarjeta => {
  const nombre=(tarjeta.dataset.name || tarjeta.querySelector("h3")?.textContent || "").toLowerCase();
- const categoria=tarjeta.dataset.category || tarjeta.getAttribute("product-card") || (nombre.includes("capilar")?"capilar":nombre.includes("maquillaje")?"maquillaje":nombre.includes("manilla")?"manillas":nombre.includes("accesorio")?"accesorios":"");
+ const categoria=tarjeta.dataset.category || tarjeta.getAttribute("product-card");
  if(!Object.hasOwn(nombresCatalogo,categoria))return;
  tarjeta.style.cursor="pointer"; tarjeta.tabIndex=0;
  const abrir=()=>location.href="./index.html?categoria="+encodeURIComponent(categoria);
