@@ -328,7 +328,11 @@
     "precio": 33000,
     "imagen": "catalogo/imagenes/anuncio-de-shampoo-capilar-laminado.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "El brillo comienza con tu rutina.",
+    "descripcion": "Shampoo Capilar Laminado para limpiar el cabello y preparar la melena para los siguientes pasos de una rutina orientada a un acabado pulido.",
+    "mensaje": "No necesitas tener todo resuelto para dar el primer paso.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; marca comercial, composición, instrucciones, beneficios de laminado y protección térmica pendientes de verificar. Confirmar si la referencia denominada Anuncio corresponde a un producto vendible."
   },
   {
     "id": "CAP120",
@@ -337,7 +341,11 @@
     "precio": 33000,
     "imagen": "catalogo/imagenes/cap120.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Protege tu melena antes de darle forma.",
+    "descripcion": "Termoprotector Laminado para incorporar un paso de protección térmica antes del peinado con herramientas de calor, siguiendo las indicaciones del fabricante.",
+    "mensaje": "Cuidar tus límites también te permite avanzar.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; marca comercial, composición, instrucciones, beneficios de laminado y protección térmica pendientes de verificar. Confirmar si la referencia denominada Anuncio corresponde a un producto vendible."
   },
   {
     "id": "CAP142",
@@ -388,7 +396,11 @@
     "precio": 35000,
     "imagen": "catalogo/imagenes/cap123.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un acabado liso con tu propio estilo.",
+    "descripcion": "Crema Alisados Laminado, una referencia de cuidado capilar orientada a complementar el peinado del cabello liso o alisado, según las instrucciones del envase.",
+    "mensaje": "Elige lo que te haga sentir a gusto contigo.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; marca comercial, composición, instrucciones, beneficios de laminado y protección térmica pendientes de verificar. Confirmar si la referencia denominada Anuncio corresponde a un producto vendible."
   },
   {
     "id": "CAP196",
@@ -450,7 +462,11 @@
     "precio": 35500,
     "imagen": "catalogo/imagenes/cap122.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Consiente tu cabello, hebra a hebra.",
+    "descripcion": "Mascarilla Laminado Maca para complementar el lavado con un tratamiento acondicionador orientado a la suavidad y el manejo de la melena.",
+    "mensaje": "Dedicarte tiempo nunca debería ser motivo de culpa.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; marca comercial, composición, instrucciones, beneficios de laminado y protección térmica pendientes de verificar. Confirmar si la referencia denominada Anuncio corresponde a un producto vendible."
   },
   {
     "id": "CAP168",
