@@ -3342,20 +3342,28 @@
   {
     "id": "MAQ009",
     "nombre": "Brillo Magico Yumbo",
-    "marca": "",
+    "marca": "Yumbo",
     "precio": 5000,
     "imagen": "catalogo/imagenes/maq009.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un toque de magia para tus labios.",
+    "descripcion": "Brillo Mágico Yumbo para complementar tu maquillaje con un acabado luminoso, ideal para explorar diferentes estilos de labios.",
+    "mensaje": "Descubre la magia de ser tú.",
+    "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
     "id": "MAQ010",
     "nombre": "Brillo Magico Apple Yumbo",
-    "marca": "",
+    "marca": "Yumbo",
     "precio": 5000,
     "imagen": "catalogo/imagenes/maq010.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Apple: un detalle que enamora.",
+    "descripcion": "Brillo Mágico Apple Yumbo, una referencia de maquillaje labial con identidad inspirada en la manzana, para dar un toque de brillo a tu sonrisa.",
+    "mensaje": "Encuentra alegría en los pequeños detalles.",
+    "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
     "id": "MAQ011",
@@ -3369,20 +3377,28 @@
   {
     "id": "MAQ040",
     "nombre": "Brillo Magico Rimocoo",
-    "marca": "",
+    "marca": "Rimocoo",
     "precio": 5000,
     "imagen": "catalogo/imagenes/maq040.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Una sonrisa con su propia luz.",
+    "descripcion": "Brillo Mágico Rimocoo para realzar visualmente los labios y complementar tus looks cotidianos.",
+    "mensaje": "Tu luz no depende de la aprobación de nadie.",
+    "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
     "id": "MAQ042",
     "nombre": "Brillo Magico Donas Rimocoo",
-    "marca": "",
+    "marca": "Rimocoo",
     "precio": 5000,
     "imagen": "catalogo/imagenes/maq042.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un detalle dulce para tu rutina.",
+    "descripcion": "Brillo Mágico Donas Rimocoo, una referencia de maquillaje labial con temática de donas para añadir un toque divertido a tu colección.",
+    "mensaje": "Regálate momentos de alegría sin esperar una ocasión especial.",
+    "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
     "id": "MAQ043",
@@ -3391,7 +3407,11 @@
     "precio": 5000,
     "imagen": "catalogo/imagenes/maq043.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Inspiración frutal, brillo a tu manera.",
+    "descripcion": "Brillo mágico frutal Rimocoo para dar luminosidad a los labios y complementar tu estilo con una referencia de inspiración frutal.",
+    "mensaje": "Atrévete a disfrutar de lo diferente.",
+    "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
     "id": "MAQ119",
@@ -3432,11 +3452,15 @@
   {
     "id": "MAQ041",
     "nombre": "Brillo 3D Fruit Lip Oil Yumbo",
-    "marca": "",
+    "marca": "Yumbo",
     "precio": 6000,
     "imagen": "catalogo/imagenes/maq041.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Fruit Lip Oil: brillo con personalidad.",
+    "descripcion": "Aceite labial 3D Fruit Lip Oil Yumbo para complementar el maquillaje de labios con un acabado brillante.",
+    "mensaje": "Deja que tu creatividad florezca.",
+    "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
     "id": "MAQ039",
