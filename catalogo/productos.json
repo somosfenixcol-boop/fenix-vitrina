@@ -78,11 +78,15 @@
   {
     "id": "CAP067",
     "nombre": "Termo Protector Mini Origen Botanico",
-    "marca": "",
+    "marca": "Origen Botánico",
     "precio": 19000,
     "imagen": "catalogo/imagenes/cap067.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Prepara tu estilo antes del calor.",
+    "descripcion": "Termoprotector Mini Origen Botánico, una presentación práctica para incorporar la protección térmica a tu rutina de peinado antes de utilizar herramientas de calor, según las instrucciones del envase.",
+    "mensaje": "Prepararte para lo que viene también es una forma de cuidarte.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, beneficios específicos y, cuando corresponda, FPS y protección térmica pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP190",
@@ -1195,11 +1199,15 @@
   {
     "id": "CAP074",
     "nombre": "Tratamiento Jalea Real Origen Botanico",
-    "marca": "",
+    "marca": "Origen Botánico",
     "precio": 39000,
     "imagen": "catalogo/imagenes/cap074.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Nutre tus momentos de cuidado.",
+    "descripcion": "Tratamiento Jalea Real Origen Botánico para complementar el lavado con un paso de cuidado capilar dedicado a tu melena.",
+    "mensaje": "Date la oportunidad de comenzar otra vez, con paciencia.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, beneficios específicos y, cuando corresponda, FPS y protección térmica pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP079",
@@ -1230,11 +1238,15 @@
   {
     "id": "CAP076",
     "nombre": "Shampoo Jalea Real Origen Botanico",
-    "marca": "",
+    "marca": "Origen Botánico",
     "precio": 40000,
     "imagen": "catalogo/imagenes/cap076.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un ritual que comienza desde la raíz.",
+    "descripcion": "Shampoo Jalea Real Origen Botánico para limpiar el cabello y el cuero cabelludo y preparar tu melena para los siguientes pasos de la rutina.",
+    "mensaje": "Cada día puedes sembrar algo bonito en tu vida.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, beneficios específicos y, cuando corresponda, FPS y protección térmica pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP047",
@@ -1415,11 +1427,15 @@
   {
     "id": "CAP075",
     "nombre": "Mascarilla Jalea Real Origen Botanico",
-    "marca": "",
+    "marca": "Origen Botánico",
     "precio": 42000,
     "imagen": "catalogo/imagenes/cap075.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una pausa dedicada a tu melena.",
+    "descripcion": "Mascarilla Jalea Real Origen Botánico para complementar tu rutina con un tratamiento acondicionador orientado a la suavidad del cabello.",
+    "mensaje": "No midas tu valor por lo que consigues hacer en un día.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, beneficios específicos y, cuando corresponda, FPS y protección térmica pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP115",
@@ -2926,11 +2942,15 @@
   {
     "id": "CAP069",
     "nombre": "Bronceador Zanahoria Origen Botanico",
-    "marca": "",
+    "marca": "Origen Botánico",
     "precio": 39000,
     "imagen": "catalogo/imagenes/cap069.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Disfruta el verano con conciencia.",
+    "descripcion": "Bronceador Zanahoria Origen Botánico, una referencia de cuidado corporal destinada al bronceado. No sustituye el protector solar de amplio espectro; evita la exposición solar intencional prolongada.",
+    "mensaje": "Disfruta los momentos luminosos sin dejar de protegerte.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, beneficios específicos y, cuando corresponda, FPS y protección térmica pendientes de verificar con el fabricante."
   },
   {
     "id": "CORP003",
