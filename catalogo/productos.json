@@ -455,11 +455,15 @@
   {
     "id": "CAP168",
     "nombre": "Shampoo Antioxidante Frutas Ole",
-    "marca": "",
+    "marca": "Olé",
     "precio": 35500,
     "imagen": "catalogo/imagenes/cap168.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un comienzo lleno de vitalidad.",
+    "descripcion": "Shampoo Antioxidante Frutas Olé, una propuesta de limpieza capilar de la línea frutal para renovar tu rutina desde el lavado.",
+    "mensaje": "Siempre hay espacio para descubrir algo bueno en un nuevo día.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP204",
@@ -1058,11 +1062,15 @@
   {
     "id": "CAP169",
     "nombre": "Shampoo Acondicionador Control Frizz Ole",
-    "marca": "",
+    "marca": "Olé",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap169.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Menos frizz, más libertad para tu estilo.",
+    "descripcion": "Shampoo acondicionador Control Frizz Olé, pensado para complementar la limpieza y el acondicionamiento del cabello en una rutina orientada al control del encrespamiento.",
+    "mensaje": "No tienes que controlar cada detalle para disfrutar el camino.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP207",
@@ -1368,20 +1376,28 @@
   {
     "id": "CAP170",
     "nombre": "Proteina Arroz Aminoacidos Ole",
-    "marca": "",
+    "marca": "Olé",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap170.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale a tu melena un cuidado especial.",
+    "descripcion": "Proteína Arroz Aminoácidos Olé, una referencia de tratamiento capilar para complementar el cuidado de las hebras dentro de tu rutina habitual.",
+    "mensaje": "Construye tu bienestar con decisiones pequeñas y constantes.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP171",
     "nombre": "Tratamiento Pulpa Coco Ole",
-    "marca": "",
+    "marca": "Olé",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap171.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una pausa de inspiración tropical.",
+    "descripcion": "Tratamiento Pulpa Coco Olé, una alternativa de cuidado capilar de la línea de coco para complementar el lavado con un momento de acondicionamiento.",
+    "mensaje": "Que la tranquilidad también forme parte de tus planes.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP191",
