@@ -5409,11 +5409,15 @@
   {
     "id": "HER006",
     "nombre": "Borla Lemon Beauty",
-    "marca": "",
+    "marca": "Lemon Beauty",
     "precio": 3000,
     "imagen": "catalogo/imagenes/her006.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Un toque preciso para tu maquillaje.",
+    "descripcion": "Borla Lemon Beauty para aplicar productos en polvo y complementar el acabado del rostro.",
+    "mensaje": "Los detalles pequeños también merecen atención.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER018",
@@ -5422,34 +5426,50 @@
     "precio": 5000,
     "imagen": "catalogo/imagenes/her018.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Pequeños accesorios, grandes ideas.",
+    "descripcion": "Set de pomos mini para aplicar maquillaje en zonas localizadas y realizar retoques.",
+    "mensaje": "Haz espacio para las pequeñas victorias.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER011",
     "nombre": "Esponja Base Lula Beauty",
-    "marca": "",
+    "marca": "Lula Beauty",
     "precio": 6000,
     "imagen": "catalogo/imagenes/her011.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Difumina tu base a tu manera.",
+    "descripcion": "Esponja para base Lula Beauty para distribuir y difuminar el maquillaje del rostro.",
+    "mensaje": "Construye tu confianza paso a paso.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER032",
     "nombre": "Beauty Blender Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 6000,
     "imagen": "catalogo/imagenes/her032.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Tu aliada para difuminar.",
+    "descripcion": "Beauty Blender Lula para trabajar la aplicación de base y otros productos de textura compatible.",
+    "mensaje": "Disfruta el proceso de crear algo propio.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER029",
     "nombre": "Borlas Polvo Atenea X2",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 7500,
     "imagen": "catalogo/imagenes/her029.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Dos aliadas para el acabado final.",
+    "descripcion": "Set de dos borlas Atenea para aplicar polvo y complementar el sellado del maquillaje.",
+    "mensaje": "Comparte lo bueno que encuentras en tu camino.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER010",
@@ -5458,16 +5478,24 @@
     "precio": 8500,
     "imagen": "catalogo/imagenes/her010.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Peina con estilo metalizado.",
+    "descripcion": "Cepillo de acabado metalizado identificado como antifrizz, para desenredar y acomodar el cabello; desempeño antifrizz pendiente de confirmar.",
+    "mensaje": "Encuentra tu ritmo incluso en los días agitados.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER017",
     "nombre": "Cepillo Antifrizz Shulimei",
-    "marca": "",
+    "marca": "Shulimei",
     "precio": 9500,
     "imagen": "catalogo/imagenes/her017.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Dale forma a tu rutina capilar.",
+    "descripcion": "Cepillo Shulimei identificado como antifrizz para peinar y desenredar el cabello según sus características.",
+    "mensaje": "Cada día es una oportunidad para comenzar distinto.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER009",
@@ -5476,25 +5504,37 @@
     "precio": 11000,
     "imagen": "catalogo/imagenes/her009.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Crea movimiento con cada pasada.",
+    "descripcion": "Cepillo redondo para acompañar el peinado y dar forma al cabello.",
+    "mensaje": "Permítete cambiar de dirección cuando lo necesites.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER012",
     "nombre": "Brocha Cejas Atenea Jl11",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 11000,
     "imagen": "catalogo/imagenes/her012.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "JL11: precisión para tus cejas.",
+    "descripcion": "Brocha de cejas Atenea JL11 para trabajar la definición y aplicación de productos compatibles.",
+    "mensaje": "Pon intención en cada detalle de tu vida.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER014",
     "nombre": "Encrespador Pestanas Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 11000,
     "imagen": "catalogo/imagenes/her014.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Una curva que realza tu mirada.",
+    "descripcion": "Encrespador de pestañas Lula para curvar visualmente las pestañas naturales; utilizar con suavidad antes de la pestañina.",
+    "mensaje": "Mira hacia adelante con esperanza.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER005",
@@ -5503,16 +5543,24 @@
     "precio": 11500,
     "imagen": "catalogo/imagenes/her005.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Comodidad mientras te cuidas.",
+    "descripcion": "Kit de balacas para mantener el cabello apartado durante el maquillaje o la rutina facial.",
+    "mensaje": "Reserva un espacio para disfrutar de tu compañía.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER013",
     "nombre": "Borlas X2 Anik Makeup",
-    "marca": "",
+    "marca": "Ani-K",
     "precio": 11500,
     "imagen": "catalogo/imagenes/her013.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Dos borlas para crear tu acabado.",
+    "descripcion": "Set de dos borlas Ani-K Makeup para aplicar productos en polvo y realizar retoques.",
+    "mensaje": "Tus talentos crecen cuando los practicas.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER003",
@@ -5521,7 +5569,11 @@
     "precio": 13000,
     "imagen": "catalogo/imagenes/her003.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Tu rutina también puede viajar.",
+    "descripcion": "Kit viajero de belleza para acompañar tus desplazamientos; contenido exacto pendiente de confirmar.",
+    "mensaje": "Lleva tus sueños a donde vayas.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER004",
@@ -5530,25 +5582,37 @@
     "precio": 13500,
     "imagen": "catalogo/imagenes/her004.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Aplica polvo con libertad.",
+    "descripcion": "Brocha para polvos diseñada para distribuir maquillaje en polvo sobre el rostro.",
+    "mensaje": "Encuentra tu propia manera de hacer las cosas.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER015",
     "nombre": "Brocha Corrector Anik",
-    "marca": "",
+    "marca": "Ani-K",
     "precio": 16000,
     "imagen": "catalogo/imagenes/her015.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Precisión donde más la necesitas.",
+    "descripcion": "Brocha de corrector Ani-K para aplicar y difuminar cobertura localizada.",
+    "mensaje": "Aprende a valorar cada parte de tu historia.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "MAQ001",
     "nombre": "Kit Brochas Ojos Anik",
-    "marca": "",
+    "marca": "Ani-K",
     "precio": 19000,
     "imagen": "catalogo/imagenes/maq001.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Una mirada, muchas posibilidades.",
+    "descripcion": "Kit de brochas para ojos Ani-K para trabajar sombras y detalles del maquillaje ocular; piezas exactas por confirmar.",
+    "mensaje": "Explora tus ideas sin miedo a equivocarte.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER033",
@@ -5557,52 +5621,76 @@
     "precio": 19000,
     "imagen": "catalogo/imagenes/her033.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "AK2: comienza con una buena aplicación.",
+    "descripcion": "Brocha de base AK2 Ani-K para distribuir y difuminar la base de maquillaje.",
+    "mensaje": "Confía en los cimientos que estás construyendo.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER024",
     "nombre": "Brocha Dual Iluminador Polvo Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 20500,
     "imagen": "catalogo/imagenes/her024.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Dos funciones para iluminar y sellar.",
+    "descripcion": "Brocha dual Atenea para aplicar iluminador y polvo con sus extremos destinados a cada función.",
+    "mensaje": "Tus distintas facetas pueden complementarse.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER016",
     "nombre": "Pomos Desmaquillantes Atenea X180",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 21500,
     "imagen": "catalogo/imagenes/her016.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Un gesto de limpieza para cada día.",
+    "descripcion": "Presentación de 180 pomos desmaquillantes Atenea para acompañar la retirada del maquillaje según las instrucciones de uso.",
+    "mensaje": "Deja atrás lo que ya no necesitas.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER023",
     "nombre": "Brocha Dual Duo Glam Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 21500,
     "imagen": "catalogo/imagenes/her023.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Duo Glam: versatilidad en tus manos.",
+    "descripcion": "Brocha dual Duo Glam Atenea con dos extremos para complementar la aplicación del maquillaje; funciones específicas por confirmar.",
+    "mensaje": "Descubre nuevas formas de expresar tus habilidades.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER022",
     "nombre": "Limpiador Brochas Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 22500,
     "imagen": "catalogo/imagenes/her022.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Cuida las herramientas de tu creatividad.",
+    "descripcion": "Limpiador de brochas Lula para acompañar la higiene de tus aplicadores siguiendo las instrucciones del fabricante.",
+    "mensaje": "Cuidar lo que tienes también es avanzar.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER031",
     "nombre": "Brocha Polvo Rubor Miss Cosmetics",
-    "marca": "",
+    "marca": "Miss Cosmetics",
     "precio": 24500,
     "imagen": "catalogo/imagenes/her031.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Color y acabado con una sola herramienta.",
+    "descripcion": "Brocha Miss Cosmetics para aplicar polvo y rubor según la técnica elegida.",
+    "mensaje": "Haz que tus acciones reflejen lo que valoras.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER030",
@@ -5611,52 +5699,76 @@
     "precio": 32500,
     "imagen": "catalogo/imagenes/her030.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Dos funciones, un gesto práctico.",
+    "descripcion": "Brocha doble para polvo y rubor, pensada para complementar la aplicación de ambos productos.",
+    "mensaje": "Simplifica sin renunciar a lo que disfrutas.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER008",
     "nombre": "Kit Peinillas 4 En 1 Aimeisi",
-    "marca": "",
+    "marca": "Aimeisi",
     "precio": 34500,
     "imagen": "catalogo/imagenes/her008.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Cuatro opciones para organizar tu peinado.",
+    "descripcion": "Kit de peinillas Aimeisi 4 en 1 para acompañar distintas tareas de peinado; piezas específicas por confirmar.",
+    "mensaje": "Siempre puedes encontrar otra manera de avanzar.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER026",
     "nombre": "Kit Brochas Rosy Lula X8",
-    "marca": "",
+    "marca": "Lula",
     "precio": 47000,
     "imagen": "catalogo/imagenes/her026.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Rosy: ocho herramientas para crear.",
+    "descripcion": "Kit de ocho brochas Rosy Lula para complementar diferentes pasos del maquillaje según las piezas incluidas.",
+    "mensaje": "Dale color a tus proyectos con dedicación.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER007",
     "nombre": "Juego Brochas X10 Pretty Heart",
-    "marca": "",
+    "marca": "Pretty Heart",
     "precio": 47500,
     "imagen": "catalogo/imagenes/her007.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Diez brochas, muchas ideas.",
+    "descripcion": "Juego de diez brochas Pretty Heart para explorar distintas técnicas de aplicación de maquillaje.",
+    "mensaje": "Crea desde aquello que te apasiona.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER027",
     "nombre": "Brocha Base Atenea",
-    "marca": "",
+    "marca": "Atenea",
     "precio": 47500,
     "imagen": "catalogo/imagenes/her027.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Una base aplicada con intención.",
+    "descripcion": "Brocha de base Atenea para distribuir y difuminar el maquillaje del rostro.",
+    "mensaje": "Cada gran proyecto empieza con un primer gesto.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER028",
     "nombre": "Kit Brochas Cookies Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 47500,
     "imagen": "catalogo/imagenes/her028.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Cookies: creatividad con identidad.",
+    "descripcion": "Kit de brochas Cookies Lula para complementar tu colección de aplicadores de maquillaje; cantidad y funciones por confirmar.",
+    "mensaje": "Disfruta de las cosas que despiertan tu curiosidad.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER025",
@@ -5665,33 +5777,49 @@
     "precio": 56500,
     "imagen": "catalogo/imagenes/her025.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Tu creatividad no se queda en casa.",
+    "descripcion": "Kit de brochas viajeras para llevar aplicadores de maquillaje durante tus desplazamientos; contenido por confirmar.",
+    "mensaje": "Que ningún cambio te impida seguir creando.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
   },
   {
     "id": "HER021",
     "nombre": "Kit Brochas Lula Negro X10",
-    "marca": "",
+    "marca": "Lula",
     "precio": 61000,
     "imagen": "catalogo/imagenes/her021.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Diez brochas con estilo negro.",
+    "descripcion": "Kit de diez brochas Lula en presentación negra para acompañar diferentes pasos de aplicación del maquillaje.",
+    "mensaje": "La elegancia también está en ser fiel a ti.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER020",
     "nombre": "Kit Brochas Bubblegum Lula X10",
-    "marca": "",
+    "marca": "Lula",
     "precio": 66000,
     "imagen": "catalogo/imagenes/her020.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Bubblegum: diez herramientas para expresarte.",
+    "descripcion": "Kit de diez brochas Bubblegum Lula para explorar técnicas de maquillaje con los aplicadores incluidos.",
+    "mensaje": "Conserva el entusiasmo de descubrir algo nuevo.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   },
   {
     "id": "HER019",
     "nombre": "Kit Brochas Marshmallow Lula X13",
-    "marca": "",
+    "marca": "Lula",
     "precio": 71500,
     "imagen": "catalogo/imagenes/her019.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Herramientas"
+    "subcategoria": "Herramientas",
+    "frase": "Marshmallow: trece oportunidades para crear.",
+    "descripcion": "Kit de trece brochas Marshmallow Lula para complementar tu rutina de maquillaje con diferentes aplicadores.",
+    "mensaje": "Nunca dejes de imaginar lo que puedes llegar a construir.",
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
   }
 ]
