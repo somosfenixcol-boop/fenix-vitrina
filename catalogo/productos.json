@@ -2081,11 +2081,16 @@
   {
     "id": "CAP081",
     "nombre": "Kit Capilar Mariana Zapata",
-    "marca": "",
+    "marca": "By Mariana Zapata",
     "precio": 76500,
     "imagen": "catalogo/imagenes/cap081.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "El cuidado de hoy inspira la fuerza de mañana.",
+    "descripcion": "Descubre el ritual capilar de By Mariana Zapata, una línea que combina cuidado de la raíz, hidratación y suavidad. Sus fórmulas están orientadas a mejorar la manejabilidad, realzar el brillo y ayudar a reducir el quiebre, según la marca.",
+    "mensaje": "No midas tu crecimiento únicamente por lo que puedes ver. A veces las transformaciones más importantes suceden en silencio.",
+    "fuente": "https://bymarianazapata.com/collections/todos-los-productos",
+    "verificacion": "Beneficios generales de la línea contrastados con la marca; contenido exacto del kit CAP081 pendiente de confirmar con su fotografía o proveedor."
   },
   {
     "id": "CAP007",
