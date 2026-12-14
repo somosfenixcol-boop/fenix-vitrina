@@ -87,20 +87,28 @@
   {
     "id": "CAP190",
     "nombre": "Bomba Antifrizz Pequena Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 19500,
     "imagen": "catalogo/imagenes/cap190.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Pequeños detalles, grandes acabados.",
+    "descripcion": "Bomba antifrizz Ponto en presentación pequeña, para complementar el peinado y controlar el encrespamiento.",
+    "mensaje": "No subestimes la fuerza de un gesto amable contigo.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP183",
     "nombre": "Baby Hair Gel Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 22500,
     "imagen": "catalogo/imagenes/cap183.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale forma a los detalles.",
+    "descripcion": "Gel Baby Hair Ponto para moldear los cabellos cortos del contorno y definir el acabado del peinado.",
+    "mensaje": "Tu creatividad merece espacio incluso en los días ordinarios.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP035",
@@ -234,38 +242,54 @@
   {
     "id": "CAP180",
     "nombre": "Gelly Fest Fijador Alta Fijacion Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 29500,
     "imagen": "catalogo/imagenes/cap180.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un estilo que se mantiene firme.",
+    "descripcion": "Gelly Fest de alta fijación para moldear el cabello y mantener la forma del peinado.",
+    "mensaje": "Defiende tus convicciones sin perder la capacidad de escuchar.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP181",
     "nombre": "Gelly Fest Fijacion Ligera Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 29500,
     "imagen": "catalogo/imagenes/cap181.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Movimiento con libertad.",
+    "descripcion": "Gelly Fest de fijación ligera para acompañar el moldeado con una sujeción suave.",
+    "mensaje": "Puedes avanzar sin llevar sobre tus hombros todas las expectativas ajenas.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP182",
     "nombre": "Gelly Fest Fijacion Media Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 29500,
     "imagen": "catalogo/imagenes/cap182.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Encuentra tu equilibrio.",
+    "descripcion": "Gelly Fest de fijación media para definir el peinado con un nivel intermedio de sujeción.",
+    "mensaje": "Encontrar equilibrio también implica aprender cuándo decir que no.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP189",
     "nombre": "Bomba Antifrizz Grande Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 29500,
     "imagen": "catalogo/imagenes/cap189.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz espacio para un acabado cuidado.",
+    "descripcion": "Bomba antifrizz Ponto en presentación grande, destinada a complementar el control del encrespamiento durante el peinado.",
+    "mensaje": "Invierte tu energía en aquello que te acerca a la vida que deseas.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP001",
@@ -456,29 +480,41 @@
   {
     "id": "CAP184",
     "nombre": "Crema Para Peinar Afro Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 36000,
     "imagen": "catalogo/imagenes/cap184.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Celebra el volumen de tu esencia.",
+    "descripcion": "Crema para peinar Ponto destinada al cabello afro, para facilitar el manejo y acompañar la definición de su textura.",
+    "mensaje": "Tus raíces son parte de una historia que merece respeto.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP186",
     "nombre": "Crema Para Peinar Ondulada Crespo Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 36000,
     "imagen": "catalogo/imagenes/cap186.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cada onda tiene su encanto.",
+    "descripcion": "Crema para peinar Ponto para cabello ondulado y crespo, orientada a facilitar el peinado y realzar su forma natural.",
+    "mensaje": "No tienes que seguir una línea recta para llegar a un lugar hermoso.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP187",
     "nombre": "Shampoo Rizos Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 36000,
     "imagen": "catalogo/imagenes/cap187.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Comienza por cuidar tus rizos.",
+    "descripcion": "Shampoo Ponto para cabello rizado, destinado a la limpieza como primer paso de la rutina capilar.",
+    "mensaje": "Que tus diferencias sean motivos de celebración y nunca de vergüenza.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "ACONDICIONADOR DE CEBOLLA Y JENGIBRE",
@@ -1246,11 +1282,15 @@
   {
     "id": "CAP191",
     "nombre": "Espuma Moldeadora Suspiros Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap191.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale aire a tu estilo.",
+    "descripcion": "Espuma moldeadora Suspiros Ponto para acompañar la definición y el moldeado del cabello.",
+    "mensaje": "Respira con tranquilidad: tu futuro no se decide en un solo instante.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP053",
@@ -1846,11 +1886,15 @@
   {
     "id": "CAP192",
     "nombre": "Mi Dulce Pelo Soy Ondulada Ponto",
-    "marca": "",
+    "marca": "Mi Dulce Pelo",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap192.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Ondas que hablan de ti.",
+    "descripcion": "Referencia Soy Ondulada de Mi Dulce Pelo, destinada al cuidado del cabello ondulado; el tipo exacto de producto debe confirmarse en su envase.",
+    "mensaje": "Aprende a disfrutar los cambios sin exigirles respuestas inmediatas.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP138",
@@ -1993,11 +2037,15 @@
   {
     "id": "CAP185",
     "nombre": "Gel Fluido Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 47500,
     "imagen": "catalogo/imagenes/cap185.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Moldea sin perder tu esencia.",
+    "descripcion": "Gel fluido Ponto para complementar la definición y el acabado del peinado.",
+    "mensaje": "Adaptarte a nuevas circunstancias no significa renunciar a tus principios.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP020",
@@ -2052,11 +2100,15 @@
   {
     "id": "CAP188",
     "nombre": "Tratamientos 3 En 1 Ponto",
-    "marca": "",
+    "marca": "Ponto",
     "precio": 49000,
     "imagen": "catalogo/imagenes/cap188.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tres posibilidades para tu cuidado.",
+    "descripcion": "Tratamiento capilar 3 en 1 Ponto, de uso multifuncional según las indicaciones de la presentación elegida.",
+    "mensaje": "Reconoce las distintas capacidades que has descubierto en cada etapa de tu vida.",
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
   },
   {
     "id": "CAP021",
