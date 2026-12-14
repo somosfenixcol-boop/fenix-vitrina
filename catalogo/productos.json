@@ -2051,11 +2051,16 @@
   {
     "id": "CAP014",
     "nombre": "Mascarilla Karseell",
-    "marca": "",
+    "marca": "Karseell",
     "precio": 56500,
     "imagen": "catalogo/imagenes/cap014.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Devuélvele protagonismo a tu cabello.",
+    "descripcion": "La mascarilla Karseell de la línea Collagen está orientada a acondicionar el cabello seco o maltratado, mejorar su suavidad y aportar brillo. La marca destaca el aceite de argán en su fórmula.",
+    "mensaje": "No necesitas volver a ser quien eras para sentir que has sanado.",
+    "fuente": "https://www.karseell.com/products/",
+    "verificacion": "Beneficios generales de la línea consultados; presentación exacta pendiente de cotejar con el envase."
   },
   {
     "id": "CAP158",
@@ -2195,11 +2200,16 @@
   {
     "id": "CAP015",
     "nombre": "Aceite Karseell",
-    "marca": "",
+    "marca": "Karseell",
     "precio": 60500,
     "imagen": "catalogo/imagenes/cap015.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un toque de luz para finalizar.",
+    "descripcion": "El aceite capilar Karseell complementa el peinado con un acabado luminoso y suave. La línea de argán está orientada al cuidado de las puntas y al control del frizz.",
+    "mensaje": "Que nunca te falten motivos para reconocer lo bueno que hay en ti.",
+    "fuente": "https://www.karseell.com/products/",
+    "verificacion": "Beneficios generales de la línea consultados; presentación exacta pendiente de cotejar con el envase."
   },
   {
     "id": "CAP072",
@@ -2280,29 +2290,44 @@
   {
     "id": "CAP012",
     "nombre": "Acondicionador Karseell",
-    "marca": "",
+    "marca": "Karseell",
     "precio": 67500,
     "imagen": "catalogo/imagenes/cap012.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad en cada encuentro.",
+    "descripcion": "El acondicionador Karseell complementa el lavado y facilita el desenredado, especialmente en rutinas enfocadas en mejorar la manejabilidad del cabello.",
+    "mensaje": "Permítete recibir el cariño que tantas veces has ofrecido sin medida.",
+    "fuente": "https://www.karseell.com/products/",
+    "verificacion": "Beneficios generales de la línea consultados; presentación exacta pendiente de cotejar con el envase."
   },
   {
     "id": "CAP013",
     "nombre": "Shampoo Karseell",
-    "marca": "",
+    "marca": "Karseell",
     "precio": 67500,
     "imagen": "catalogo/imagenes/cap013.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Renueva tu ritual de belleza.",
+    "descripcion": "El shampoo Karseell limpia el cabello y prepara la fibra para los tratamientos posteriores. La marca ofrece líneas de limpieza enfocadas en el cuidado del cabello reseco.",
+    "mensaje": "No necesitas esperar a que todo esté en orden para comenzar a disfrutar tu vida.",
+    "fuente": "https://www.karseell.com/products/",
+    "verificacion": "Beneficios generales de la línea consultados; presentación exacta pendiente de cotejar con el envase."
   },
   {
     "id": "CAP011",
     "nombre": "Karseell Rojo",
-    "marca": "",
+    "marca": "Karseell",
     "precio": 71000,
     "imagen": "catalogo/imagenes/cap011.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Atrévete a descubrir una nueva versión de ti.",
+    "descripcion": "La referencia roja de Karseell forma parte de nuestra selección de cuidado capilar. Consulta las indicaciones de su envase para incorporarla correctamente a tu rutina.",
+    "mensaje": "Que el coraje de elegirte sea más grande que el temor a decepcionar a otros.",
+    "fuente": "https://www.karseell.com/products/",
+    "verificacion": "Identidad y fórmula exactas de la referencia roja pendientes de confirmar."
   },
   {
     "id": "CAP152",
