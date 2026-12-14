@@ -896,29 +896,44 @@
   {
     "id": "CAP161",
     "nombre": "Suero Reconstructor Capilar Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap161.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Recupera el encanto de tus puntas.",
+    "descripcion": "Suero con coco y proteína hidrolizada para acondicionar la fibra y ayudar a protegerla frente al calor.",
+    "mensaje": "Tus cicatrices no tienen que ser el final de tu relato.",
+    "fuente": "https://clickhair.com.co/collections/cuidado-capilar/products/kit-sos-reparacion",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP164",
     "nombre": "Perfumes Capilares Nueva Coleccion Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap164.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Descubre una esencia diferente.",
+    "descripcion": "Colección de fragancias para el cabello, ideal para complementar el arreglo personal con el aroma de tu elección.",
+    "mensaje": "Date la oportunidad de conocer versiones de ti que aún no has explorado.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Referencia del catálogo FÉNIX; variante, notas aromáticas o fórmula exacta pendientes de confirmar."
   },
   {
     "id": "CAP165",
     "nombre": "Perfumes Capilares Flowers Violeta Candy Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap165.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Entre flores y dulzura.",
+    "descripcion": "Colección de perfumes capilares Flowers, Violeta y Candy, con alternativas de fragancia según la referencia elegida.",
+    "mensaje": "Conserva tu sensibilidad incluso cuando la vida te exija firmeza.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Referencia del catálogo FÉNIX; variante, notas aromáticas o fórmula exacta pendientes de confirmar."
   },
   {
     "id": "CAP169",
@@ -1157,20 +1172,30 @@
   {
     "id": "CAP157",
     "nombre": "Acondicionador Miel Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap157.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad con un toque de miel.",
+    "descripcion": "Acondicionador de la línea miel para facilitar el peinado y cuidar el cabello con tendencia al frizz.",
+    "mensaje": "También mereces los detalles que preparas con tanto amor para otros.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP160",
     "nombre": "Acondicionador Aji 4 En 1 Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap160.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cuatro razones para renovar tu ritual.",
+    "descripcion": "Acondicionador de ají 4 en 1, orientado a mejorar la suavidad y controlar el encrespamiento después del lavado.",
+    "mensaje": "No confundas avanzar despacio con permanecer en el mismo lugar.",
+    "fuente": "https://clickhair.com.co/collections/cuidado-capilar/products/kit-sos-reparacion",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP170",
@@ -1252,11 +1277,16 @@
   {
     "id": "CAP154",
     "nombre": "Shampoo Cabello Graso Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 42000,
     "imagen": "catalogo/imagenes/cap154.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una sensación de renovación.",
+    "descripcion": "Shampoo destinado al lavado del cabello graso y a retirar el exceso de sebo.",
+    "mensaje": "Soltar lo que te pesa puede abrir espacio para algo inesperadamente bueno.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Referencia del catálogo FÉNIX; variante, notas aromáticas o fórmula exacta pendientes de confirmar."
   },
   {
     "id": "CAP026",
@@ -1324,20 +1354,30 @@
   {
     "id": "CAP153",
     "nombre": "Energizante Capilar Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap153.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un impulso para tu rutina.",
+    "descripcion": "Tratamiento multivitamínico de aplicación previa al lavado, orientado al cuidado de medios y puntas.",
+    "mensaje": "Recuerda que pedir ayuda también es una manera de seguir adelante.",
+    "fuente": "https://clickhair.com.co/collections/cuidado-capilar/products/kit-sos-reparacion",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP155",
     "nombre": "Shampoo Miel Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap155.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Brillo que acompaña tu esencia.",
+    "descripcion": "Shampoo de miel brillo intenso, diseñado para limpiar y complementar el cuidado del cabello seco o encrespado.",
+    "mensaje": "Que tu alegría no dependa de la aprobación de quienes te rodean.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP085",
@@ -1624,11 +1664,16 @@
   {
     "id": "CAP163",
     "nombre": "Perfume Capilar Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 44000,
     "imagen": "catalogo/imagenes/cap163.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tu esencia en cada movimiento.",
+    "descripcion": "Fragancia de uso capilar para refrescar el aroma del cabello durante el día.",
+    "mensaje": "Deja que tus decisiones hablen de tus valores y no de tus temores.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP024",
@@ -1682,11 +1727,16 @@
   {
     "id": "CAP156",
     "nombre": "Kit Mini Perfumes X3 Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 45000,
     "imagen": "catalogo/imagenes/cap156.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tres maneras de expresar tu esencia.",
+    "descripcion": "Estuche de tres perfumes capilares en formato mini, práctico para llevar contigo o regalar.",
+    "mensaje": "Compartir momentos sencillos puede ser una forma extraordinaria de amar.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Referencia del catálogo FÉNIX; variante, notas aromáticas o fórmula exacta pendientes de confirmar."
   },
   {
     "id": "CAP027",
@@ -1887,20 +1937,30 @@
   {
     "id": "CAP162",
     "nombre": "Termoprotector Leche Y Miel Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 47000,
     "imagen": "catalogo/imagenes/cap162.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cuida tu cabello antes del calor.",
+    "descripcion": "Termoprotector bifásico de leche y miel para preparar el cabello antes del uso de herramientas térmicas.",
+    "mensaje": "Poner límites a tiempo también es una forma de construir bienestar.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP159",
     "nombre": "Mascarilla Capilar Miel Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 47500,
     "imagen": "catalogo/imagenes/cap159.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un momento de brillo y nutrición.",
+    "descripcion": "Mascarilla de miel brillo intenso, orientada a acondicionar el cabello y mejorar su apariencia luminosa.",
+    "mensaje": "No olvides reconocer todo lo que has aprendido mientras intentabas sanar.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP185",
@@ -1927,7 +1987,12 @@
     "precio": 48500,
     "imagen": "catalogo/imagenes/cap002.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cuidado que comienza en el lavado.",
+    "descripcion": "Shampoo de leche y proteínas de la línea de cuidado reparador, pensado para limpiar el cabello y complementar su acondicionamiento.",
+    "mensaje": "Tu valor permanece intacto incluso en los días en que necesitas apoyo.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP003",
@@ -2085,11 +2150,16 @@
   {
     "id": "CAP158",
     "nombre": "Miel Para El Cabello Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 56500,
     "imagen": "catalogo/imagenes/cap158.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un acabado dorado.",
+    "descripcion": "Miel capilar con argán para suavizar las puntas y dar un acabado brillante al peinado.",
+    "mensaje": "La gratitud por lo que tienes puede convivir con las ganas de alcanzar algo más.",
+    "fuente": "https://clickhair.com.co/collections/cuidado-capilar/products/kit-sos-reparacion",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP216",
@@ -2175,20 +2245,30 @@
   {
     "id": "CAP166",
     "nombre": "Perfume Capilar Masmelo Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 57500,
     "imagen": "catalogo/imagenes/cap166.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un instante de dulzura.",
+    "descripcion": "Perfume capilar Masmelo, una propuesta de fragancia inspirada en una identidad dulce y divertida.",
+    "mensaje": "No dejes que las preocupaciones te hagan olvidar cómo disfrutar.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Referencia del catálogo FÉNIX; variante, notas aromáticas o fórmula exacta pendientes de confirmar."
   },
   {
     "id": "CAP167",
     "nombre": "Perfume Capilar Pistacho Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 57500,
     "imagen": "catalogo/imagenes/cap167.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una esencia fuera de lo habitual.",
+    "descripcion": "Perfume capilar Pistacho, una alternativa aromática de identidad gourmand para complementar tu estilo.",
+    "mensaje": "Atrévete a elegir lo que te gusta sin justificar cada decisión.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Referencia del catálogo FÉNIX; variante, notas aromáticas o fórmula exacta pendientes de confirmar."
   },
   {
     "id": "CAP059",
@@ -2352,11 +2432,16 @@
   {
     "id": "CAP152",
     "nombre": "Perfume Dani Click Hair",
-    "marca": "",
+    "marca": "Click Hair",
     "precio": 73000,
     "imagen": "catalogo/imagenes/cap152.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una presencia con personalidad.",
+    "descripcion": "Perfume capilar y corporal de la colaboración de Click Hair con Dani Duke, pensado para acompañar tu arreglo personal.",
+    "mensaje": "La autenticidad se nota cuando tus elecciones reflejan quién eres.",
+    "fuente": "https://clickhair.com.co/collections/todos-los-productos",
+    "verificacion": "Descripción contrastada con catálogo general de la marca; presentación exacta pendiente de cotejar."
   },
   {
     "id": "CAP081",
