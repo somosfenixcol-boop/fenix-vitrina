@@ -137,11 +137,15 @@
   {
     "id": "CAP084",
     "nombre": "Perfume Capilar Mariana Zapata",
-    "marca": "",
+    "marca": "By Mariana Zapata",
     "precio": 26000,
     "imagen": "catalogo/imagenes/cap084.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Que tu esencia permanezca incluso después de partir.",
+    "descripcion": "El perfume capilar de By Mariana Zapata complementa tu rutina con fragancia, brillo y suavidad. La línea ofrece aromas Candy, Coco y Sandía y fórmulas con termoprotección, según el fabricante.",
+    "mensaje": "No necesitas hacer ruido para dejar huella. La autenticidad tiene su propia manera de permanecer.",
+    "fuente": "https://bymarianazapata.com/collections/all"
   },
   {
     "id": "CC112",
@@ -164,11 +168,15 @@
   {
     "id": "CAP083",
     "nombre": "Kit Viajero Mariana Zapata",
-    "marca": "",
+    "marca": "By Mariana Zapata",
     "precio": 29000,
     "imagen": "catalogo/imagenes/cap083.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Lleva contigo el placer de cuidarte.",
+    "descripcion": "El kit viajero de By Mariana Zapata reúne shampoo y acondicionador en formato de 100 ml cada uno, una alternativa práctica para continuar tu rutina capilar fuera de casa.",
+    "mensaje": "Cambiar de lugar también puede enseñarte a encontrarte. Lleva contigo lo que te hace bien.",
+    "fuente": "https://bymarianazapata.com/collections/all"
   },
   {
     "id": "CAP092",
@@ -1640,11 +1648,15 @@
   {
     "id": "CAP082",
     "nombre": "Mascarilla Frutas Mariana Zapata",
-    "marca": "",
+    "marca": "By Mariana Zapata",
     "precio": 52500,
     "imagen": "catalogo/imagenes/cap082.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale a tu cabello una nueva oportunidad.",
+    "descripcion": "La mascarilla nutritiva de By Mariana Zapata reúne aguacate, banano, piña, fresa, papaya y biotina. Su fórmula está orientada a nutrir el cabello seco o maltratado, mejorar su suavidad y brillo y ayudar a disminuir el quiebre.",
+    "mensaje": "No confundas una etapa difícil con el final de tu historia. Todavía tienes mucho por florecer.",
+    "fuente": "https://bymarianazapata.com/products/mascarilla-capilar"
   },
   {
     "id": "CAP211",
