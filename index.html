@@ -1043,6 +1043,22 @@ function mostrarProductosFenix(categoria = categoriaCatalogoFenix) {
   `).join("");
 }
 
+function recomendacionesFenix(p,items){
+ const norm=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+ const types=["shampoo","acondicionador","mascarilla","tratamiento","tonico","aceite","rubor","base","corrector","polvo","brocha","esponja","labial","pestanina","delineador","jabon","serum","perfume","kit"];
+ const type=x=>types.find(t=>norm(x.nombre).includes(t))||"";
+ const words=x=>norm(x.nombre).split(/[^a-z0-9]+/).filter(w=>w.length>3&&!types.includes(w)&&!["para","cabello","cuidado","crema","maquillaje"].includes(w));
+ const same=x=>!!norm(p.marca)&&norm(p.marca)===norm(x.marca);
+ const overlap=x=>words(x).filter(w=>words(p).includes(w)).length;
+ const pool=items.filter(x=>x.id!==p.id&&!(x.stock!=null&&Number(x.stock)<=0));
+ const used=new Set();
+ const pick=(filter,score)=>pool.filter(x=>!used.has(x.id)&&filter(x)).sort((a,b)=>score(b)-score(a)||Math.abs(a.precio-p.precio)-Math.abs(b.precio-p.precio)).slice(0,4).map(x=>(used.add(x.id),x));
+ return [
+ {title:"Complementa tu selección",items:pick(x=>x.subcategoria===p.subcategoria&&type(x)&&type(p)&&type(x)!==type(p)&&(same(x)||overlap(x)>0),x=>10*Number(same(x))+overlap(x))},
+ {title:"Descubre más de esta marca",items:pick(same,x=>10*Number(x.subcategoria===p.subcategoria)+overlap(x))},
+ {title:"También te puede encantar",items:pick(x=>x.subcategoria===p.subcategoria,x=>10*Number(type(x)===type(p)&&!!type(p))+overlap(x))}
+ ].filter(g=>g.items.length);
+}
 function mostrarFichaFenix(){
  const p=catalogoFenix.find(x=>x.id===fichaId);
  const el=document.getElementById("productosFenix");
@@ -1053,8 +1069,8 @@ function mostrarFichaFenix(){
  document.title=p.nombre+" | FÉNIX";
  document.getElementById("fenixCatalogTitle").textContent=nombresCatalogo[categoriaVisible(p)];
  const back=document.querySelector("#fenixCatalogHeading a");if(back)back.href="?categoria="+encodeURIComponent(categoriaVisible(p));
- const related=catalogoFenix.filter(x=>x.id!==p.id&&x.categoria===p.categoria&&x.subcategoria===p.subcategoria).sort((a,b)=>Number(b.marca===p.marca&&!!p.marca)-Number(a.marca===p.marca&&!!p.marca)||Math.abs(a.precio-p.precio)-Math.abs(b.precio-p.precio)).slice(0,4);
- el.innerHTML=`<div class="ficha-layout"><div><button class="ficha-photo" id="fichaZoom" aria-label="Ampliar fotografía"><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></button><p class="ficha-hint">Pulsa la imagen para ampliarla</p></div><div class="ficha-info"><p class="kicker">${e(p.subcategoria)}</p><h1>${e(p.nombre)}</h1>${p.marca?'<p>'+e(p.marca)+'</p>':''}<p class="ficha-price">${money(p.precio)}</p>${p.frase?'<p class="ficha-frase">'+e(p.frase)+'</p>':''}${p.descripcion?'<p>'+e(p.descripcion)+'</p>':''}<label for="fichaCantidad">Cantidad</label><div class="ficha-qty"><button id="fichaMenos" type="button" aria-label="Reducir cantidad">−</button><input id="fichaCantidad" type="number" min="1" max="99" value="1"><button id="fichaMas" type="button" aria-label="Aumentar cantidad">+</button></div><button class="add-to-cart" data-ficha="1" data-product-id="${e(p.id)}">Agregar al carrito</button><button id="fichaFav" class="ficha-fav" type="button"></button>${p.mensaje?'<div class="ficha-mensaje"><p>“'+e(p.mensaje)+'”</p><strong>F É N I X</strong><small>Renace a tu manera.</small></div>':''}</div></div><dialog id="fichaDialog"><button id="fichaCerrar" aria-label="Cerrar fotografía">×</button><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></dialog><h2 class="ficha-related-title">También te puede encantar</h2><div class="ficha-related">${related.map(x=>'<a class="ficha-link" href="'+url(x)+'"><img loading="lazy" src="'+e(x.imagen)+'" alt="'+e(x.nombre)+'"><h3>'+e(x.nombre)+'</h3><p>'+money(x.precio)+'</p></a>').join("")}</div>`;
+ const related=recomendacionesFenix(p,catalogoFenix);
+ el.innerHTML=`<div class="ficha-layout"><div><button class="ficha-photo" id="fichaZoom" aria-label="Ampliar fotografía"><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></button><p class="ficha-hint">Pulsa la imagen para ampliarla</p></div><div class="ficha-info"><p class="kicker">${e(p.subcategoria)}</p><h1>${e(p.nombre)}</h1>${p.marca?'<p>'+e(p.marca)+'</p>':''}<p class="ficha-price">${money(p.precio)}</p>${p.frase?'<p class="ficha-frase">'+e(p.frase)+'</p>':''}${p.descripcion?'<p>'+e(p.descripcion)+'</p>':''}<label for="fichaCantidad">Cantidad</label><div class="ficha-qty"><button id="fichaMenos" type="button" aria-label="Reducir cantidad">−</button><input id="fichaCantidad" type="number" min="1" max="99" value="1"><button id="fichaMas" type="button" aria-label="Aumentar cantidad">+</button></div><button class="add-to-cart" data-ficha="1" data-product-id="${e(p.id)}">Agregar al carrito</button><button id="fichaFav" class="ficha-fav" type="button"></button>${p.mensaje?'<div class="ficha-mensaje"><p>“'+e(p.mensaje)+'”</p><strong>F É N I X</strong><small>Renace a tu manera.</small></div>':''}</div></div><dialog id="fichaDialog"><button id="fichaCerrar" aria-label="Cerrar fotografía">×</button><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></dialog>${related.map(g=>'<section><h2 class="ficha-related-title">'+e(g.title)+'</h2><div class="ficha-related">'+g.items.map(x=>'<a class="ficha-link" href="'+url(x)+'"><img loading="lazy" src="'+e(x.imagen)+'" alt="'+e(x.nombre)+'"><h3>'+e(x.nombre)+'</h3><p>'+money(x.precio)+'</p></a>').join("")+'</div></section>').join("")}`;
  const q=document.getElementById("fichaCantidad");document.getElementById("fichaMenos").onclick=()=>q.value=Math.max(1,(Number(q.value)||1)-1);document.getElementById("fichaMas").onclick=()=>q.value=Math.min(99,(Number(q.value)||1)+1);
  const d=document.getElementById("fichaDialog");document.getElementById("fichaZoom").onclick=()=>d.showModal();document.getElementById("fichaCerrar").onclick=()=>d.close();d.onclick=ev=>{if(ev.target===d)d.close()};
  const f=document.getElementById("fichaFav");f.dataset.favoriteId=p.id;refreshFavoriteButtons();
