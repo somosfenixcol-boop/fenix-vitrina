@@ -47,9 +47,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Tu cuidado, siempre a mano.",
-    "descripcion": "Estuche pequeño Nasy de 60 g, una presentación compacta cuyo contenido y modo de uso deben confirmarse en el envase.",
+    "descripcion": "Estuche Nasy de 60 g en formato compacto, una opción para incorporar a tu colección de cuidado personal. Consulta el contenido y modo de uso en el empaque.",
     "mensaje": "Lleva contigo aquello que te hace sentir bien.",
-    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante. Descripción anterior conservada para revisión interna: Estuche pequeño Nasy de 60 g, una presentación compacta cuyo contenido y modo de uso deben confirmarse en el envase."
   },
   {
     "id": "CAP_CERA_CAPILAR_ANTIFRIZZ_IKT_75G",
@@ -457,7 +457,7 @@
     "subcategoria": "Capilar",
     "frase": "Suavidad en cada paso.",
     "descripcion": "Acondicionador de romero para complementar el lavado y facilitar el desenredo — Menta Hair.",
-    "mensaje": "Florece a tu propio ritmo.",
+    "mensaje": "La paciencia también transforma tus días.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -780,7 +780,7 @@
     "subcategoria": "Capilar",
     "frase": "Cultiva tu rutina desde la raíz.",
     "descripcion": "Shampoo pro crecimiento de arroz para la limpieza del cuero cabelludo dentro de una rutina enfocada en el cuidado del crecimiento — Menta Hair.",
-    "mensaje": "Tu esencia merece cuidado en cada etapa.",
+    "mensaje": "Celebra la fuerza de volver a empezar.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -793,7 +793,7 @@
     "subcategoria": "Capilar",
     "frase": "Cuida tu fuerza desde la raíz.",
     "descripcion": "Shampoo fortalecedor de cebolla para acompañar una rutina de limpieza y cuidado del cabello frágil — Menta Hair.",
-    "mensaje": "Dedicarte tiempo también es avanzar.",
+    "mensaje": "Haz de tu constancia un motivo de orgullo.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -806,7 +806,7 @@
     "subcategoria": "Capilar",
     "frase": "Frescura para empezar de nuevo.",
     "descripcion": "Shampoo anticaspa para la limpieza del cuero cabelludo con tendencia a la caspa — Menta Hair.",
-    "mensaje": "Tu belleza no necesita comparaciones.",
+    "mensaje": "Tu bienestar merece un lugar en tu agenda.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -819,7 +819,7 @@
     "subcategoria": "Capilar",
     "frase": "Define tu esencia natural.",
     "descripcion": "Gelatina natural para moldear rizos y dar forma al peinado — Menta Hair.",
-    "mensaje": "Tu esencia merece cuidado en cada etapa.",
+    "mensaje": "Abraza la forma en que eliges expresarte.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -832,7 +832,7 @@
     "subcategoria": "Capilar",
     "frase": "Cada raíz merece atención.",
     "descripcion": "Tónico capilar Capilmax para incorporar al cuidado del cuero cabelludo según las instrucciones del fabricante — Menta Hair.",
-    "mensaje": "Tu belleza no necesita comparaciones.",
+    "mensaje": "Cada avance merece ser reconocido.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -1134,7 +1134,7 @@
     "subcategoria": "Capilar",
     "frase": "Celebra cada curva.",
     "descripcion": "Tratamiento para rizos que complementa el acondicionamiento del cabello rizado — Menta Hair.",
-    "mensaje": "Florece a tu propio ritmo.",
+    "mensaje": "Que tus decisiones nazcan del cariño propio.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -1147,7 +1147,7 @@
     "subcategoria": "Capilar",
     "frase": "Peina con libertad.",
     "descripcion": "Crema de peinar Dual Argán para facilitar el manejo y acabado del peinado — Menta Hair.",
-    "mensaje": "Tu esencia merece cuidado en cada etapa.",
+    "mensaje": "Encuentra belleza en tus procesos cotidianos.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -1173,7 +1173,7 @@
     "subcategoria": "Capilar",
     "frase": "Rizos con personalidad.",
     "descripcion": "Shampoo Chocotella para limpiar el cabello rizado y preparar tu rutina de definición — Menta Hair.",
-    "mensaje": "Cada pequeño ritual es una forma de elegirte.",
+    "mensaje": "Date permiso de disfrutar tu autenticidad.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -1240,7 +1240,7 @@
     "subcategoria": "Capilar",
     "frase": "Ilumina tu rutina.",
     "descripcion": "Tratamiento acondicionador aclarante para quienes buscan incorporar un cuidado orientado a realzar tonos claros; el efecto exacto debe consultarse en el envase — Menta Hair.",
-    "mensaje": "Tu belleza no necesita comparaciones.",
+    "mensaje": "Tu camino no tiene que parecerse al de nadie.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -1358,7 +1358,7 @@
     "subcategoria": "Capilar",
     "frase": "Una pausa llena de vitalidad.",
     "descripcion": "Tratamiento Cóctel de Frutas para consentir tu melena y complementar su acondicionamiento — Menta Hair.",
-    "mensaje": "Cada pequeño ritual es una forma de elegirte.",
+    "mensaje": "Cultiva momentos que te llenen de energía.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -1371,7 +1371,7 @@
     "subcategoria": "Capilar",
     "frase": "Devuélvele atención a tu melena.",
     "descripcion": "Repolarizador capilar para complementar una rutina de cuidado intensivo del cabello — Menta Hair.",
-    "mensaje": "Dedicarte tiempo también es avanzar.",
+    "mensaje": "Reconoce la valentía de intentarlo otra vez.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2140,9 +2140,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Ondas que hablan de ti.",
-    "descripcion": "Referencia Soy Ondulada de Mi Dulce Pelo, destinada al cuidado del cabello ondulado; el tipo exacto de producto debe confirmarse en su envase.",
+    "descripcion": "Soy Ondulada de Mi Dulce Pelo, una referencia dedicada a las rutinas de cuidado del cabello ondulado. Sigue las indicaciones de su presentación.",
     "mensaje": "Aprende a disfrutar los cambios sin exigirles respuestas inmediatas.",
-    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante."
+    "verificacion": "Descripción basada en nombre de referencia del catálogo FÉNIX; ingredientes, tamaños exactos y beneficios adicionales pendientes de verificación con fabricante. Descripción anterior conservada para revisión interna: Referencia Soy Ondulada de Mi Dulce Pelo, destinada al cuidado del cabello ondulado; el tipo exacto de producto debe confirmarse en su envase."
   },
   {
     "id": "CAP138",
@@ -2356,9 +2356,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Dale atención a tu melena sin prisas.",
-    "descripcion": "Mascarilla Control Caída para complementar el acondicionamiento dentro de una rutina enfocada en la caída capilar, sin prometer resultados terapéuticos.",
+    "descripcion": "Mascarilla Control Caída para complementar el acondicionamiento del cabello dentro de una rutina de cuidado capilar.",
     "mensaje": "Tu bienestar vale más que cualquier resultado inmediato.",
-    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante. Descripción anterior conservada para revisión interna: Mascarilla Control Caída para complementar el acondicionamiento dentro de una rutina enfocada en la caída capilar, sin prometer resultados terapéuticos."
   },
   {
     "id": "CAP033",
@@ -2449,7 +2449,7 @@
     "subcategoria": "Capilar",
     "frase": "Más momentos de cuidado.",
     "descripcion": "Shampoo de romero de 1000 ml para integrar la limpieza capilar a tu rutina habitual — Menta Hair.",
-    "mensaje": "Cada pequeño ritual es una forma de elegirte.",
+    "mensaje": "Haz de tus rutinas un encuentro contigo.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2462,7 +2462,7 @@
     "subcategoria": "Capilar",
     "frase": "Haz del cuidado una costumbre.",
     "descripcion": "Shampoo de aminoácidos y colágeno de 1000 ml para complementar la limpieza y cuidado de tu melena — Menta Hair.",
-    "mensaje": "Florece a tu propio ritmo.",
+    "mensaje": "El tiempo que inviertes en ti tiene valor.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2475,7 +2475,7 @@
     "subcategoria": "Capilar",
     "frase": "Fortaleza en tu rutina diaria.",
     "descripcion": "Shampoo fortalecedor de cebolla de 1000 ml para una rutina de limpieza enfocada en el cuidado del cabello — Menta Hair.",
-    "mensaje": "Dedicarte tiempo también es avanzar.",
+    "mensaje": "Sigue construyendo la vida que deseas.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2488,7 +2488,7 @@
     "subcategoria": "Capilar",
     "frase": "Tus rizos merecen protagonismo.",
     "descripcion": "Shampoo Chocotella para rizos en presentación grande, ideal para complementar tu rutina de lavado — Menta Hair.",
-    "mensaje": "Tu belleza no necesita comparaciones.",
+    "mensaje": "Celebra aquello que te hace diferente.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2501,7 +2501,7 @@
     "subcategoria": "Capilar",
     "frase": "Una sensación de limpieza renovada.",
     "descripcion": "Shampoo anticaspa Carbón en presentación grande para el cuidado del cuero cabelludo con tendencia a la caspa — Menta Hair.",
-    "mensaje": "Tu esencia merece cuidado en cada etapa.",
+    "mensaje": "Escucha tus necesidades con amabilidad.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2555,7 +2555,7 @@
     "subcategoria": "Capilar",
     "frase": "Que tus rizos sean protagonistas.",
     "descripcion": "Bombonera Rizos Explosivos para complementar el ritual de cuidado del cabello rizado — Menta Hair.",
-    "mensaje": "Cada pequeño ritual es una forma de elegirte.",
+    "mensaje": "Tu creatividad puede renovar lo cotidiano.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2568,7 +2568,7 @@
     "subcategoria": "Capilar",
     "frase": "Regálale una pausa a tu melena.",
     "descripcion": "Bombonera Miracle Barro Milagroso para incorporar a tu rutina de tratamiento capilar — Menta Hair.",
-    "mensaje": "Florece a tu propio ritmo.",
+    "mensaje": "Confía en la posibilidad de nuevos comienzos.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2581,7 +2581,7 @@
     "subcategoria": "Capilar",
     "frase": "Consiente tu cabello sin prisas.",
     "descripcion": "Bombonera Mayonesa Capilar para complementar el acondicionamiento y cuidado de tu melena — Menta Hair.",
-    "mensaje": "Dedicarte tiempo también es avanzar.",
+    "mensaje": "Elige hábitos que acompañen tus propósitos.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2594,7 +2594,7 @@
     "subcategoria": "Capilar",
     "frase": "Un toque frutal para tu ritual.",
     "descripcion": "Bombonera Cóctel de Frutas para acompañar tu rutina de tratamiento capilar — Menta Hair.",
-    "mensaje": "Tu belleza no necesita comparaciones.",
+    "mensaje": "Disfruta lo sencillo sin dejar de soñar.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2607,7 +2607,7 @@
     "subcategoria": "Capilar",
     "frase": "Renueva tus momentos de cuidado.",
     "descripcion": "Bombonera Zanahoria para complementar el tratamiento habitual de tu cabello — Menta Hair.",
-    "mensaje": "Tu esencia merece cuidado en cada etapa.",
+    "mensaje": "Que cada día te encuentre más cerca de ti.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2620,7 +2620,7 @@
     "subcategoria": "Capilar",
     "frase": "Un momento tropical para ti.",
     "descripcion": "Bombonera Coco para incorporar a tu ritual de acondicionamiento capilar — Menta Hair.",
-    "mensaje": "Cada pequeño ritual es una forma de elegirte.",
+    "mensaje": "Haz del descanso una parte de tu crecimiento.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2633,7 +2633,7 @@
     "subcategoria": "Capilar",
     "frase": "Cuida tu melena con intención.",
     "descripcion": "Bombonera Cebolla para complementar una rutina de cuidado capilar — Menta Hair.",
-    "mensaje": "Florece a tu propio ritmo.",
+    "mensaje": "Tu dedicación merece reconocimiento.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2644,9 +2644,9 @@
     "imagen": "catalogo/imagenes/cap223.webp",
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
-    "frase": "Haz del cuidado un nuevo comienzo.",
+    "frase": "Repolarización: un ritual para renovar tu rutina.",
     "descripcion": "Bombonera Repolarizador para complementar una rutina de tratamiento intensivo del cabello — Menta Hair.",
-    "mensaje": "Dedicarte tiempo también es avanzar.",
+    "mensaje": "Renueva tus ganas de descubrir el mundo.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones y beneficios específicos pendientes de confirmar con el fabricante."
   },
   {
@@ -2890,9 +2890,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Construye un ritual desde la raíz.",
-    "descripcion": "Kit Cebolla, conjunto de cuidado capilar de esta línea; sus productos y cantidades deben confirmarse antes de la compra.",
+    "descripcion": "Kit Cebolla: reúne el cuidado capilar de esta línea en una presentación pensada para organizar tu rutina.",
     "mensaje": "Cada hábito amable contigo es una semilla de bienestar.",
-    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante. Descripción anterior conservada para revisión interna: Kit Cebolla, conjunto de cuidado capilar de esta línea; sus productos y cantidades deben confirmarse antes de la compra."
   },
   {
     "id": "CAP073",
@@ -2916,9 +2916,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Un ritual dedicado a consentirte.",
-    "descripcion": "Kit Ultranutritivo, conjunto orientado al cuidado acondicionador del cabello; verifica las referencias incluidas en su presentación.",
+    "descripcion": "Kit Ultranutritivo: una alternativa para complementar tu rutina de acondicionamiento y cuidado del cabello.",
     "mensaje": "También mereces recibir el cuidado que entregas.",
-    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante. Descripción anterior conservada para revisión interna: Kit Ultranutritivo, conjunto orientado al cuidado acondicionador del cabello; verifica las referencias incluidas en su presentación."
   },
   {
     "id": "CAP009",
@@ -2929,9 +2929,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Vuelve a darle atención a tu melena.",
-    "descripcion": "Kit Emergencia, conjunto de cuidado capilar orientado a complementar la rutina del cabello maltratado; contenido pendiente de confirmación.",
+    "descripcion": "Kit Emergencia: una propuesta de cuidado cosmético para acompañar la rutina del cabello maltratado.",
     "mensaje": "Un día difícil no define toda tu historia.",
-    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante. Descripción anterior conservada para revisión interna: Kit Emergencia, conjunto de cuidado capilar orientado a complementar la rutina del cabello maltratado; contenido pendiente de confirmación."
   },
   {
     "id": "CAP010",
@@ -2942,9 +2942,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Capilar",
     "frase": "Inspírate en un cuidado más consciente.",
-    "descripcion": "Kit Herbal, conjunto de cuidado capilar de la línea herbal; verifica los productos incluidos y sus ingredientes.",
+    "descripcion": "Kit Herbal: incorpora la línea herbal a tus rituales de cuidado capilar.",
     "mensaje": "Que tus elecciones reflejen la vida que quieres cultivar.",
-    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante. Descripción anterior conservada para revisión interna: Kit Herbal, conjunto de cuidado capilar de la línea herbal; verifica los productos incluidos y sus ingredientes."
   },
   {
     "id": "COR004",
@@ -3150,9 +3150,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Corporal",
     "frase": "Combina cuidado y aroma en un mismo ritual.",
-    "descripcion": "Estuche grande Valsy de splash y crema, con presentación de 250 ml indicada en el catálogo; confirma el volumen individual de cada producto.",
+    "descripcion": "Estuche grande Valsy de splash y crema, una combinación para disfrutar de tu rutina corporal y de fragancia.",
     "mensaje": "Regalarte detalles también es una forma de celebrar tu camino.",
-    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde. Descripción anterior conservada para revisión interna: Estuche grande Valsy de splash y crema, con presentación de 250 ml indicada en el catálogo; confirma el volumen individual de cada producto."
   },
   {
     "id": "CAP193",
@@ -3189,9 +3189,9 @@
     "categoria": "Cuidado capilar",
     "subcategoria": "Corporal",
     "frase": "Haz de tu ducha un momento especial.",
-    "descripcion": "Jabón corporal para la limpieza cotidiana de la piel; marca, formato y composición pendientes de confirmar.",
+    "descripcion": "Jabón corporal para acompañar la limpieza cotidiana y convertir el baño en un momento de cuidado personal.",
     "mensaje": "Incluso los comienzos más sencillos tienen valor.",
-    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde."
+    "verificacion": "Descripción basada en el catálogo FÉNIX; composición, aroma, instrucciones, beneficios y autenticidad pendientes de verificar. Se conserva la escritura de la marca registrada en el nombre cuando corresponde. Descripción anterior conservada para revisión interna: Jabón corporal para la limpieza cotidiana de la piel; marca, formato y composición pendientes de confirmar."
   },
   {
     "id": "CORP001",
@@ -3294,9 +3294,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Un momento dedicado a tu cuidado.",
-    "descripcion": "Parches de colágeno para ojos y labios, según su denominación comercial, para complementar una rutina de cuidado localizada siguiendo las instrucciones del envase.",
+    "descripcion": "Parches para ojos y labios de la referencia Colágeno, una opción para dedicar un momento de cuidado cosmético a estas zonas. Sigue las instrucciones del envase.",
     "mensaje": "Dedicarte tiempo también es una prioridad.",
-    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar."
+    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Parches de colágeno para ojos y labios, según su denominación comercial, para complementar una rutina de cuidado localizada siguiendo las instrucciones del envase."
   },
   {
     "id": "MAQ122",
@@ -3320,9 +3320,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Un trazo que transforma tu look.",
-    "descripcion": "Delineador tipo plumón 36H para dibujar líneas en los párpados; la duración anunciada requiere confirmación.",
+    "descripcion": "Delineador tipo plumón de la referencia 36H para crear trazos definidos y explorar distintos estilos de maquillaje ocular.",
     "mensaje": "Tu determinación marca el rumbo.",
-    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar."
+    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Delineador tipo plumón 36H para dibujar líneas en los párpados; la duración anunciada requiere confirmación."
   },
   {
     "id": "MAQ124",
@@ -3333,9 +3333,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Define tu expresión con precisión.",
-    "descripcion": "Lápiz de cejas 36H para rellenar y perfilar las cejas; duración pendiente de verificar.",
+    "descripcion": "Lápiz de cejas de la referencia 36H para perfilar, rellenar y dar definición visual a tu expresión.",
     "mensaje": "Sé constante con aquello que te importa.",
-    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar."
+    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Lápiz de cejas 36H para rellenar y perfilar las cejas; duración pendiente de verificar."
   },
   {
     "id": "MAQ130",
@@ -3412,7 +3412,7 @@
     "subcategoria": "Maquillaje",
     "frase": "Una sonrisa con su propia luz.",
     "descripcion": "Brillo Mágico Rimocoo para realzar visualmente los labios y complementar tus looks cotidianos.",
-    "mensaje": "Tu luz no depende de la aprobación de nadie.",
+    "mensaje": "Tu sonrisa merece existir por tus propios motivos.",
     "verificacion": "Basado en nombre y marca del catálogo; aroma, sabor, ingredientes, tonalidades, cambio de color y duración pendientes de confirmar."
   },
   {
@@ -3476,9 +3476,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Define sin añadir color.",
-    "descripcion": "Pestañina transparente con ácido hialurónico según su nombre comercial, para peinar y definir visualmente las pestañas; fórmula por confirmar.",
+    "descripcion": "Pestañina transparente para peinar y definir visualmente tus pestañas sin añadir color, de la referencia Ácido Hialurónico.",
     "mensaje": "Lo discreto también tiene presencia.",
-    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar."
+    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Pestañina transparente con ácido hialurónico según su nombre comercial, para peinar y definir visualmente las pestañas; fórmula por confirmar."
   },
   {
     "id": "MAQ012",
@@ -3528,9 +3528,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Un espacio para cuidar tus pestañas.",
-    "descripcion": "Tratamiento para pestañas Bioaqua para incorporar al cuidado cosmético siguiendo las indicaciones del fabricante, sin prometer crecimiento.",
+    "descripcion": "Tratamiento cosmético para pestañas Bioaqua, pensado para acompañar tu ritual de cuidado siguiendo las instrucciones del fabricante.",
     "mensaje": "Cuida tus procesos sin apresurarlos.",
-    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar."
+    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Descripción anterior conservada para revisión interna: Tratamiento para pestañas Bioaqua para incorporar al cuidado cosmético siguiendo las indicaciones del fabricante, sin prometer crecimiento."
   },
   {
     "id": "MAQ049",
@@ -3580,9 +3580,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Tres posibilidades para enmarcar tu mirada.",
-    "descripcion": "Sombra de cejas Lula 3 en 1 para rellenar y definir las cejas; confirma las funciones de su presentación.",
+    "descripcion": "Sombra de cejas Lula 3 en 1 para rellenar y definir visualmente las cejas con tu técnica favorita.",
     "mensaje": "Tu expresión merece libertad.",
-    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante. Descripción anterior conservada para revisión interna: Sombra de cejas Lula 3 en 1 para rellenar y definir las cejas; confirma las funciones de su presentación."
   },
   {
     "id": "MAQ075",
@@ -3671,9 +3671,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Brillo que complementa tu sonrisa.",
-    "descripcion": "Brillo labial Vitamina E Lula para dar luminosidad a los labios; confirma su fórmula en el envase.",
+    "descripcion": "Brillo labial Lula de la referencia Vitamina E para aportar luminosidad y complementar tus maquillajes de labios.",
     "mensaje": "Tu alegría merece hacerse visible.",
-    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante. Descripción anterior conservada para revisión interna: Brillo labial Vitamina E Lula para dar luminosidad a los labios; confirma su fórmula en el envase."
   },
   {
     "id": "MAQ055",
@@ -3684,9 +3684,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Descubre una manera distinta de llevar color.",
-    "descripcion": "Bálsamo labial pH Lula, referencia comercial de cuidado labial; el cambio de tono debe confirmarse con el fabricante.",
+    "descripcion": "Bálsamo labial pH Lula para incorporar a tu rutina de cuidado cosmético de labios.",
     "mensaje": "Permítete sorprenderte con quien estás llegando a ser.",
-    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante. Descripción anterior conservada para revisión interna: Bálsamo labial pH Lula, referencia comercial de cuidado labial; el cambio de tono debe confirmarse con el fabricante."
   },
   {
     "id": "MAQ003",
@@ -3788,9 +3788,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Cuatro en uno, una mirada a tu estilo.",
-    "descripcion": "Pestañina Prosa 4 en 1 para complementar el maquillaje de pestañas; las cuatro funciones deben confirmarse en el envase.",
+    "descripcion": "Pestañina Prosa 4 en 1 para realzar visualmente tus pestañas y dar protagonismo a tu mirada.",
     "mensaje": "Descubre la fuerza de tus múltiples talentos.",
-    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar."
+    "verificacion": "Descripción basada en nombre del catálogo; fórmula, tonos, duración, beneficios y contenido pendientes de verificar. Descripción anterior conservada para revisión interna: Pestañina Prosa 4 en 1 para complementar el maquillaje de pestañas; las cuatro funciones deben confirmarse en el envase."
   },
   {
     "id": "MAQ006",
@@ -3931,9 +3931,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Tu sonrisa, tu combinación favorita.",
-    "descripcion": "Kit de labios Lula para explorar distintas opciones de maquillaje labial; contenido exacto pendiente de confirmar.",
+    "descripcion": "Kit de labios Lula para explorar nuevas posibilidades de maquillaje labial y complementar tu colección.",
     "mensaje": "Tus palabras pueden abrir caminos.",
-    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante. Descripción anterior conservada para revisión interna: Kit de labios Lula para explorar distintas opciones de maquillaje labial; contenido exacto pendiente de confirmar."
   },
   {
     "id": "MAQ067",
@@ -3983,9 +3983,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Cejas definidas con tu sello.",
-    "descripcion": "Kit de betún de cejas Ani-K para rellenar y dar forma; confirma los accesorios incluidos.",
+    "descripcion": "Kit de betún de cejas Ani-K para rellenar, perfilar y personalizar la definición de tus cejas.",
     "mensaje": "Construye tu confianza con cada elección.",
-    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar. Descripción anterior conservada para revisión interna: Kit de betún de cejas Ani-K para rellenar y dar forma; confirma los accesorios incluidos."
   },
   {
     "id": "MAQ046",
@@ -4191,9 +4191,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Color en formato sérum.",
-    "descripcion": "Serum Blush Ani-K para incorporar color a las mejillas con la presentación indicada; confirma textura y fórmula.",
+    "descripcion": "Serum Blush Ani-K para incorporar un acento de color a tus mejillas y complementar el maquillaje del rostro.",
     "mensaje": "Haz del cambio una oportunidad para descubrirte.",
-    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar. Descripción anterior conservada para revisión interna: Serum Blush Ani-K para incorporar color a las mejillas con la presentación indicada; confirma textura y fórmula."
   },
   {
     "id": "MAQ013",
@@ -4321,9 +4321,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Cuida tus labios con intención.",
-    "descripcion": "Lip Balm Péptido para complementar el cuidado labial; composición pendiente de confirmar. Referencia Atenea.",
+    "descripcion": "Lip Balm Péptido Atenea para acompañar tu rutina de cuidado cosmético labial.",
     "mensaje": "Tu bienestar merece constancia.",
-    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar. Descripción anterior conservada para revisión interna: Lip Balm Péptido para complementar el cuidado labial; composición pendiente de confirmar. Referencia Atenea."
   },
   {
     "id": "MAQ022",
@@ -4529,9 +4529,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Maquillaje",
     "frase": "Color en un solo gesto.",
-    "descripcion": "Rubor Sublime en barra para dar color a las mejillas; tono pendiente de confirmar. Referencia Atenea.",
+    "descripcion": "Rubor Sublime en barra Atenea para aplicar color en las mejillas y complementar tu maquillaje.",
     "mensaje": "Elige sin miedo a cambiar de opinión.",
-    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar."
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, acabados no indicados, contenido y beneficios específicos pendientes de verificar. Descripción anterior conservada para revisión interna: Rubor Sublime en barra para dar color a las mejillas; tono pendiente de confirmar. Referencia Atenea."
   },
   {
     "id": "MAQ097",
@@ -4700,7 +4700,7 @@
     "frase": "Completa tu maquillaje con intención.",
     "descripcion": "Fijador Naba Extreme Fix de 120 ml para finalizar el maquillaje y complementar su fijación. Una presentación para incorporar a tu rutina de belleza.",
     "mensaje": "Disfruta cada paso de lo que construyes.",
-    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar. Posible duplicado de la otra referencia Naba 120 ml; conservar hasta confirmar fotografías y producto."
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar. Posible duplicado de la otra referencia Naba 120 ml; conservar hasta confirmar fotografías y producto. Auditoría: posible duplicado; comparar empaque y presentación antes de fusionar."
   },
   {
     "id": "MAQ063",
@@ -4713,7 +4713,7 @@
     "frase": "Extreme Fix: termina tu look a tu manera.",
     "descripcion": "Fijador de maquillaje Naba Extreme Fix de 120 ml para aplicar como paso final de tu rutina, siguiendo las indicaciones del envase.",
     "mensaje": "Haz que tus decisiones reflejen tus sueños.",
-    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar. Posible duplicado de la otra referencia Naba 120 ml; conservar hasta confirmar fotografías y producto."
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar. Posible duplicado de la otra referencia Naba 120 ml; conservar hasta confirmar fotografías y producto. Auditoría: posible duplicado; comparar empaque y presentación antes de fusionar."
   },
   {
     "id": "MAQ107",
@@ -4970,7 +4970,7 @@
     "imagen": "catalogo/imagenes/fac012.webp",
     "categoria": "Maquillaje",
     "subcategoria": "Facial",
-    "frase": "Pequeños rituales, grandes sonrisas.",
+    "frase": "Un espacio de cuidado para los más pequeños.",
     "descripcion": "Mascarillas faciales infantiles; confirma edad recomendada e ingredientes antes de usarlas, con supervisión adulta.",
     "mensaje": "Crecer también significa aprender a cuidarse.",
     "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
@@ -4997,9 +4997,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Facial",
     "frase": "Cuida tu piel sin esconderte.",
-    "descripcion": "Parches transparentes para acné, presentación de 72 unidades; confirma material e instrucciones de aplicación.",
+    "descripcion": "Parches transparentes para acné en presentación de 72 unidades. Utiliza sobre la piel según las instrucciones del fabricante.",
     "mensaje": "Un brote no define tu belleza.",
-    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos. Descripción anterior conservada para revisión interna: Parches transparentes para acné, presentación de 72 unidades; confirma material e instrucciones de aplicación."
   },
   {
     "id": "FAC028",
@@ -5259,7 +5259,7 @@
     "frase": "Prioriza el bienestar de tu piel.",
     "descripcion": "Crema Carotone 3 en 1 comercializada como aclarante. La composición y las tres funciones anunciadas requieren confirmación antes de recomendar su uso.",
     "mensaje": "No necesitas transformar tu apariencia para merecer cariño.",
-    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia."
+    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia. Auditoría: posible duplicado; comparar empaque y presentación antes de fusionar."
   },
   {
     "id": "CAP175",
@@ -5272,7 +5272,7 @@
     "frase": "Elige cuidarte con información.",
     "descripcion": "Crema Carotone 3 en 1 comercializada como aclarante. Esta referencia tiene el mismo nombre que otra del catálogo; su variante y composición están pendientes de confirmar.",
     "mensaje": "La belleza también está en reconocer y respetar tus diferencias.",
-    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia."
+    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia. Auditoría: posible duplicado; comparar empaque y presentación antes de fusionar."
   },
   {
     "id": "FAC006",
@@ -5283,9 +5283,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Facial",
     "frase": "Un ritual inspirado en la luminosidad.",
-    "descripcion": "Kit Vitamina C Bioaqua para complementar el cuidado facial; confirma productos incluidos y composición.",
+    "descripcion": "Kit Vitamina C Bioaqua para complementar tus rituales de cuidado facial con esta línea cosmética.",
     "mensaje": "Tu luz no depende de la opinión ajena.",
-    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos. Descripción anterior conservada para revisión interna: Kit Vitamina C Bioaqua para complementar el cuidado facial; confirma productos incluidos y composición."
   },
   {
     "id": "FAC007",
@@ -5296,9 +5296,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Facial",
     "frase": "Encuentra armonía en tu rutina.",
-    "descripcion": "Kit Arroz Bioaqua, conjunto de cuidado facial cuyo contenido exacto debe confirmarse antes de comprar.",
+    "descripcion": "Kit Arroz Bioaqua para incorporar esta línea a tu rutina de cuidado facial.",
     "mensaje": "Construye hábitos que te acerquen a tu bienestar.",
-    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos."
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; ingredientes, autenticidad, instrucciones, beneficios, autorización sanitaria y contenido de kits pendientes de verificar. No se han comprobado resultados clínicos. Descripción anterior conservada para revisión interna: Kit Arroz Bioaqua, conjunto de cuidado facial cuyo contenido exacto debe confirmarse antes de comprar."
   },
   {
     "id": "FAC003",
@@ -5401,10 +5401,10 @@
     "categoria": "Maquillaje",
     "subcategoria": "Facial",
     "frase": "Celebra la belleza de cada etapa.",
-    "descripcion": "Óleo antiedad de Anyeluz para complementar el cuidado cosmético facial y corporal, sin prometer revertir el envejecimiento.",
+    "descripcion": "Óleo antiedad Anyeluz para acompañar el cuidado cosmético facial y corporal según las indicaciones del fabricante.",
     "mensaje": "Los años no te quitan valor: te regalan historias que nadie más puede contar.",
     "fuente": "https://www.anyeluz.com/collections/all",
-    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual. Descripción anterior conservada para revisión interna: Óleo antiedad de Anyeluz para complementar el cuidado cosmético facial y corporal, sin prometer revertir el envejecimiento."
   },
   {
     "id": "HER006",
@@ -5480,9 +5480,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Peina con estilo metalizado.",
-    "descripcion": "Cepillo de acabado metalizado identificado como antifrizz, para desenredar y acomodar el cabello; desempeño antifrizz pendiente de confirmar.",
+    "descripcion": "Cepillo de acabado metalizado para desenredar y acomodar el cabello, de la referencia Antifrizz.",
     "mensaje": "Encuentra tu ritmo incluso en los días agitados.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Cepillo de acabado metalizado identificado como antifrizz, para desenredar y acomodar el cabello; desempeño antifrizz pendiente de confirmar."
   },
   {
     "id": "HER017",
@@ -5571,9 +5571,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Tu rutina también puede viajar.",
-    "descripcion": "Kit viajero de belleza para acompañar tus desplazamientos; contenido exacto pendiente de confirmar.",
+    "descripcion": "Kit viajero de belleza para acompañar tu rutina de cuidado personal durante tus desplazamientos.",
     "mensaje": "Lleva tus sueños a donde vayas.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Kit viajero de belleza para acompañar tus desplazamientos; contenido exacto pendiente de confirmar."
   },
   {
     "id": "HER004",
@@ -5610,9 +5610,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Una mirada, muchas posibilidades.",
-    "descripcion": "Kit de brochas para ojos Ani-K para trabajar sombras y detalles del maquillaje ocular; piezas exactas por confirmar.",
+    "descripcion": "Kit de brochas para ojos Ani-K para explorar combinaciones de sombras y trabajar los detalles de tu maquillaje ocular.",
     "mensaje": "Explora tus ideas sin miedo a equivocarte.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Descripción anterior conservada para revisión interna: Kit de brochas para ojos Ani-K para trabajar sombras y detalles del maquillaje ocular; piezas exactas por confirmar."
   },
   {
     "id": "HER033",
@@ -5662,9 +5662,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Duo Glam: versatilidad en tus manos.",
-    "descripcion": "Brocha dual Duo Glam Atenea con dos extremos para complementar la aplicación del maquillaje; funciones específicas por confirmar.",
+    "descripcion": "Brocha dual Duo Glam Atenea con dos extremos para explorar diferentes técnicas de aplicación de maquillaje.",
     "mensaje": "Descubre nuevas formas de expresar tus habilidades.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Descripción anterior conservada para revisión interna: Brocha dual Duo Glam Atenea con dos extremos para complementar la aplicación del maquillaje; funciones específicas por confirmar."
   },
   {
     "id": "HER022",
@@ -5714,9 +5714,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Cuatro opciones para organizar tu peinado.",
-    "descripcion": "Kit de peinillas Aimeisi 4 en 1 para acompañar distintas tareas de peinado; piezas específicas por confirmar.",
+    "descripcion": "Kit de peinillas Aimeisi 4 en 1 para acompañar diferentes tareas de peinado y organizar tu rutina capilar.",
     "mensaje": "Siempre puedes encontrar otra manera de avanzar.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Descripción anterior conservada para revisión interna: Kit de peinillas Aimeisi 4 en 1 para acompañar distintas tareas de peinado; piezas específicas por confirmar."
   },
   {
     "id": "HER026",
@@ -5766,9 +5766,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Cookies: creatividad con identidad.",
-    "descripcion": "Kit de brochas Cookies Lula para complementar tu colección de aplicadores de maquillaje; cantidad y funciones por confirmar.",
+    "descripcion": "Kit de brochas Cookies Lula para complementar tu colección de aplicadores y explorar nuevas formas de crear tus maquillajes.",
     "mensaje": "Disfruta de las cosas que despiertan tu curiosidad.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Descripción anterior conservada para revisión interna: Kit de brochas Cookies Lula para complementar tu colección de aplicadores de maquillaje; cantidad y funciones por confirmar."
   },
   {
     "id": "HER025",
@@ -5779,9 +5779,9 @@
     "categoria": "Maquillaje",
     "subcategoria": "Herramientas",
     "frase": "Tu creatividad no se queda en casa.",
-    "descripcion": "Kit de brochas viajeras para llevar aplicadores de maquillaje durante tus desplazamientos; contenido por confirmar.",
+    "descripcion": "Kit de brochas viajeras para llevar tus herramientas de maquillaje durante tus desplazamientos.",
     "mensaje": "Que ningún cambio te impida seguir creando.",
-    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar."
+    "verificacion": "Basado en nombre del catálogo; materiales, dimensiones, piezas específicas y desempeño pendientes de confirmar. Marca pendiente de confirmar. Descripción anterior conservada para revisión interna: Kit de brochas viajeras para llevar aplicadores de maquillaje durante tus desplazamientos; contenido por confirmar."
   },
   {
     "id": "HER021",
