@@ -3494,20 +3494,28 @@
   {
     "id": "MAQ044",
     "nombre": "Sombra Cejas Lula 3 En 1",
-    "marca": "",
+    "marca": "Lula",
     "precio": 9500,
     "imagen": "catalogo/imagenes/maq044.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Tres posibilidades para enmarcar tu mirada.",
+    "descripcion": "Sombra de cejas Lula 3 en 1 para rellenar y definir las cejas; confirma las funciones de su presentación.",
+    "mensaje": "Tu expresión merece libertad.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ075",
     "nombre": "Lapiz Delineador Negro Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 9500,
     "imagen": "catalogo/imagenes/maq075.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un trazo negro que habla por ti.",
+    "descripcion": "Lápiz delineador negro Lula para definir el contorno de los ojos y crear looks clásicos o expresivos.",
+    "mensaje": "Escribe tu historia con tus propias líneas.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ129",
@@ -3530,11 +3538,15 @@
   {
     "id": "MAQ053",
     "nombre": "Balsamo Labial Barra Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 10500,
     "imagen": "catalogo/imagenes/maq053.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un instante de cuidado para tu sonrisa.",
+    "descripcion": "Bálsamo labial Lula en barra para complementar el cuidado cotidiano de los labios.",
+    "mensaje": "Sé amable contigo incluso en los días difíciles.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ002",
@@ -3557,20 +3569,28 @@
   {
     "id": "MAQ052",
     "nombre": "Brillo Labial Vitamina E Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 12000,
     "imagen": "catalogo/imagenes/maq052.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Brillo que complementa tu sonrisa.",
+    "descripcion": "Brillo labial Vitamina E Lula para dar luminosidad a los labios; confirma su fórmula en el envase.",
+    "mensaje": "Tu alegría merece hacerse visible.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ055",
     "nombre": "Balsamo Labial Ph Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 12000,
     "imagen": "catalogo/imagenes/maq055.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Descubre una manera distinta de llevar color.",
+    "descripcion": "Bálsamo labial pH Lula, referencia comercial de cuidado labial; el cambio de tono debe confirmarse con el fabricante.",
+    "mensaje": "Permítete sorprenderte con quien estás llegando a ser.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ003",
@@ -3584,29 +3604,41 @@
   {
     "id": "MAQ071",
     "nombre": "Polvo Suelto Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 12500,
     "imagen": "catalogo/imagenes/maq071.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "El toque final de tu creación.",
+    "descripcion": "Polvo suelto Lula para complementar el sellado de la base y el corrector.",
+    "mensaje": "Disfruta también el momento de terminar.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ074",
     "nombre": "Rubor En Polvo Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 12500,
     "imagen": "catalogo/imagenes/maq074.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Color para acompañar tus emociones.",
+    "descripcion": "Rubor en polvo Lula para realzar las mejillas y graduar visualmente el color durante la aplicación.",
+    "mensaje": "No tengas miedo de mostrar lo que sientes.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ076",
     "nombre": "Iluminador Compacto Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 12500,
     "imagen": "catalogo/imagenes/maq076.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Destaca aquello que quieras iluminar.",
+    "descripcion": "Iluminador compacto Lula para aportar puntos de luz al maquillaje del rostro.",
+    "mensaje": "Reconoce la belleza de tus propios avances.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ127",
@@ -3620,11 +3652,15 @@
   {
     "id": "MAQ069",
     "nombre": "Corrector Liquido Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 13500,
     "imagen": "catalogo/imagenes/maq069.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cobertura en los detalles que elijas.",
+    "descripcion": "Corrector líquido Lula para aplicar cobertura localizada y complementar la base.",
+    "mensaje": "No necesitas ocultar tu historia.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ089",
@@ -3669,20 +3705,28 @@
   {
     "id": "MAQ056",
     "nombre": "Iluminador Glaseado Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 15000,
     "imagen": "catalogo/imagenes/maq056.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un toque de luz con inspiración glaseada.",
+    "descripcion": "Iluminador Glaseado Lula para crear acentos luminosos en el maquillaje.",
+    "mensaje": "Haz que tus sueños encuentren espacio en tu día.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ057",
     "nombre": "Rubor Satinado Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 15000,
     "imagen": "catalogo/imagenes/maq057.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Color con un toque satinado.",
+    "descripcion": "Rubor satinado Lula para realzar las mejillas con el acabado indicado en su nombre.",
+    "mensaje": "Celebra lo que te hace sentir presente.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ092",
@@ -3709,20 +3753,28 @@
   {
     "id": "MAQ048",
     "nombre": "Aceite Labial Llavero Corazones Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 15500,
     "imagen": "catalogo/imagenes/maq048.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Lleva tu brillo contigo.",
+    "descripcion": "Aceite labial Lula en presentación de llavero con corazones, para complementar el maquillaje de labios.",
+    "mensaje": "Que los pequeños detalles te recuerden cuánto vales.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ072",
     "nombre": "Fijador Maquillaje Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 15500,
     "imagen": "catalogo/imagenes/maq072.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Completa tu look con intención.",
+    "descripcion": "Fijador de maquillaje Lula para finalizar la rutina según las indicaciones de aplicación.",
+    "mensaje": "Confía en las decisiones que has construido.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ088",
@@ -3749,20 +3801,28 @@
   {
     "id": "MAQ035",
     "nombre": "Kit Labios Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 17000,
     "imagen": "catalogo/imagenes/maq035.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Tu sonrisa, tu combinación favorita.",
+    "descripcion": "Kit de labios Lula para explorar distintas opciones de maquillaje labial; contenido exacto pendiente de confirmar.",
+    "mensaje": "Tus palabras pueden abrir caminos.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ067",
     "nombre": "Duo Rubor Iluminador Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 17000,
     "imagen": "catalogo/imagenes/maq067.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Color y luz en perfecta compañía.",
+    "descripcion": "Dúo rubor e iluminador Lula para combinar color en las mejillas y puntos de luminosidad.",
+    "mensaje": "Hay espacio para todas tus facetas.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ079",
@@ -3816,11 +3876,15 @@
   {
     "id": "MAQ073",
     "nombre": "Primer Facial Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 20000,
     "imagen": "catalogo/imagenes/maq073.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Prepara tu rostro para crear.",
+    "descripcion": "Primer facial Lula para incorporar un paso previo a la base de maquillaje.",
+    "mensaje": "Cada comienzo merece su propio tiempo.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ084",
@@ -3834,11 +3898,15 @@
   {
     "id": "MAQ038",
     "nombre": "Polvo 4 Tonos Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 20500,
     "imagen": "catalogo/imagenes/maq038.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cuatro tonos para explorar.",
+    "descripcion": "Polvo Lula de cuatro tonos para complementar el maquillaje según las indicaciones de su presentación.",
+    "mensaje": "No limites tu creatividad a lo conocido.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ065",
@@ -3870,11 +3938,15 @@
   {
     "id": "MAQ070",
     "nombre": "Base Liquida Mate Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 21500,
     "imagen": "catalogo/imagenes/maq070.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un acabado mate con tu sello personal.",
+    "descripcion": "Base líquida mate Lula para unificar visualmente el tono del rostro con el acabado indicado.",
+    "mensaje": "Tu autenticidad siempre será tu mejor elección.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ051",
@@ -4011,11 +4083,15 @@
   {
     "id": "MAQ029",
     "nombre": "Paleta Todo En Uno Lula",
-    "marca": "",
+    "marca": "Lula",
     "precio": 27000,
     "imagen": "catalogo/imagenes/maq029.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Muchas ideas en una sola paleta.",
+    "descripcion": "Paleta Todo en Uno Lula para combinar los productos y tonos incluidos en su presentación.",
+    "mensaje": "Lleva tu imaginación más allá de la rutina.",
+    "verificacion": "Basado en nombre del catálogo; tonos, fórmula, contenido, duración y beneficios específicos pendientes de verificar con fabricante."
   },
   {
     "id": "MAQ062",
