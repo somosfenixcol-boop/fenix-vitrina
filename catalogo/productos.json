@@ -829,11 +829,15 @@
   {
     "id": "CAP105",
     "nombre": "Shampoo Exfoliante Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 38000,
     "imagen": "catalogo/imagenes/cap105.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Renueva tu rutina desde la raíz.",
+    "descripcion": "El shampoo exfoliante de Milagros complementa el lavado habitual con una limpieza más profunda del cuero cabelludo.",
+    "mensaje": "Soltar lo que ya no necesitas también es una manera de hacer espacio para lo bueno.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP209",
@@ -946,11 +950,15 @@
   {
     "id": "CAP100",
     "nombre": "Acondicionador Cebolla Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap100.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad que acompaña tu transformación.",
+    "descripcion": "El acondicionador de cebolla y péptidos de Milagros complementa el lavado con una fórmula fortalecedora y orientada al control del frizz.",
+    "mensaje": "Puedes tener un corazón sensible y seguir siendo una persona profundamente valiente.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP157",
@@ -1081,11 +1089,15 @@
   {
     "id": "CAP104",
     "nombre": "Shampoo Biorepolarizador Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap104.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Recupera el encanto de tu cabello.",
+    "descripcion": "El shampoo Biorepolarizador está indicado por Milagros para cabello reseco o afectado por procesos químicos y térmicos, con énfasis en suavidad y manejabilidad.",
+    "mensaje": "Reconstruirte no significa regresar a quien eras, sino descubrir quién puedes llegar a ser.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP153",
@@ -1108,65 +1120,93 @@
   {
     "id": "CAP085",
     "nombre": "Shampoo Kids Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap085.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Pequeños rituales, grandes recuerdos.",
+    "descripcion": "El shampoo fortalecedor Kids de Milagros ofrece una alternativa de lavado suave para el cuidado del cabello infantil.",
+    "mensaje": "Enseñar a alguien a cuidarse también es enseñarle a reconocer su propio valor.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP087",
     "nombre": "Acondicionador Romero Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap087.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cuida lo que está creciendo en ti.",
+    "descripcion": "El acondicionador Milagro Herbal complementa la línea de romero de Milagros, enfocada en el cuidado del cabello y su fortalecimiento.",
+    "mensaje": "No todas las semillas florecen al mismo tiempo. Confía en tu propio proceso.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP089",
     "nombre": "Shampoo Magia Capilar Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap089.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Devuelve la magia a tu rutina.",
+    "descripcion": "El ácido hialurónico del shampoo Magia Capilar acompaña el cuidado hidratante del cabello seco o rizado.",
+    "mensaje": "La magia de comenzar de nuevo está en descubrir capacidades que antes no conocías.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP097",
     "nombre": "Acondicionador Ultranutritivo Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap097.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un abrazo de nutrición para tu cabello.",
+    "descripcion": "El acondicionador Ultra Nutritivo Premium de Milagros complementa la rutina de lavado aportando nutrición y suavidad.",
+    "mensaje": "Que tus responsabilidades nunca te hagan olvidar que también necesitas descanso.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP103",
     "nombre": "Shampoo Ultranutritivo Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap103.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Nutrición que inspira bienestar.",
+    "descripcion": "Ultra Nutritivo Premium de Milagros contiene aloe vera y está orientado a aportar hidratación durante el lavado.",
+    "mensaje": "No reserves todo tu cariño para los demás. Tú también mereces recibirlo.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP111",
     "nombre": "Shampoo Anticaspa Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap111.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz del cuidado un nuevo comienzo.",
+    "descripcion": "El shampoo Anticaspa Pro Crecimiento de Milagros está formulado para ayudar a controlar la caspa y complementar el cuidado de la raíz.",
+    "mensaje": "No permitas que una inseguridad decida cuánto mereces disfrutar de la vida.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP118",
     "nombre": "Shampoo Emergencia Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap118.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Siempre hay espacio para recuperarte.",
+    "descripcion": "Emergencia Capilar de Milagros incorpora biotina y queratina para complementar el cuidado del cabello afectado por tintes, alisados y decoloraciones.",
+    "mensaje": "Tus heridas no disminuyen tu valor; también cuentan cuánto has sido capaz de superar.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP144",
@@ -1252,29 +1292,41 @@
   {
     "id": "CAP086",
     "nombre": "Shampoo Herbal Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap086.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "La naturaleza inspira nuevos comienzos.",
+    "descripcion": "Milagro Herbal combina romero y jengibre en una fórmula orientada al cuidado de la raíz y del cuero cabelludo graso.",
+    "mensaje": "Hay caminos que solo se abren cuando te atreves a dejar atrás lo conocido.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP088",
     "nombre": "Shampoo Arroz Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap088.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "La hidratación también tiene su ritual.",
+    "descripcion": "El shampoo de arroz con ácido hialurónico de Milagros combina estos ingredientes en una propuesta de cuidado capilar hidratante.",
+    "mensaje": "La constancia silenciosa de hoy puede convertirse en la alegría inesperada de mañana.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP102",
     "nombre": "Mascarilla Cebolla Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap102.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Fortaleza que nace del cuidado.",
+    "descripcion": "La mascarilla de cebolla y péptidos de Milagros está orientada a fortalecer el cabello y ayudar a reducir la caída asociada al quiebre.",
+    "mensaje": "Que tus decisiones nazcan del amor por tu futuro y no del miedo a tu pasado.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP038",
@@ -1288,11 +1340,15 @@
   {
     "id": "CAP093",
     "nombre": "Biorepolarizador Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 44000,
     "imagen": "catalogo/imagenes/cap093.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Redescubre la belleza de recuperarte.",
+    "descripcion": "El tratamiento Bio Repolarizador de Milagros está orientado al cuidado intensivo de la fibra capilar maltratada.",
+    "mensaje": "No tienes que tener todas las respuestas para dar el siguiente paso.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP094",
@@ -1315,11 +1371,15 @@
   {
     "id": "CAP099",
     "nombre": "Tratamiento Rizos Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 44000,
     "imagen": "catalogo/imagenes/cap099.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Celebra cada curva de tu esencia.",
+    "descripcion": "El tratamiento para rizos de Milagros está pensado para nutrir y favorecer la definición del cabello rizado.",
+    "mensaje": "No endereces tu personalidad para ajustarla a las expectativas de otros.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP163",
@@ -1369,11 +1429,15 @@
   {
     "id": "CAP101",
     "nombre": "Shampoo Cebolla Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 44500,
     "imagen": "catalogo/imagenes/cap101.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Fortalece tus raíces, abraza tus cambios.",
+    "descripcion": "El shampoo de cebolla y péptidos de Milagros está pensado para rutinas enfocadas en fortalecer el cabello y favorecer su crecimiento, especialmente cuando preocupa la caída.",
+    "mensaje": "No olvides cuánto has avanzado solo porque todavía no llegas a donde sueñas.",
+    "fuente": "https://milagrosbeauty.com.co/"
   },
   {
     "id": "CAP156",
