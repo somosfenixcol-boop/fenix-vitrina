@@ -3046,11 +3046,15 @@
   {
     "id": "CAP174",
     "nombre": "Locion Aclaradora Corporal Carotone",
-    "marca": "",
+    "marca": "Carotone",
     "precio": 81000,
     "imagen": "catalogo/imagenes/cap174.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Cuida tu piel sin cambiar tu esencia.",
+    "descripcion": "Loción corporal Carotone comercializada como aclaradora. Su composición y seguridad deben verificarse antes de recomendar su aplicación; el tono natural de la piel no necesita modificarse.",
+    "mensaje": "Tu valor no tiene un tono ni un color.",
+    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia."
   },
   {
     "id": "PER_LOCION_INFANTIL_DM",
@@ -4423,11 +4427,15 @@
   {
     "id": "CAP173",
     "nombre": "Jabon Aclarante Carotone",
-    "marca": "",
+    "marca": "Carotone",
     "precio": 25000,
     "imagen": "catalogo/imagenes/cap173.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "El cuidado comienza con una elección consciente.",
+    "descripcion": "Jabón Carotone comercializado como aclarante, registrado en la categoría facial. Verifica sus ingredientes y las indicaciones de uso antes de incorporarlo a tu rutina.",
+    "mensaje": "Tu piel merece respeto en cada etapa.",
+    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia."
   },
   {
     "id": "FAC025",
@@ -4459,20 +4467,28 @@
   {
     "id": "CAP172",
     "nombre": "Crema Aclarante Carotone 3 En 1",
-    "marca": "",
+    "marca": "Carotone",
     "precio": 38500,
     "imagen": "catalogo/imagenes/cap172.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Prioriza el bienestar de tu piel.",
+    "descripcion": "Crema Carotone 3 en 1 comercializada como aclarante. La composición y las tres funciones anunciadas requieren confirmación antes de recomendar su uso.",
+    "mensaje": "No necesitas transformar tu apariencia para merecer cariño.",
+    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia."
   },
   {
     "id": "CAP175",
     "nombre": "Crema Aclarante Carotone 3 En 1",
-    "marca": "",
+    "marca": "Carotone",
     "precio": 38500,
     "imagen": "catalogo/imagenes/cap175.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Elige cuidarte con información.",
+    "descripcion": "Crema Carotone 3 en 1 comercializada como aclarante. Esta referencia tiene el mismo nombre que otra del catálogo; su variante y composición están pendientes de confirmar.",
+    "mensaje": "La belleza también está en reconocer y respetar tus diferencias.",
+    "verificacion": "Pendiente verificar etiqueta, ingredientes, autorización sanitaria y alertas aplicables antes de recomendar o comercializar. No usar si contiene mercurio; no usar hidroquinona sin orientación médica. No se han comprobado beneficios ni seguridad de esta referencia."
   },
   {
     "id": "FAC006",
