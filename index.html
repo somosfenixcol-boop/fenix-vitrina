@@ -1189,6 +1189,29 @@ function actualizarEntregaFenix(panel,subtotal){
  [m,c,d].forEach(x=>x.addEventListener("input",render));render();
 }
 
+function abrirSolicitudFenix(){
+ if(!entregaFenix.modalidad){alert("Selecciona una modalidad de entrega.");return;}
+ const entrega={...entregaFenix},items=cart.map(x=>({...x})),e=escapeFenix;
+ const {rows,subtotal}=resumenCarrito(items,catalogoFenix);
+ if(!rows.length||rows.some(({item,p})=>!p||item.quantity<1||item.quantity>limiteCarrito(p))){alert("Revisa la disponibilidad y cantidades.");return;}
+ const envio=resumenEntregaFenix(subtotal,entrega);
+ const money=n=>"$"+n.toLocaleString("es-CO");
+ const lines=rows.map(({item,p})=>p.id+" · "+p.nombre+" × "+item.quantity+" — "+money(p.precio*item.quantity));
+ const summary=[...lines,"Subtotal: "+money(subtotal),"Envío: "+(envio.envio===0?"$0":"Por cotizar"),"Total: "+(envio.total===null?"Por confirmar":money(envio.total))].join("\n");
+ showPanel("Solicitud de pedido",'<form id="fenixSolicitud" class="fenix-entrega"><p>Entrega: '+e(modalidadesFenix[entrega.modalidad])+'</p><label>Nombre completo<input name="nombre" required maxlength="120" autocomplete="name"></label><label>Celular / WhatsApp<input name="celular" type="tel" required maxlength="30" autocomplete="tel"></label><label>Correo electrónico<input name="correo" type="email" required maxlength="150"></label>'+(entrega.modalidad==="recogida"?"":'<label>Municipio<input name="municipio" required maxlength="100" value="'+e(entrega.municipio)+'"></label><label>Departamento<input name="departamento" required maxlength="100" value="'+e(entrega.departamento)+'"></label><label>Dirección<input name="direccion" required maxlength="200"></label><label>Barrio<input name="barrio" maxlength="100"></label>')+'<label>Observaciones<textarea name="observaciones" maxlength="500"></textarea></label><pre style="white-space:pre-wrap">'+e(summary)+'</pre><label><input type="checkbox" required name="consentimiento" style="width:auto"> Autorizo el tratamiento de datos para gestionar esta solicitud según la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</label><p>No se realizará ningún cobro.</p><button type="submit">Preparar solicitud</button></form>');
+ document.getElementById("fenixSolicitud").addEventListener("submit",event=>{
+ event.preventDefault();
+ const datos=Object.fromEntries(new FormData(event.currentTarget));
+ if(!datos.consentimiento)return;
+ const ref="SOL-"+crypto.randomUUID().toUpperCase();
+ const mensaje=["Solicitud FÉNIX "+ref,"Pendiente de confirmación. No constituye pago ni reserva.","Entrega: "+modalidadesFenix[entrega.modalidad],...Object.entries(datos).filter(([k])=>k!=="consentimiento").map(([k,v])=>k+": "+v),"Autorización de datos: aceptada para gestionar esta solicitud.",summary].join("\n");
+ const panel=document.getElementById("fenixPanel");
+ panel.querySelector("#fenixPanelBody").innerHTML='<p>Solicitud preparada: '+e(ref)+'</p><p>Copia el resumen y pégalo en nuestro WhatsApp oficial. Aún no hemos recibido tu solicitud.</p><textarea id="fenixSolicitudTexto" readonly rows="12" style="width:100%"></textarea><button type="button" id="fenixCopiarSolicitud">Copiar solicitud</button><p id="fenixCopiaEstado" role="status"></p><a href="https://wa.me/message/FNSRH6O3RMZLD1" target="_blank" rel="noopener">Abrir WhatsApp de FÉNIX</a><p>Espera la confirmación antes de pagar. Tu carrito se conserva.</p>';
+ const area=panel.querySelector("#fenixSolicitudTexto");area.value=mensaje;
+ panel.querySelector("#fenixCopiarSolicitud").onclick=async()=>{try{await navigator.clipboard.writeText(mensaje);panel.querySelector("#fenixCopiaEstado").textContent="Solicitud copiada.";}catch(_){area.focus();area.select();panel.querySelector("#fenixCopiaEstado").textContent="Copia manualmente el texto seleccionado.";}};
+ });
+}
+
 function renderCarrito(panel){
  const body=panel.querySelector("#fenixPanelBody"),e=escapeFenix,money=n=>"$"+Number(n).toLocaleString("es-CO");
  const {rows,subtotal,units}=resumenCarrito(cart,catalogoFenix);
@@ -1198,8 +1221,9 @@ function renderCarrito(panel){
  if(!p)return '<article class="fenix-cart-row"><p>'+e(item.name||item.id)+' — no disponible en el catálogo</p>'+remove+'</article>';
  const limit=limiteCarrito(p),url="./index.html?categoria="+encodeURIComponent(categoriaVisible(p))+"&amp;producto="+encodeURIComponent(p.id);
  return '<article class="fenix-cart-row"><a class="fenix-cart-product" href="'+url+'"><img loading="lazy" src="'+e(p.imagen)+'" alt=""><span><strong>'+e(p.nombre)+'</strong><small>'+money(p.precio)+' / unidad</small><small class="fenix-inventory">'+etiquetaInventario(p)+'</small></span></a><div class="fenix-cart-controls"><button type="button" data-cart-id="'+id+'" data-cart-action="minus" aria-label="Disminuir cantidad" '+(item.quantity<=1?'disabled':'')+'>−</button><span aria-label="Cantidad">'+item.quantity+'</span><button type="button" data-cart-id="'+id+'" data-cart-action="plus" aria-label="Aumentar cantidad" '+(item.quantity>=limit?'disabled':'')+'>+</button><strong>'+money(p.precio*item.quantity)+'</strong></div>'+(item.quantity>limit?'<p>Revisa la cantidad: disponibilidad insuficiente.</p>':'')+remove+'</article>';
- }).join("")+'<div class="cart-total"><p>Subtotal de productos <strong>'+money(subtotal)+'</strong></p>'+controlesEntregaFenix(subtotal)+'<p>Total de productos (sin envío): <strong>'+money(subtotal)+'</strong></p><p>Los productos bajo pedido requieren confirmación del proveedor antes de pagar. El carrito no reserva existencias.</p><a class="fenix-cart-link" href="./index.html#categorias">Seguir comprando →</a></div>';
+ }).join("")+'<div class="cart-total"><p>Subtotal de productos <strong>'+money(subtotal)+'</strong></p>'+controlesEntregaFenix(subtotal)+'<p>Total de productos (sin envío): <strong>'+money(subtotal)+'</strong></p><p>Los productos bajo pedido requieren confirmación del proveedor antes de pagar. El carrito no reserva existencias.</p><button type="button" id="fenixPrepararSolicitud">Preparar solicitud de pedido</button><a class="fenix-cart-link" href="./index.html#categorias">Seguir comprando →</a></div>';
  actualizarEntregaFenix(panel,subtotal);
+ panel.querySelector('#fenixPrepararSolicitud').onclick=abrirSolicitudFenix;
 }
 async function abrirCarrito(){
  showPanel("Mi carrito",'<p role="status">Cargando carrito…</p>');
