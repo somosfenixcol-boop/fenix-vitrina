@@ -607,7 +607,22 @@ background-repeat: no-repeat;
 }
 </style>
   <link rel="icon" type="image/png" href="fenix-favicon-512.png">
-</head>
+<style>
+#fenixCatalogHeading,#fenixCatalogFilters,#productosFenix{display:none!important}
+body.fenix-catalog-page main>section:not(#productos),body.fenix-catalog-page #productos>.section-heading,body.fenix-catalog-page #productos>.product-grid:not(#productosFenix),body.fenix-catalog-page .fenix-faq{display:none!important}
+body.fenix-catalog-page #fenixCatalogHeading{display:block!important;text-align:center;max-width:1200px;margin:0 auto 35px;color:#f3e9d7}
+#fenixCatalogHeading a{display:block;text-align:left;color:#d8b477;text-decoration:none;margin-bottom:28px}
+#fenixCatalogHeading h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:clamp(30px,5vw,58px);color:#e5c58d;margin:14px 0}
+body.fenix-catalog-page #fenixCatalogFilters{display:flex!important}
+body.fenix-catalog-page #productosFenix{display:grid!important;gap:22px}
+#fenixCatalogFilters input,#fenixCatalogFilters select{background:#241a12;color:#f3e9d7;border:1px solid #a98551;border-radius:6px;font:inherit}
+#fenixCatalogFilters input::placeholder{color:#c9b69b}
+body.fenix-catalog-page #productosFenix .fenix-product{background:#f3e9d7;border:1px solid #b59772;border-radius:10px;box-shadow:0 6px 22px #0003}
+body.fenix-catalog-page #productosFenix .fenix-product h3{font-family:Cinzel,Georgia,serif;font-size:16px;line-height:1.4;margin:0 0 10px;font-weight:500}
+body.fenix-catalog-page #productosFenix .fenix-product-info{padding:18px}
+body.fenix-catalog-page #productosFenix .add-to-cart{background:#2b2016;color:#e5c58d;border:1px solid #a98551;letter-spacing:.04em}
+@media(max-width:600px){body.fenix-catalog-page #productosFenix{gap:10px}body.fenix-catalog-page #productosFenix .fenix-product-info{padding:10px}}
+</style></head>
 <body>
 <div class="top-strip">
   <span id="promoRotativo">
@@ -724,6 +739,7 @@ background-repeat: no-repeat;
 </div>
       </div>
   <!-- CATÁLOGO INDIVIDUAL DE PRODUCTOS FÉNIX -->
+<div id="fenixCatalogHeading"><a href="./index.html#categorias">← Volver a categorías</a><p class="kicker">FÉNIX · Renace a tu manera</p><h1 id="fenixCatalogTitle"></h1><p>Descubre nuestra selección de belleza y estilo.</p></div>
 <div id="fenixCatalogFilters" style="max-width:1200px;margin:24px auto;display:flex;gap:10px;flex-wrap:wrap" hidden><input id="fenixCatalogSearch" type="search" placeholder="Buscar productos" aria-label="Buscar productos" style="padding:12px;flex:1;min-width:180px"><select id="fenixCatalogType" aria-label="Tipo de producto" style="padding:12px"><option value="">Todos los tipos</option></select></div>
 <style>#productosFenix .fenix-product{background:#f3e9d7;color:#38281b;border-radius:8px;overflow:hidden;border:1px solid #b59772}#productosFenix .fenix-product img{width:100%;aspect-ratio:1;object-fit:contain;display:block}#productosFenix .fenix-product-info{padding:12px}#productosFenix .add-to-cart{background:#38281b;color:#fff;border:0;padding:10px;width:100%;border-radius:5px;cursor:pointer}#productosFenix .product-price{font-weight:bold}</style>
 <div id="productosFenix" class="product-grid">
@@ -952,13 +968,21 @@ function actualizarStockFenix(productoId, cantidad) {
 // }  
     // MOSTRAR PRODUCTOS DEL CATÁLOGO FÉNIX
 
-let categoriaCatalogoFenix = null;
+const nombresCatalogo = {manillas:"Manillas",capilar:"Cuidado capilar",accesorios:"Accesorios",maquillaje:"Maquillaje"};
+const rutaCatalogo = new URLSearchParams(location.search).get("categoria");
+let categoriaCatalogoFenix = Object.hasOwn(nombresCatalogo,rutaCatalogo) ? rutaCatalogo : null;
+if(categoriaCatalogoFenix){
+ document.body.classList.add("fenix-catalog-page");
+ document.title = nombresCatalogo[categoriaCatalogoFenix]+" | FÉNIX";
+ document.getElementById("fenixCatalogTitle").textContent=nombresCatalogo[categoriaCatalogoFenix];
+}
+
 const escapeFenix = value => String(value ?? "").replace(/[&<>"\x27]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","\x27":"&#39;"}[c]));
 function mostrarProductosFenix(categoria = categoriaCatalogoFenix) {
   categoriaCatalogoFenix = categoria;
   const contenedor = document.getElementById('productosFenix');
 
-  if (!contenedor) return;
+  if (!contenedor || !categoriaCatalogoFenix) return;
 
   const base = categoria ? catalogoFenix.filter(p => p.categoria === categoria) : catalogoFenix;
   const filtro = document.getElementById("fenixCatalogType");
@@ -1049,26 +1073,15 @@ document.getElementById("fenixCatalogType").addEventListener("change", () => mos
 cargarCatalogoFenix();
     
     // ABRIR CATEGORÍAS DEL CATÁLOGO FÉNIX
-products.forEach(tarjeta => {
-  tarjeta.addEventListener("click", () => {
-    const categoria = tarjeta.dataset.category;
-
-    if (!configuracionFenix.categorias.includes(categoria)) {
-      return;
-    }
-
-    document.getElementById("fenixCatalogSearch").value = "";
-    document.getElementById("fenixCatalogType").value = "";
-    mostrarProductosFenix(categoria);
-
-    document.getElementById("productosFenix")
-      ?.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-      });
-  });
+document.querySelectorAll("#categorias .product-card, #productos .product-card").forEach(tarjeta => {
+ const nombre=(tarjeta.dataset.name || tarjeta.querySelector("h3")?.textContent || "").toLowerCase();
+ const categoria=tarjeta.dataset.category || tarjeta.getAttribute("product-card") || (nombre.includes("capilar")?"capilar":nombre.includes("maquillaje")?"maquillaje":nombre.includes("manilla")?"manillas":nombre.includes("accesorio")?"accesorios":"");
+ if(!Object.hasOwn(nombresCatalogo,categoria))return;
+ tarjeta.style.cursor="pointer"; tarjeta.tabIndex=0;
+ const abrir=()=>location.href="./index.html?categoria="+encodeURIComponent(categoria);
+ tarjeta.addEventListener("click",e=>{if(e.target.closest("button"))return;e.preventDefault();e.stopImmediatePropagation();abrir();},true);
+ tarjeta.addEventListener("keydown",e=>{if(e.target===tarjeta && (e.key==="Enter"||e.key===" ")){e.preventDefault();abrir();}});
 });
-
 // CARRITO DE COMPRAS FENIX
 const cartBtn = document.getElementById('cartBtn');
 
