@@ -3239,7 +3239,11 @@
     "precio": 7500,
     "imagen": "catalogo/imagenes/per-locion-infantil-dm.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Perfumería"
+    "subcategoria": "Perfumería",
+    "frase": "Pequeños momentos, recuerdos especiales.",
+    "descripcion": "Loción infantil para acompañar el cuidado cotidiano con un toque de aroma. Confirma la edad recomendada y las instrucciones del fabricante antes de aplicarla.",
+    "mensaje": "Que cada etapa de crecer esté llena de cariño.",
+    "verificacion": "Pendiente confirmar composición, aroma, presentación, instrucciones y autorización sanitaria; descripción basada en el nombre del catálogo."
   },
   {
     "id": "PER113",
@@ -3257,11 +3261,15 @@
   {
     "id": "PER_BODY_SPLASH_CORPORAL_DM",
     "nombre": "Body Splash Corporal Dm",
-    "marca": "",
+    "marca": "D&M",
     "precio": 19000,
     "imagen": "catalogo/imagenes/per-body-splash-corporal-dm.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Perfumería"
+    "subcategoria": "Perfumería",
+    "frase": "Un aroma que acompaña tu esencia.",
+    "descripcion": "Body Splash corporal D&M para perfumar la piel y complementar tu rutina diaria con un toque de fragancia.",
+    "mensaje": "Deja una huella que hable de tu autenticidad.",
+    "verificacion": "Pendiente confirmar composición, aroma, presentación, instrucciones y autorización sanitaria; descripción basada en el nombre del catálogo."
   },
   {
     "id": "FAC005",
