@@ -294,11 +294,15 @@
   {
     "id": "CAP001",
     "nombre": "Perfume Capilar Fantiluna",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 30000,
     "imagen": "catalogo/imagenes/cap001.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una fragancia que acompaña tu esencia.",
+    "descripcion": "Perfume capilar Fantiluna para darle un toque aromático a tu melena y complementar tu peinado en cualquier ocasión.",
+    "mensaje": "Deja recuerdos bonitos sin dejar de ser tú.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP114",
@@ -482,20 +486,28 @@
   {
     "id": "CAP227",
     "nombre": "Shampoo Hya Plex Fantiluna",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 35500,
     "imagen": "catalogo/imagenes/cap227.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Comienza con una sensación renovada.",
+    "descripcion": "Shampoo Hya Plex Fantiluna para limpiar el cabello y el cuero cabelludo como primer paso de tu ritual capilar.",
+    "mensaje": "Cada comienzo guarda una posibilidad diferente.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP228",
     "nombre": "Acondicionador Hya Plex Fantiluna",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 35500,
     "imagen": "catalogo/imagenes/cap228.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad que invita a consentirte.",
+    "descripcion": "Acondicionador Hya Plex Fantiluna para complementar el lavado, favorecer la suavidad y facilitar el desenredado.",
+    "mensaje": "Trátate con la misma delicadeza que ofreces a quienes quieres.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP184",
@@ -1170,11 +1182,15 @@
   {
     "id": "CAP229",
     "nombre": "Proteina Capilar Hya Plex Fantiluna",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 38500,
     "imagen": "catalogo/imagenes/cap229.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dedícale atención a cada hebra.",
+    "descripcion": "Proteína capilar Hya Plex Fantiluna para incorporar un paso de tratamiento a tu rutina de cuidado del cabello.",
+    "mensaje": "Crecer también es aprender a cuidar lo que ya tienes.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP074",
@@ -2764,11 +2780,15 @@
   {
     "id": "COR010",
     "nombre": "Mini Cremas Corporales Fantiluna 120Ml",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 13000,
     "imagen": "catalogo/imagenes/cor010.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Lleva contigo un momento de cuidado.",
+    "descripcion": "Mini cremas corporales Fantiluna de 120 ml, una presentación práctica para acompañar el cuidado y la hidratación de tu piel.",
+    "mensaje": "Incluso en los días ocupados mereces un instante para ti.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "COR008",
@@ -2800,29 +2820,41 @@
   {
     "id": "COR011",
     "nombre": "Mantequilla Corporal Fantiluna 220Ml",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 19500,
     "imagen": "catalogo/imagenes/cor011.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Envuelve tu piel en suavidad.",
+    "descripcion": "Mantequilla corporal Fantiluna de 220 ml para complementar la hidratación corporal con una textura tipo mantequilla.",
+    "mensaje": "Haz del descanso una parte valiosa de tu día.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "COR012",
     "nombre": "Splash Corporal Fantiluna 250Ml",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 19500,
     "imagen": "catalogo/imagenes/cor012.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Que tu aroma cuente una historia.",
+    "descripcion": "Splash corporal Fantiluna de 250 ml para refrescar tu rutina con un toque de fragancia corporal.",
+    "mensaje": "Permítete disfrutar aquello que hace especial lo cotidiano.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "COR013",
     "nombre": "Crema Corporal Fantiluna 280Ml",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 20000,
     "imagen": "catalogo/imagenes/cor013.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Tu piel también merece cariño.",
+    "descripcion": "Crema corporal Fantiluna de 280 ml para acompañar la hidratación diaria y favorecer una sensación de suavidad en la piel.",
+    "mensaje": "Cuidarte es una manera de reconocer tu propio valor.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "COR001",
@@ -2854,11 +2886,15 @@
   {
     "id": "COR009",
     "nombre": "Mantequilla Corporal Gold Fantiluna",
-    "marca": "",
+    "marca": "Fantiluna",
     "precio": 23500,
     "imagen": "catalogo/imagenes/cor009.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Corporal"
+    "subcategoria": "Corporal",
+    "frase": "Un ritual con un toque de encanto.",
+    "descripcion": "Mantequilla corporal Gold Fantiluna para complementar el cuidado de la piel con una presentación de la línea Gold.",
+    "mensaje": "Tu luz no depende de la aprobación de nadie.",
+    "verificacion": "Descripción basada en el nombre y presentación del catálogo FÉNIX; ingredientes, aromas, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "COR007",
