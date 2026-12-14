@@ -6,7 +6,11 @@
     "precio": 6500,
     "imagen": "catalogo/imagenes/cap-cepillo-antifrizz-flexible.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Desenreda con delicadeza.",
+    "descripcion": "Cepillo antifrizz flexible para acompañar el desenredado y el peinado cotidiano de tu melena.",
+    "mensaje": "No todo en la vida necesita resolverse a la fuerza.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP225",
@@ -15,7 +19,11 @@
     "precio": 10500,
     "imagen": "catalogo/imagenes/cap225.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un pequeño gesto de hidratación.",
+    "descripcion": "Ampolleta capilar Ácido Hialurónico para incorporar un tratamiento complementario a una rutina orientada a la hidratación.",
+    "mensaje": "Haz espacio para aquello que te devuelve energía.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP226",
@@ -24,25 +32,37 @@
     "precio": 10500,
     "imagen": "catalogo/imagenes/cap226.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un toque de cuidado inspirado en el argán.",
+    "descripcion": "Ampolleta capilar Argán para complementar el cuidado de las hebras según las instrucciones de su presentación.",
+    "mensaje": "Los pequeños avances también merecen reconocimiento.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP_ESTUCHE_PEQUENO_NASY_60G",
     "nombre": "Estuche Pequeno Nasy 60G",
-    "marca": "",
+    "marca": "Nasy",
     "precio": 11000,
     "imagen": "catalogo/imagenes/cap-estuche-pequeno-nasy-60g.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tu cuidado, siempre a mano.",
+    "descripcion": "Estuche pequeño Nasy de 60 g, una presentación compacta cuyo contenido y modo de uso deben confirmarse en el envase.",
+    "mensaje": "Lleva contigo aquello que te hace sentir bien.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP_CERA_CAPILAR_ANTIFRIZZ_IKT_75G",
     "nombre": "Cera Capilar Antifrizz Ikt 75G",
-    "marca": "",
+    "marca": "IKT",
     "precio": 12500,
     "imagen": "catalogo/imagenes/cap-cera-capilar-antifrizz-ikt-75g.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Pulir los detalles también es un arte.",
+    "descripcion": "Cera capilar antifrizz IKT de 75 g para ayudar a moldear el peinado y acomodar los cabellos sueltos.",
+    "mensaje": "Tu estilo puede cambiar sin que cambie tu esencia.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP_GORRO_SATIN_DOBLE_FAZ_CON_MONO",
@@ -51,7 +71,11 @@
     "precio": 13000,
     "imagen": "catalogo/imagenes/cap-gorro-satin-doble-faz-con-mono.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Descansa mientras cuidas tu melena.",
+    "descripcion": "Gorro doble faz con moño, accesorio de satín según su referencia, para cubrir el cabello durante el descanso.",
+    "mensaje": "Descansar es parte de construir el futuro que deseas.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP091",
@@ -69,11 +93,15 @@
   {
     "id": "CAP_GEL_FIJADOR_GOT2B_GLUED_35G",
     "nombre": "Gel Fijador Got2B Glued 35G",
-    "marca": "",
+    "marca": "Got2B",
     "precio": 18500,
     "imagen": "catalogo/imagenes/cap-gel-fijador-got2b-glued-35g.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale firmeza a tu creatividad.",
+    "descripcion": "Gel fijador Got2B Glued de 35 g para moldear y fijar el cabello durante el peinado.",
+    "mensaje": "Que tus decisiones nazcan de lo que realmente deseas.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP067",
@@ -117,11 +145,15 @@
   {
     "id": "CAP035",
     "nombre": "Gel Definidor Etniker",
-    "marca": "",
+    "marca": "Etniker",
     "precio": 24500,
     "imagen": "catalogo/imagenes/cap035.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cada curva tiene su propio encanto.",
+    "descripcion": "Gel definidor Etniker para acompañar el moldeado y la definición de la textura del cabello.",
+    "mensaje": "No escondas aquello que te hace singular.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP077",
@@ -579,7 +611,11 @@
     "precio": 36500,
     "imagen": "catalogo/imagenes/acondicionador-de-cebolla-y-jengibre.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una combinación que inspira tu ritual.",
+    "descripcion": "Acondicionador de Cebolla y Jengibre para complementar el lavado y facilitar el manejo del cabello.",
+    "mensaje": "Permítete crecer sin olvidar de dónde vienes.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP080",
@@ -1507,7 +1543,11 @@
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap026.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Frescura desde el primer lavado.",
+    "descripcion": "Shampoo Control Grasa para limpiar el cuero cabelludo dentro de una rutina orientada al exceso de grasa.",
+    "mensaje": "Encontrar equilibrio también requiere escucharte.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP037",
@@ -1926,7 +1966,11 @@
     "precio": 44500,
     "imagen": "catalogo/imagenes/cap024.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Acompaña el cuidado de tus raíces.",
+    "descripcion": "Tratamiento Control Caída para complementar una rutina capilar enfocada en la caída del cabello; no sustituye la valoración médica de una caída persistente.",
+    "mensaje": "Pedir ayuda también es una expresión de fortaleza.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP028",
@@ -1948,7 +1992,11 @@
     "precio": 44500,
     "imagen": "catalogo/imagenes/cap029.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Renueva la sensación de limpieza.",
+    "descripcion": "Shampoo Limpieza Profunda para retirar residuos acumulados durante el lavado, según la frecuencia indicada en el envase.",
+    "mensaje": "Dejar ir puede abrir espacio para algo diferente.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP034",
@@ -1997,7 +2045,11 @@
     "precio": 45500,
     "imagen": "catalogo/imagenes/cap027.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Conecta con un ritual de cuidado.",
+    "descripcion": "Mascarilla Ancestral para complementar el lavado con un tratamiento acondicionador de la melena.",
+    "mensaje": "Honra tu historia mientras escribes nuevas páginas.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP060",
@@ -2289,7 +2341,11 @@
     "precio": 48500,
     "imagen": "catalogo/imagenes/cap003.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad para disfrutar cada peinado.",
+    "descripcion": "Acondicionador Leche para acompañar el desenredado y el cuidado del cabello después del shampoo.",
+    "mensaje": "La gentileza contigo puede transformar tu día.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP023",
@@ -2298,7 +2354,11 @@
     "precio": 49000,
     "imagen": "catalogo/imagenes/cap023.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale atención a tu melena sin prisas.",
+    "descripcion": "Mascarilla Control Caída para complementar el acondicionamiento dentro de una rutina enfocada en la caída capilar, sin prometer resultados terapéuticos.",
+    "mensaje": "Tu bienestar vale más que cualquier resultado inmediato.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP033",
@@ -2828,7 +2888,11 @@
     "precio": 127500,
     "imagen": "catalogo/imagenes/cap007.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Construye un ritual desde la raíz.",
+    "descripcion": "Kit Cebolla, conjunto de cuidado capilar de esta línea; sus productos y cantidades deben confirmarse antes de la compra.",
+    "mensaje": "Cada hábito amable contigo es una semilla de bienestar.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP073",
@@ -2850,7 +2914,11 @@
     "precio": 190000,
     "imagen": "catalogo/imagenes/cap008.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un ritual dedicado a consentirte.",
+    "descripcion": "Kit Ultranutritivo, conjunto orientado al cuidado acondicionador del cabello; verifica las referencias incluidas en su presentación.",
+    "mensaje": "También mereces recibir el cuidado que entregas.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP009",
@@ -2859,7 +2927,11 @@
     "precio": 200000,
     "imagen": "catalogo/imagenes/cap009.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Vuelve a darle atención a tu melena.",
+    "descripcion": "Kit Emergencia, conjunto de cuidado capilar orientado a complementar la rutina del cabello maltratado; contenido pendiente de confirmación.",
+    "mensaje": "Un día difícil no define toda tu historia.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP010",
@@ -2868,7 +2940,11 @@
     "precio": 249500,
     "imagen": "catalogo/imagenes/cap010.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Inspírate en un cuidado más consciente.",
+    "descripcion": "Kit Herbal, conjunto de cuidado capilar de la línea herbal; verifica los productos incluidos y sus ingredientes.",
+    "mensaje": "Que tus elecciones reflejen la vida que quieres cultivar.",
+    "verificacion": "Descripción basada en el nombre e identificador del catálogo FÉNIX; marca cuando no consta, composición, contenido de kits, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "COR004",
