@@ -4136,11 +4136,15 @@
   {
     "id": "MAQ008",
     "nombre": "Fijador Naba Extreme Fix 60Ml",
-    "marca": "",
+    "marca": "Naba",
     "precio": 25000,
     "imagen": "catalogo/imagenes/maq008.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Extreme Fix: el toque final que va contigo.",
+    "descripcion": "Fijador de maquillaje Naba Extreme Fix de 60 ml, una presentación compacta para complementar tu rutina y finalizar el look según las instrucciones del fabricante.",
+    "mensaje": "Lleva contigo la confianza de ser quien eres.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar."
   },
   {
     "id": "MAQ091",
@@ -4180,11 +4184,15 @@
   {
     "id": "MAQ062",
     "nombre": "Polvo Suelto Pequeno Procolors",
-    "marca": "",
+    "marca": "Procolors",
     "precio": 27000,
     "imagen": "catalogo/imagenes/maq062.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un acabado que complementa tu estilo.",
+    "descripcion": "Polvo suelto Procolors en presentación pequeña para sellar el maquillaje del rostro y complementar la aplicación de base y corrector.",
+    "mensaje": "La sencillez también puede ser extraordinaria.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar."
   },
   {
     "id": "MAQ086",
@@ -4267,11 +4275,15 @@
   {
     "id": "MAQ061",
     "nombre": "Corrector Proconcealer Procolors",
-    "marca": "",
+    "marca": "Procolors",
     "precio": 30000,
     "imagen": "catalogo/imagenes/maq061.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Proconcealer: precisión en cada detalle.",
+    "descripcion": "Corrector Proconcealer Procolors para aplicar cobertura localizada y complementar el maquillaje del rostro según el tono elegido.",
+    "mensaje": "Tu historia vale más que cualquier apariencia.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar."
   },
   {
     "id": "MAQ100",
@@ -4564,20 +4576,28 @@
   {
     "id": "MAQ007",
     "nombre": "Fijador Naba Extreme Fix 120Ml",
-    "marca": "",
+    "marca": "Naba",
     "precio": 41000,
     "imagen": "catalogo/imagenes/maq007.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Completa tu maquillaje con intención.",
+    "descripcion": "Fijador Naba Extreme Fix de 120 ml para finalizar el maquillaje y complementar su fijación. Una presentación para incorporar a tu rutina de belleza.",
+    "mensaje": "Disfruta cada paso de lo que construyes.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar. Posible duplicado de la otra referencia Naba 120 ml; conservar hasta confirmar fotografías y producto."
   },
   {
     "id": "MAQ063",
     "nombre": "Fijador Extreme Fix Naba 120Ml",
-    "marca": "",
+    "marca": "Naba",
     "precio": 41000,
     "imagen": "catalogo/imagenes/maq063.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Extreme Fix: termina tu look a tu manera.",
+    "descripcion": "Fijador de maquillaje Naba Extreme Fix de 120 ml para aplicar como paso final de tu rutina, siguiendo las indicaciones del envase.",
+    "mensaje": "Haz que tus decisiones reflejen tus sueños.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar. Posible duplicado de la otra referencia Naba 120 ml; conservar hasta confirmar fotografías y producto."
   },
   {
     "id": "MAQ107",
@@ -4656,11 +4676,15 @@
   {
     "id": "MAQ060",
     "nombre": "Polvo Suelto Procolores 30G",
-    "marca": "",
+    "marca": "Procolors",
     "precio": 53000,
     "imagen": "catalogo/imagenes/maq060.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "El toque final de tus mejores ideas.",
+    "descripcion": "Polvo suelto Procolors de 30 g para complementar el sellado del maquillaje y finalizar tu rutina de rostro.",
+    "mensaje": "Reconoce todo lo que has logrado hasta hoy.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar."
   },
   {
     "id": "MAQ090",
@@ -4678,11 +4702,15 @@
   {
     "id": "MAQ064",
     "nombre": "Fijador Extreme Fix Naba 250Ml",
-    "marca": "",
+    "marca": "Naba",
     "precio": 54500,
     "imagen": "catalogo/imagenes/maq064.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Más espacio para tu creatividad.",
+    "descripcion": "Fijador Naba Extreme Fix de 250 ml, una presentación de mayor contenido para complementar el acabado y la fijación de tus maquillajes.",
+    "mensaje": "Dale continuidad a aquello que te apasiona.",
+    "verificacion": "Basado en nombre del catálogo; fórmula, tonos, duración y acabado específicos pendientes de verificar."
   },
   {
     "id": "MAQ023",
