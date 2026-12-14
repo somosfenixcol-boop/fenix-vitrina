@@ -548,11 +548,15 @@
   {
     "id": "CAP080",
     "nombre": "Perfume Capilar Kaba",
-    "marca": "",
+    "marca": "Kaba",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap080.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Deja una huella de frescura.",
+    "descripcion": "Perfume capilar Kaba, ideal para complementar tu rutina de belleza con un toque de fragancia en el cabello y darle un acabado aromático a tu peinado.",
+    "mensaje": "Que tu presencia refleje la libertad de ser quien eres.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, fragancia específica, instrucciones y beneficios adicionales pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP125",
@@ -1099,11 +1103,15 @@
   {
     "id": "TRATAMIENTO CAPILAR KABA EN NATURALEZA",
     "nombre": "Tratamiento Capilar Kaba En Naturaleza",
-    "marca": "",
+    "marca": "Kaba",
     "precio": 37500,
     "imagen": "catalogo/imagenes/tratamiento-capilar-kaba-en-naturaleza.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Encuentra tu momento de renovación.",
+    "descripcion": "Tratamiento Capilar Kaba En Naturaleza, una alternativa para complementar tu rutina de cuidado capilar y dedicarle a tu melena un momento de atención especial.",
+    "mensaje": "Florecer también significa darte tiempo para cuidarte.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, fragancia específica, instrucciones y beneficios adicionales pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP042",
