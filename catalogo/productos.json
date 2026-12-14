@@ -1286,11 +1286,15 @@
   {
     "id": "CAP148",
     "nombre": "Acondicionador Amatista Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 40500,
     "imagen": "catalogo/imagenes/cap148.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Descubre el encanto de la suavidad.",
+    "descripcion": "Acondicionador Amatista Sense para complementar el lavado, facilitar el desenredado y acompañar el cuidado de tu melena.",
+    "mensaje": "Hay belleza en aprender a tratarte con ternura.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP206",
@@ -1665,38 +1669,54 @@
   {
     "id": "CAP144",
     "nombre": "Shampoo Reparador Mango Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap144.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Renueva tu melena con inspiración frutal.",
+    "descripcion": "Shampoo Reparador Mango Sense, una propuesta de limpieza capilar de la línea reparadora para incorporar al cuidado del cabello maltratado.",
+    "mensaje": "Volver a empezar no borra lo que has aprendido.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP145",
     "nombre": "Shampoo Turquesa Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap145.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale frescura a tu ritual.",
+    "descripcion": "Shampoo Turquesa Sense para limpiar el cabello y el cuero cabelludo como parte de tu rutina habitual de belleza.",
+    "mensaje": "Encuentra alegría en aquello que haces por ti.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP147",
     "nombre": "Shampoo Granate Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap147.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un lavado con personalidad.",
+    "descripcion": "Shampoo Granate Sense, una referencia de limpieza capilar para preparar tu melena antes del acondicionamiento.",
+    "mensaje": "Atrévete a construir una vida que refleje tus propios sueños.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP151",
     "nombre": "Acondicionador Reparador Mangosantal Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 43000,
     "imagen": "catalogo/imagenes/cap151.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un encuentro con la delicadeza.",
+    "descripcion": "Acondicionador Reparador Mangosantal Sense para complementar el lavado del cabello maltratado con un paso orientado a la suavidad y el desenredado.",
+    "mensaje": "Date permiso de avanzar sin exigirte perfección.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP179",
@@ -2131,20 +2151,28 @@
   {
     "id": "CAP149",
     "nombre": "Shampoo Nanotecnologia Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 47000,
     "imagen": "catalogo/imagenes/cap149.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Explora una nueva forma de cuidarte.",
+    "descripcion": "Shampoo Nanotecnología Sense, una referencia de limpieza capilar de esta línea para iniciar tu rutina de cuidado.",
+    "mensaje": "La curiosidad puede abrir puertas que todavía no imaginas.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP150",
     "nombre": "Tratamiento Nanotecnologia Sense",
-    "marca": "",
+    "marca": "Sense",
     "precio": 47000,
     "imagen": "catalogo/imagenes/cap150.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz de tu cuidado un momento especial.",
+    "descripcion": "Tratamiento Nanotecnología Sense para complementar la limpieza capilar con un paso de tratamiento de la misma línea.",
+    "mensaje": "Lo que haces por tu bienestar también merece celebrarse.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, instrucciones, mecanismo de nanotecnología y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP162",
