@@ -724,6 +724,8 @@ background-repeat: no-repeat;
 </div>
       </div>
   <!-- CATÁLOGO INDIVIDUAL DE PRODUCTOS FÉNIX -->
+<div id="fenixCatalogFilters" style="max-width:1200px;margin:24px auto;display:flex;gap:10px;flex-wrap:wrap" hidden><input id="fenixCatalogSearch" type="search" placeholder="Buscar productos" aria-label="Buscar productos" style="padding:12px;flex:1;min-width:180px"><select id="fenixCatalogType" aria-label="Tipo de producto" style="padding:12px"><option value="">Todos los tipos</option></select></div>
+<style>#productosFenix .fenix-product{background:#f3e9d7;color:#38281b;border-radius:8px;overflow:hidden;border:1px solid #b59772}#productosFenix .fenix-product img{width:100%;aspect-ratio:1;object-fit:contain;display:block}#productosFenix .fenix-product-info{padding:12px}#productosFenix .add-to-cart{background:#38281b;color:#fff;border:0;padding:10px;width:100%;border-radius:5px;cursor:pointer}#productosFenix .product-price{font-weight:bold}</style>
 <div id="productosFenix" class="product-grid">
 </div>
 </section>
@@ -900,7 +902,9 @@ function registrarProductoFenix(producto) {
     descripcion: producto.descripcion || "",
     precio: producto.precio,
     imagen: producto.imagen,
-    stock: Math.max(0, Number(producto.stock) || 0)
+    stock: producto.stock == null ? null : Math.max(0, Number(producto.stock) || 0),
+    marca: producto.marca || "",
+    subcategoria: producto.subcategoria || ""
   });
 }
     // CONSULTAR FICHA DE PRODUCTO FÉNIX
@@ -916,7 +920,7 @@ function obtenerFichaProductoFenix(productoId) {
     descripcion: producto.descripcion,
     precio: producto.precio,
     imagen: producto.imagen,
-    disponible: producto.stock > 0,
+    disponible: producto.stock === null || producto.stock > 0,
     unidadesDisponibles: producto.stock
   };
 }
@@ -948,31 +952,40 @@ function actualizarStockFenix(productoId, cantidad) {
 // }  
     // MOSTRAR PRODUCTOS DEL CATÁLOGO FÉNIX
 
-function mostrarProductosFenix(categoria = null) {
+let categoriaCatalogoFenix = null;
+const escapeFenix = value => String(value ?? "").replace(/[&<>"\x27]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","\x27":"&#39;"}[c]));
+function mostrarProductosFenix(categoria = categoriaCatalogoFenix) {
+  categoriaCatalogoFenix = categoria;
   const contenedor = document.getElementById('productosFenix');
 
   if (!contenedor) return;
 
-  const productos = categoria
-    ? catalogoFenix.filter(p => p.categoria === categoria)
-    : catalogoFenix;
+  const base = categoria ? catalogoFenix.filter(p => p.categoria === categoria) : catalogoFenix;
+  const filtro = document.getElementById("fenixCatalogType");
+  const busqueda = document.getElementById("fenixCatalogSearch");
+  const normalizar = v => String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  const tipos = [...new Set(base.map(p=>p.subcategoria).filter(Boolean))].sort();
+  const anterior = filtro.value;
+  filtro.replaceChildren(new Option("Todos los tipos",""), ...tipos.map(t=>new Option(t,t)));
+  if(tipos.includes(anterior)) filtro.value=anterior;
+  const productos = base.filter(p => (!filtro.value || p.subcategoria===filtro.value) && normalizar(p.nombre+" "+p.marca+" "+p.subcategoria).includes(normalizar(busqueda.value)));
 
  if (productos.length === 0) {
-  contenedor.innerHTML = "";
+  contenedor.innerHTML = "<p>No encontramos productos en esta selección.</p>";
   return;
 }
 
   contenedor.innerHTML = productos.map(producto => `
     <article class="fenix-product">
       <img
-        src="${producto.imagen}"
-        alt="${producto.nombre}"
+        src="${escapeFenix(producto.imagen)}"
+        alt="${escapeFenix(producto.nombre)}"
         loading="lazy"
       >
 
       <div class="fenix-product-info">
-        <h3>${producto.nombre}</h3>
-        <p>${producto.descripcion}</p>
+        <h3>${escapeFenix(producto.nombre)}</h3>
+        <p>${escapeFenix(producto.descripcion)}</p>
         <p class="product-price">
           ${producto.precio.toLocaleString("es-CO", {
             style: "currency",
@@ -984,10 +997,10 @@ function mostrarProductosFenix(categoria = null) {
         <button
           type="button"
           class="add-to-cart"
-          data-product-id="${producto.id}"
-          ${producto.stock <= 0 ? "disabled" : ""}
+          data-product-id="${escapeFenix(producto.id)}"
+          ${(producto.stock !== null && producto.stock <= 0) ? "disabled" : ""}
         >
-          ${producto.stock <= 0 ? "Agotado" : "Agregar al carrito"}
+          ${(producto.stock !== null && producto.stock <= 0) ? "Agotado" : "Agregar al carrito"}
         </button>
       </div>
     </article>
@@ -999,7 +1012,7 @@ async function cargarCatalogoFenix() {
 
   try {
     const respuesta = await fetch(
-      "https://fenix-catalogo-api.somosfenix-col.workers.dev/productos"
+      "./catalogo/productos.json"
     );
 
     if (!respuesta.ok) {
@@ -1008,11 +1021,12 @@ async function cargarCatalogoFenix() {
 
     const resultado = await respuesta.json();
 
-    if (!resultado.ok || !Array.isArray(resultado.productos)) {
+    if (!Array.isArray(resultado)) {
       throw new Error("La respuesta del catálogo no es válida.");
     }
 
-    resultado.productos.forEach(producto => {
+    resultado.forEach(original => {
+      const producto = {...original, categoria: original.categoria === "Cuidado capilar" ? "capilar" : original.categoria === "Maquillaje" ? "maquillaje" : original.categoria};
       if (!catalogoFenix.some(p => p.id === producto.id)) {
         registrarProductoFenix(producto);
       }
@@ -1030,6 +1044,8 @@ async function cargarCatalogoFenix() {
   }
 }
 
+document.getElementById("fenixCatalogSearch").addEventListener("input", () => mostrarProductosFenix());
+document.getElementById("fenixCatalogType").addEventListener("change", () => mostrarProductosFenix());
 cargarCatalogoFenix();
     
     // ABRIR CATEGORÍAS DEL CATÁLOGO FÉNIX
@@ -1041,6 +1057,8 @@ products.forEach(tarjeta => {
       return;
     }
 
+    document.getElementById("fenixCatalogSearch").value = "";
+    document.getElementById("fenixCatalogType").value = "";
     mostrarProductosFenix(categoria);
 
     document.getElementById("productosFenix")
@@ -1059,7 +1077,7 @@ let cart = JSON.parse(localStorage.getItem('fenixCart') || '[]');
 function agregarAlCarrito(productoId) {
   const producto = catalogoFenix.find(p => p.id === productoId);
 
-  if (!producto || producto.stock <= 0) {
+  if (!producto || (producto.stock !== null && producto.stock <= 0)) {
     alert("Este producto no está disponible.");
     return;
   }
@@ -1067,7 +1085,7 @@ function agregarAlCarrito(productoId) {
   const existente = cart.find(item => item.id === productoId);
 
   if (existente) {
-    if (existente.quantity >= producto.stock) {
+    if (producto.stock !== null && existente.quantity >= producto.stock) {
       alert("No hay más unidades disponibles.");
       return;
     }
@@ -1124,7 +1142,7 @@ function abrirCarrito() {
 
     return `
       <div class="cart-item">
-        <h3>${producto.nombre}</h3>
+        <h3>${escapeFenix(producto.nombre)}</h3>
         <p>
           ${producto.precio.toLocaleString("es-CO")} COP
         </p>
@@ -1148,9 +1166,7 @@ function abrirCarrito() {
       <h3>Subtotal</h3>
       <p>${subtotal.toLocaleString("es-CO")} COP</p>
       <p>El envío se calculará antes del pago.</p>
-      <button type="button" id="fenixCheckout">
-        Continuar al pago
-      </button>
+      <p>Los pagos en línea estarán disponibles próximamente.</p>
     </div>
   `);
 }
