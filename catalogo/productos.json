@@ -1931,11 +1931,15 @@
   {
     "id": "CAP028",
     "nombre": "Tratamiento La Pocion",
-    "marca": "",
+    "marca": "La Poción",
     "precio": 44500,
     "imagen": "catalogo/imagenes/cap028.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un ritual para reencontrarte con tu melena.",
+    "descripcion": "Tratamiento capilar La Poción para complementar el lavado con un paso de acondicionamiento y cuidado de las hebras.",
+    "mensaje": "Reconoce lo lejos que has llegado, incluso cuando falte camino.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, presentación exacta, instrucciones, protección térmica y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP029",
@@ -2147,11 +2151,15 @@
   {
     "id": "CAP019",
     "nombre": "Tratamiento Pocion Sport",
-    "marca": "",
+    "marca": "La Poción",
     "precio": 47000,
     "imagen": "catalogo/imagenes/cap019.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tu cuidado también sigue tu ritmo.",
+    "descripcion": "Tratamiento Poción Sport para incorporar un momento de cuidado capilar a tu rutina, incluso en días de mucha actividad.",
+    "mensaje": "Tu bienestar merece acompañarte en cada desafío.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, presentación exacta, instrucciones, protección térmica y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP041",
@@ -2250,11 +2258,15 @@
   {
     "id": "CAP020",
     "nombre": "Oleo Pocion D8",
-    "marca": "",
+    "marca": "La Poción",
     "precio": 48000,
     "imagen": "catalogo/imagenes/cap020.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un toque final de delicadeza.",
+    "descripcion": "Óleo Poción D8 para complementar el cuidado de la melena con un acabado de inspiración oleosa, siguiendo las indicaciones del envase.",
+    "mensaje": "Los detalles que eliges para ti también cuentan.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, presentación exacta, instrucciones, protección térmica y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP002",
@@ -2317,11 +2329,15 @@
   {
     "id": "CAP021",
     "nombre": "Termo Protector Pocion D8",
-    "marca": "",
+    "marca": "La Poción",
     "precio": 49500,
     "imagen": "catalogo/imagenes/cap021.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale forma a tu estilo con cuidado.",
+    "descripcion": "Termoprotector Poción D8 para incorporar protección térmica antes del uso de herramientas de calor, conforme a las instrucciones del fabricante.",
+    "mensaje": "Proteger lo que amas comienza por incluirte.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, presentación exacta, instrucciones, protección térmica y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP062",
@@ -2340,11 +2356,15 @@
   {
     "id": "CAP025",
     "nombre": "Shampoo Crecimiento Pocion",
-    "marca": "",
+    "marca": "La Poción",
     "precio": 51000,
     "imagen": "catalogo/imagenes/cap025.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cultiva el cuidado desde tus raíces.",
+    "descripcion": "Shampoo Crecimiento La Poción para limpiar el cabello y el cuero cabelludo dentro de una rutina enfocada en el cuidado del crecimiento capilar.",
+    "mensaje": "Respeta tus tiempos: cada proceso tiene su propia historia.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, presentación exacta, instrucciones, protección térmica y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP082",
@@ -2572,11 +2592,15 @@
   {
     "id": "CAP022",
     "nombre": "Duotonic Pocion",
-    "marca": "",
+    "marca": "La Poción",
     "precio": 57500,
     "imagen": "catalogo/imagenes/cap022.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale continuidad a tu ritual.",
+    "descripcion": "Duotonic La Poción, una referencia de cuidado capilar para complementar tu rutina según las indicaciones de su presentación.",
+    "mensaje": "La paciencia también es una manera de confiar en ti.",
+    "verificacion": "Descripción basada en el nombre del catálogo FÉNIX; composición, presentación exacta, instrucciones, protección térmica y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "CAP166",
