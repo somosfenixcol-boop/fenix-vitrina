@@ -3669,7 +3669,11 @@
     "precio": 13500,
     "imagen": "catalogo/imagenes/maq089.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Define tus cejas, conserva tu esencia.",
+    "descripcion": "Lápiz de cejas Ani-K para dibujar trazos y rellenar espacios según el estilo que prefieras.",
+    "mensaje": "Tu carácter no necesita seguir un molde.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ059",
@@ -3783,7 +3787,11 @@
     "precio": 16500,
     "imagen": "catalogo/imagenes/maq088.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Un toque de color para cada ocasión.",
+    "descripcion": "Rubor en polvo Ani-K para realzar las mejillas y construir el color mediante la aplicación.",
+    "mensaje": "Celebra los instantes que te hacen sonreír.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ117",
@@ -3831,7 +3839,11 @@
     "precio": 18000,
     "imagen": "catalogo/imagenes/maq079.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Bonita, a tu manera.",
+    "descripcion": "Brillo Bonita Ani-K para complementar tus labios con un acabado luminoso.",
+    "mensaje": "Tu belleza no necesita permiso.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ080",
@@ -3840,7 +3852,11 @@
     "precio": 18000,
     "imagen": "catalogo/imagenes/maq080.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Dibuja una mirada con personalidad.",
+    "descripcion": "Delineador plumón Ani-K para crear líneas y detalles en el maquillaje de ojos.",
+    "mensaje": "Atrévete a marcar tu propio rumbo.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ083",
@@ -3849,7 +3865,11 @@
     "precio": 18000,
     "imagen": "catalogo/imagenes/maq083.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cejas definidas con tu sello.",
+    "descripcion": "Kit de betún de cejas Ani-K para rellenar y dar forma; confirma los accesorios incluidos.",
+    "mensaje": "Construye tu confianza con cada elección.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ046",
@@ -3871,7 +3891,11 @@
     "precio": 18500,
     "imagen": "catalogo/imagenes/maq087.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Freeze Babes: moldea tu expresión.",
+    "descripcion": "Gel de cejas Freeze Babes Ani-K para peinar y fijar los vellos según las instrucciones del envase.",
+    "mensaje": "Mantén tus convicciones sin dejar de crecer.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ073",
@@ -3893,7 +3917,11 @@
     "precio": 20000,
     "imagen": "catalogo/imagenes/maq084.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Cobertura pensada para tu mirada.",
+    "descripcion": "Corrector de ojeras Ani-K, identificado en tonos 1 a 4, para cobertura localizada en el contorno ocular.",
+    "mensaje": "Tu descanso importa más que aparentar energía.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ038",
@@ -3924,7 +3952,11 @@
     "precio": 21000,
     "imagen": "catalogo/imagenes/maq081.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Flash Lash: una mirada que destaca.",
+    "descripcion": "Pestañina Flash Lash Ani-K para realzar visualmente las pestañas y complementar el maquillaje de ojos.",
+    "mensaje": "Deja que tu entusiasmo encuentre su voz.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ085",
@@ -3933,7 +3965,11 @@
     "precio": 21000,
     "imagen": "catalogo/imagenes/maq085.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Eternal Lash: expresa cada mirada.",
+    "descripcion": "Pestañina Eternal Lash Ani-K para definir las pestañas según el acabado que consigas con la aplicación.",
+    "mensaje": "Lo que eres trasciende cualquier tendencia.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ070",
@@ -4025,11 +4061,15 @@
   {
     "id": "MAQ033",
     "nombre": "Serum Blush Anik",
-    "marca": "",
+    "marca": "Ani-K",
     "precio": 24000,
     "imagen": "catalogo/imagenes/maq033.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Color en formato sérum.",
+    "descripcion": "Serum Blush Ani-K para incorporar color a las mejillas con la presentación indicada; confirma textura y fórmula.",
+    "mensaje": "Haz del cambio una oportunidad para descubrirte.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ013",
@@ -4047,7 +4087,11 @@
     "precio": 24500,
     "imagen": "catalogo/imagenes/maq082.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Bonita: color que fluye contigo.",
+    "descripcion": "Rubor líquido Bonita Ani-K para aplicar y difuminar color sobre las mejillas.",
+    "mensaje": "Permite que la alegría llegue sin condiciones.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ008",
@@ -4109,7 +4153,11 @@
     "precio": 27000,
     "imagen": "catalogo/imagenes/maq086.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Luz con textura cremosa.",
+    "descripcion": "Iluminador en crema Ani-K para resaltar puntos del rostro mediante aplicación localizada.",
+    "mensaje": "Reconoce aquello que ilumina tus días.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ105",
@@ -4333,11 +4381,15 @@
   {
     "id": "MAQ078",
     "nombre": "Polvo Suelto Anik",
-    "marca": "",
+    "marca": "Ani-K",
     "precio": 33500,
     "imagen": "catalogo/imagenes/maq078.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Sella tu creatividad.",
+    "descripcion": "Polvo suelto Ani-K para complementar el sellado del maquillaje del rostro.",
+    "mensaje": "Confía en lo que has creado con dedicación.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ116",
@@ -4459,11 +4511,15 @@
   {
     "id": "MAQ077",
     "nombre": "Base Corrector 2En1 Bonita Anik",
-    "marca": "",
+    "marca": "Ani-K",
     "precio": 39000,
     "imagen": "catalogo/imagenes/maq077.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Bonita: dos funciones, un solo producto.",
+    "descripcion": "Base y corrector 2 en 1 Bonita Ani-K para unificar visualmente el tono y aplicar cobertura localizada.",
+    "mensaje": "Tu versatilidad es parte de tu fuerza.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos exactos, ingredientes, duración, acabados y contenido de kits pendientes de verificar."
   },
   {
     "id": "MAQ007",
