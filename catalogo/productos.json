@@ -305,11 +305,16 @@
   {
     "id": "CAP056",
     "nombre": "Crema Peinar Coco Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 35000,
     "imagen": "catalogo/imagenes/cap056.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Peina tu día con calma.",
+    "descripcion": "Crema de peinar con coco para acompañar el desenredado y dar forma al cabello sin complicar tu rutina.",
+    "mensaje": "No necesitas tener un día perfecto para encontrar un instante bonito.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP123",
@@ -602,110 +607,170 @@
   {
     "id": "CAP043",
     "nombre": "Acondicionador Argan Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap043.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad que se siente.",
+    "descripcion": "Acondicionador con argán y aloe vera, una combinación para complementar la hidratación y el desenredado después del lavado.",
+    "mensaje": "La ternura contigo también merece convertirse en costumbre.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP045",
     "nombre": "Shampoo Banano Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap045.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Nutrición desde el primer ritual.",
+    "descripcion": "Shampoo de banano para limpiar el cabello y acompañar una rutina nutritiva de la misma línea.",
+    "mensaje": "No dejes que la prisa te robe el gusto de estar presente.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP046",
     "nombre": "Acondicionador Banano Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap046.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale continuidad a tu cuidado.",
+    "descripcion": "Acondicionador de banano que complementa el shampoo de la línea y facilita el peinado.",
+    "mensaje": "Cumplir las pequeñas promesas que te haces fortalece tu confianza.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP048",
     "nombre": "Shampoo Aguacate Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap048.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Que vuelva la luminosidad.",
+    "descripcion": "Shampoo con aguacate, biotina y aceites de chía y sacha inchi, orientado a hidratar el cabello opaco o reseco.",
+    "mensaje": "Tu luz no desaparece cuando atraviesas una temporada difícil.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP049",
     "nombre": "Shampoo Aloe Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap049.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Frescura para empezar otra vez.",
+    "descripcion": "Shampoo con aloe vera, pensado para una limpieza acompañada de nutrición capilar.",
+    "mensaje": "Date permiso de cambiar de opinión cuando descubras un camino mejor.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP050",
     "nombre": "Shampoo Manzanilla Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap050.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Ilumina tus matices.",
+    "descripcion": "Shampoo de manzanilla para realzar gradualmente los tonos claros y aportar suavidad y brillo, según la marca.",
+    "mensaje": "No escondas aquello que te hace diferente por temor a destacar.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP051",
     "nombre": "Shampoo Cafe Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap051.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Despierta tu ritual.",
+    "descripcion": "Shampoo detox de café para incorporar una limpieza capilar a tu rutina de renovación.",
+    "mensaje": "Hoy puedes elegir una intención distinta para tu vida.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP052",
     "nombre": "Shampoo Gusano Seda Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap052.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un gesto de delicadeza.",
+    "descripcion": "Shampoo con gusano de seda de Anyeluz, una alternativa de limpieza dentro de su colección capilar.",
+    "mensaje": "La delicadeza no contradice la determinación.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP054",
     "nombre": "Shampoo Anticaspa Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap054.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Comodidad desde la raíz.",
+    "descripcion": "Shampoo anticaspa diseñado para acompañar el cuidado del cuero cabelludo con descamación.",
+    "mensaje": "Una dificultad no tiene derecho a definir toda tu identidad.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP055",
     "nombre": "Shampoo Coctel Frutal Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap055.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una mezcla de alegría.",
+    "descripcion": "Shampoo cóctel frutal que complementa el ritual de cuidado de la línea de frutas de Anyeluz.",
+    "mensaje": "Busca también motivos pequeños para celebrar.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP061",
     "nombre": "Crema Peinar Afro Curly Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap061.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Tus rizos, tus reglas.",
+    "descripcion": "Crema de peinar hidratante Afro & Curly para acompañar la definición y el peinado de texturas rizadas.",
+    "mensaje": "Tu libertad empieza cuando dejas de pedir permiso para ser tú.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP065",
     "nombre": "Shampoo Aji Ritual Anyeluz",
-    "marca": "",
+    "marca": "Ritual",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap065.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Atrévete a renovar tu rutina.",
+    "descripcion": "Shampoo de ají de la línea Ritual, una referencia de limpieza capilar cuya fórmula exacta debe consultarse en el envase.",
+    "mensaje": "La valentía puede comenzar con una decisión que nadie más comprende.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP066",
@@ -827,20 +892,30 @@
   {
     "id": "CAP042",
     "nombre": "Acondicionador Cebolla Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 38000,
     "imagen": "catalogo/imagenes/cap042.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cuida cada paso del crecimiento.",
+    "descripcion": "Acondicionador de cebolla que complementa la línea de fortalecimiento capilar de Anyeluz y facilita el desenredado.",
+    "mensaje": "El progreso también existe en los días en que simplemente perseveras.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP044",
     "nombre": "Acondicionador Romero Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 38000,
     "imagen": "catalogo/imagenes/cap044.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un ritual que acompaña tus raíces.",
+    "descripcion": "Acondicionador de romero para complementar el lavado de la línea revitalizante y facilitar el peinado.",
+    "mensaje": "Que tus raíces te recuerden de dónde vienes, no hasta dónde puedes llegar.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP105",
@@ -916,11 +991,16 @@
   {
     "id": "CAP047",
     "nombre": "Mascarilla Banano Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 40500,
     "imagen": "catalogo/imagenes/cap047.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un descanso nutritivo.",
+    "descripcion": "Mascarilla nutritiva de banano para complementar el cuidado del cabello con un tratamiento después del lavado.",
+    "mensaje": "No tienes que ganarte el derecho a descansar.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP117",
@@ -965,11 +1045,16 @@
   {
     "id": "CAP040",
     "nombre": "Bioterapia Romero Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 41000,
     "imagen": "catalogo/imagenes/cap040.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Renueva tu compromiso contigo.",
+    "descripcion": "Bioterapia capilar de romero y Bioelixir, tratamiento complementario de la línea de cuidado y fortalecimiento de Anyeluz.",
+    "mensaje": "Elegirte de nuevo es una decisión que puedes tomar cada día.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP100",
@@ -1032,20 +1117,30 @@
   {
     "id": "CAP053",
     "nombre": "Shampoo Romero Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 41500,
     "imagen": "catalogo/imagenes/cap053.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Raíces con propósito.",
+    "descripcion": "Shampoo de romero de la línea revitalizante de Anyeluz, pensado para rutinas enfocadas en el fortalecimiento capilar.",
+    "mensaje": "Lo que construyes con paciencia merece tu confianza.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP057",
     "nombre": "Shampoo Cebolla Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 41500,
     "imagen": "catalogo/imagenes/cap057.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Crecer empieza por cuidarte.",
+    "descripcion": "Shampoo de cebolla, referencia emblemática de Anyeluz orientada al fortalecimiento y cuidado frente a la caída del cabello.",
+    "mensaje": "No conviertas un tropiezo en una sentencia sobre tu futuro.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP075",
@@ -1090,20 +1185,30 @@
   {
     "id": "CAP037",
     "nombre": "Repotencializador Romero Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap037.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Potencia tus pequeños rituales.",
+    "descripcion": "Potencializador de romero para complementar el cuidado capilar de esta línea; sigue las indicaciones de aplicación del envase.",
+    "mensaje": "Una buena decisión repetida puede transformar tu historia.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP058",
     "nombre": "Tratamiento Nutritivo Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap058.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Nutre tu momento.",
+    "descripcion": "Tratamiento nutritivo de Anyeluz para complementar el lavado y el cuidado de la fibra capilar.",
+    "mensaje": "Alimenta también las ilusiones que te hacen mirar hacia adelante.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP090",
@@ -1315,11 +1420,16 @@
   {
     "id": "CAP039",
     "nombre": "Terapia Cebolla Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 43500,
     "imagen": "catalogo/imagenes/cap039.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un espacio para crecer.",
+    "descripcion": "Terapia capilar de crecimiento de la línea de cebolla, orientada a complementar el fortalecimiento del cabello.",
+    "mensaje": "No apresures aquello que estás aprendiendo a construir con amor.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP086",
@@ -1363,11 +1473,16 @@
   {
     "id": "CAP038",
     "nombre": "Termo Protector Blinda Gem Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 44000,
     "imagen": "catalogo/imagenes/cap038.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Protege tu estilo.",
+    "descripcion": "Termoprotector Blindagem de Anyeluz para acompañar el uso de herramientas de calor durante el peinado.",
+    "mensaje": "Proteger tu tranquilidad no significa renunciar a tus sueños.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP093",
@@ -1500,20 +1615,30 @@
   {
     "id": "CAP060",
     "nombre": "Shampoo Afro Curly Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap060.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Hidratación para tu textura.",
+    "descripcion": "Shampoo hidratante Afro & Curly, desarrollado para el lavado de cabellos afro y rizados.",
+    "mensaje": "Tu singularidad no necesita una explicación.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP063",
     "nombre": "Acondicionador Afro Curly Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 46000,
     "imagen": "catalogo/imagenes/cap063.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Abraza cada rizo.",
+    "descripcion": "Acondicionador hidratante Afro & Curly para complementar el lavado y facilitar el desenredado de cabellos con textura.",
+    "mensaje": "Aprende a celebrar aquello que antes intentabas cambiar de ti.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP098",
@@ -1612,11 +1737,16 @@
   {
     "id": "CAP041",
     "nombre": "Coctel Frutal Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 47000,
     "imagen": "catalogo/imagenes/cap041.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Frutas para tu ritual.",
+    "descripcion": "Tratamiento capilar cóctel de frutas de Anyeluz, una opción complementaria de cuidado nutritivo.",
+    "mensaje": "Haz espacio para las personas y momentos que te devuelven alegría.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP106",
@@ -1742,11 +1872,16 @@
   {
     "id": "CAP062",
     "nombre": "Mascarilla Afro Curly Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 50500,
     "imagen": "catalogo/imagenes/cap062.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cuida tus rizos con intención.",
+    "descripcion": "Mascarilla Afro & Curly para complementar la hidratación de cabellos rizados y afro.",
+    "mensaje": "No reduzcas tus sueños para hacerlos cómodos para otras personas.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP025",
@@ -1948,11 +2083,16 @@
   {
     "id": "CAP059",
     "nombre": "Locion Capilar Hair Parfum Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 59000,
     "imagen": "catalogo/imagenes/cap059.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una esencia para recordar.",
+    "descripcion": "Loción perfumada capilar Anyeluz para aportar fragancia al cabello; el aroma depende de la presentación.",
+    "mensaje": "Que tu recuerdo esté hecho de bondad y no de apariencias.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP006",
@@ -2001,20 +2141,30 @@
   {
     "id": "CAP036",
     "nombre": "Tonico Anticaida Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 65500,
     "imagen": "catalogo/imagenes/cap036.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Constancia desde la raíz.",
+    "descripcion": "Tónico anticaída de Anyeluz para complementar una rutina enfocada en el cuidado del cuero cabelludo y el fortalecimiento.",
+    "mensaje": "No abandones tu proceso solo porque sus frutos aún no son visibles.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP064",
     "nombre": "Oleo Capilar Argan Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 66000,
     "imagen": "catalogo/imagenes/cap064.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un acabado lleno de luz.",
+    "descripcion": "Óleo capilar de argán de Anyeluz para complementar el cuidado y acabado del cabello.",
+    "mensaje": "Brillar no exige competir con la luz de nadie.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "CAP004",
@@ -2369,11 +2519,16 @@
   {
     "id": "FAC005",
     "nombre": "Set Rosen Mura Rose Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 102500,
     "imagen": "catalogo/imagenes/fac005.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Perfumería"
+    "subcategoria": "Perfumería",
+    "frase": "Una esencia que acompaña tus recuerdos.",
+    "descripcion": "Set de perfumería Rosen Mura Rose registrado en nuestro catálogo; sus componentes y notas olfativas dependen de la presentación.",
+    "mensaje": "Que cada recuerdo bonito te inspire a crear otros nuevos.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "MAQ121",
@@ -3773,11 +3928,16 @@
   {
     "id": "FAC003",
     "nombre": "Jalea Facial Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 44000,
     "imagen": "catalogo/imagenes/fac003.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Limpia tu piel, renueva tu momento.",
+    "descripcion": "Jalea facial limpiadora de Anyeluz para retirar impurezas como parte de tu rutina de higiene facial.",
+    "mensaje": "Dejar atrás el peso de un día también es una forma de empezar de nuevo.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "PES110",
@@ -3848,11 +4008,16 @@
   {
     "id": "FAC004",
     "nombre": "Oleo Antiedad Anyeluz",
-    "marca": "",
+    "marca": "Anyeluz",
     "precio": 66000,
     "imagen": "catalogo/imagenes/fac004.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Celebra la belleza de cada etapa.",
+    "descripcion": "Óleo antiedad de Anyeluz para complementar el cuidado cosmético facial y corporal, sin prometer revertir el envejecimiento.",
+    "mensaje": "Los años no te quitan valor: te regalan historias que nadie más puede contar.",
+    "fuente": "https://www.anyeluz.com/collections/all",
+    "verificacion": "Nombre y finalidad contrastados con catálogo general cuando disponible; fórmula, variantes y presentación exactas pendientes de revisión individual."
   },
   {
     "id": "HER006",
