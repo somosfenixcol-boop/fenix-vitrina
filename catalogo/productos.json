@@ -287,20 +287,30 @@
   {
     "id": "CAP142",
     "nombre": "Perfume Capilar 22 Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 33000,
     "imagen": "catalogo/imagenes/cap142.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una firma invisible de tu estilo.",
+    "descripcion": "Perfume capilar Magic Hair referencia 22, pensado para perfumar el cabello y complementar tu arreglo personal.",
+    "mensaje": "Que tu manera de estar presente sea más memorable que cualquier apariencia.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP143",
     "nombre": "Perfume Capilar 11 Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 33000,
     "imagen": "catalogo/imagenes/cap143.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz especial lo cotidiano.",
+    "descripcion": "Perfume capilar Magic Hair referencia 11, un toque de fragancia para finalizar tu rutina de belleza.",
+    "mensaje": "No esperes una ocasión especial para disfrutar de las cosas que amas.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP056",
@@ -463,92 +473,142 @@
   {
     "id": "CAP125",
     "nombre": "Shampoo Cebolla Jengibre Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap125.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Vitalidad para tus raíces.",
+    "descripcion": "Shampoo de cebolla, jengibre y ají de Magic Hair, de la línea enfocada en el cuidado y fortalecimiento capilar.",
+    "mensaje": "Atrévete a empezar aunque todavía no sepas cómo terminará el camino.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP127",
     "nombre": "Acondicionador Pilostrong Calendula Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap127.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad que acompaña tu fuerza.",
+    "descripcion": "Acondicionador Pilostrong con caléndula, biotina y romero, orientado a cuidar la fibra capilar y facilitar el peinado.",
+    "mensaje": "La serenidad también puede ser una forma poderosa de resistencia.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP129",
     "nombre": "Shampoo Crecimiento Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap129.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz crecer tus ilusiones.",
+    "descripcion": "Shampoo de la línea Crecimiento de Magic Hair, con romero y café según la referencia comercial, para complementar el cuidado de la raíz.",
+    "mensaje": "No permitas que una espera larga te haga olvidar por qué comenzaste.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP130",
     "nombre": "Acondicionador Crecimiento Intensivo Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap130.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale continuidad a tus sueños.",
+    "descripcion": "Acondicionador Crecimiento Intensivo de Magic Hair, complemento del lavado para facilitar el desenredado y cuidar el cabello.",
+    "mensaje": "Los compromisos que cumples contigo merecen tanto reconocimiento como los que cumples con otros.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP132",
     "nombre": "Acondicionador Canela Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap132.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Texturas que cuentan historias.",
+    "descripcion": "Acondicionador de canela de Magic Hair para complementar el lavado y facilitar el manejo del cabello.",
+    "mensaje": "Hay belleza en aprender a convivir con tus propias imperfecciones.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP133",
     "nombre": "Shampoo Amino Banano Pina Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap133.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una mezcla que renueva.",
+    "descripcion": "Shampoo Amino+ con banano, piña, arroz y aminoácidos, orientado a cuidar el cabello frágil y aportar hidratación.",
+    "mensaje": "Puedes cambiar de rumbo sin renunciar a la esencia de tus sueños.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP134",
     "nombre": "Acondicionador Amino Banano Pina Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap134.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Nutre cada nuevo comienzo.",
+    "descripcion": "Acondicionador Amino+ de banano y piña, complemento de la línea anticaída para cuidar y desenredar el cabello.",
+    "mensaje": "Celebra las veces que elegiste avanzar aun sintiendo miedo.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP135",
     "nombre": "Shampoo Kids Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap135.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Pequeños momentos de cariño.",
+    "descripcion": "Shampoo Kids de Magic Hair, referencia de limpieza capilar infantil; sigue las indicaciones de edad y uso del envase.",
+    "mensaje": "Los gestos de cariño de hoy pueden convertirse en recuerdos para toda la vida.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP136",
     "nombre": "Acondicionador Kids Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap136.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Peinar también puede ser compartir.",
+    "descripcion": "Acondicionador Kids de Magic Hair para complementar el lavado infantil y facilitar el desenredado.",
+    "mensaje": "La paciencia que ofreces puede enseñarle a alguien a confiar en el mundo.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP137",
     "nombre": "Shampoo Crecimiento Cabello Seco Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/cap137.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un refugio para el cabello seco.",
+    "descripcion": "Shampoo Crecimiento para cabello seco de Magic Hair, pensado para combinar limpieza y cuidado de una melena que necesita hidratación.",
+    "mensaje": "Escuchar tus necesidades no es egoísmo, es aprender a vivir contigo.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP194",
@@ -598,11 +658,16 @@
   {
     "id": "SHAMPOO MAGIC HAIR CON CANELA",
     "nombre": "Shampoo Magic Hair Con Canela",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 36500,
     "imagen": "catalogo/imagenes/shampoo-magic-hair-con-canela.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Dale carácter a tu rutina.",
+    "descripcion": "Shampoo con canela de Magic Hair, una alternativa de limpieza capilar dentro de la colección de la marca.",
+    "mensaje": "No dejes que el miedo a equivocarte te quite la oportunidad de descubrir.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP043",
@@ -1692,38 +1757,58 @@
   {
     "id": "CAP138",
     "nombre": "Tratamiento Nocturno Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 46500,
     "imagen": "catalogo/imagenes/cap138.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Renueva tus fuerzas en la calma.",
+    "descripcion": "Tratamiento Nocturno con biotina, zinc, pantenol y Reparage, orientado al cuidado de la fibra capilar debilitada. Sigue el tiempo de aplicación del envase.",
+    "mensaje": "Cuando el mundo se aquieta, recuerda que no tienes que demostrarle nada a nadie.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP139",
     "nombre": "Tratamiento Diurno Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 46500,
     "imagen": "catalogo/imagenes/cap139.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cada día trae una posibilidad.",
+    "descripcion": "Tratamiento Diurno con Capilmax, biotina, colágeno y pantenol, formulado por Magic Hair para complementar rutinas de fortalecimiento y crecimiento.",
+    "mensaje": "Haz de la esperanza una decisión, incluso cuando no tengas certezas.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP140",
     "nombre": "Tratamiento Repolarizador Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 46500,
     "imagen": "catalogo/imagenes/cap140.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Vuelve a sentir la suavidad.",
+    "descripcion": "Tratamiento Repolarizador Boom de Magic Hair, complemento de cuidado intensivo para el cabello maltratado.",
+    "mensaje": "Lo que se ha quebrado puede encontrar una forma diferente de sostenerse.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP141",
     "nombre": "Tratamiento Calendula Magic Hair",
-    "marca": "",
+    "marca": "Magic Hair",
     "precio": 46500,
     "imagen": "catalogo/imagenes/cap141.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Cultiva tu bienestar desde la raíz.",
+    "descripcion": "Tratamiento Pilostrong con caléndula, cola de caballo, biotina y romero, orientado a nutrir y fortalecer el cabello.",
+    "mensaje": "Tu historia merece ser contada también desde las veces que encontraste paz.",
+    "fuente": "https://www.magichairoficial.com.co/",
+    "verificacion": "Catálogo oficial y referencias comerciales consultados; aromas, fórmulas y presentaciones exactas no confirmadas en todas las referencias."
   },
   {
     "id": "CAP019",
