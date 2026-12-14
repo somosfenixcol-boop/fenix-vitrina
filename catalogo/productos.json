@@ -56,11 +56,15 @@
   {
     "id": "CAP091",
     "nombre": "Ampolletas Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 15500,
     "imagen": "catalogo/imagenes/cap091.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un instante dedicado a tu cabello.",
+    "descripcion": "Las ampolletas Milagros son una presentación de tratamiento capilar que puedes incorporar a tu ritual de cuidado según las indicaciones de su envase.",
+    "mensaje": "No subestimes el poder de dedicarte unos minutos en medio de un día difícil.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "CAP_GEL_FIJADOR_GOT2B_GLUED_35G",
@@ -150,11 +154,15 @@
   {
     "id": "CC112",
     "nombre": "Cepillo Anti Enredos Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 27000,
     "imagen": "catalogo/imagenes/cc112.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Desenreda con paciencia, avanza con calma.",
+    "descripcion": "El cepillo antienredos Milagros facilita el desenredado y acompaña el peinado cotidiano, sin necesidad de tirar bruscamente del cabello.",
+    "mensaje": "No todos los nudos de la vida se resuelven con fuerza; algunos necesitan paciencia.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "SKALA_450G",
@@ -1100,11 +1108,15 @@
   {
     "id": "CAP090",
     "nombre": "Acondicionador Arroz Linaza Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 42500,
     "imagen": "catalogo/imagenes/cap090.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Suavidad inspirada en lo natural.",
+    "descripcion": "El acondicionador de arroz y linaza Milagros complementa el lavado y facilita el peinado. Una alternativa para incorporar estos ingredientes a tu rutina capilar.",
+    "mensaje": "Aprende a hablarte con la misma ternura con la que consuelas a quienes amas.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "CAP104",
@@ -1609,11 +1621,15 @@
   {
     "id": "CAP106",
     "nombre": "Mascarilla Multivitaminica Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 47000,
     "imagen": "catalogo/imagenes/cap106.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz del cuidado una prioridad.",
+    "descripcion": "La mascarilla multivitamínica Milagros complementa el lavado con un tratamiento de cuidado capilar. Úsala siguiendo las instrucciones de su presentación.",
+    "mensaje": "Tu bienestar no tiene que esperar a que todas tus obligaciones estén resueltas.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "CAP149",
@@ -1941,11 +1957,15 @@
   {
     "id": "CAP006",
     "nombre": "Shampoo Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 60500,
     "imagen": "catalogo/imagenes/cap006.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Comienza el día renovando tu esencia.",
+    "descripcion": "El shampoo Milagros es un producto de limpieza capilar para retirar las impurezas acumuladas durante el día y preparar el cabello para el acondicionamiento.",
+    "mensaje": "Cada mañana trae una oportunidad distinta, incluso cuando el paisaje parece el mismo.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "CAP015",
@@ -1968,11 +1988,15 @@
   {
     "id": "CAP005",
     "nombre": "Acondicionador Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 63000,
     "imagen": "catalogo/imagenes/cap005.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "La suavidad también es fortaleza.",
+    "descripcion": "El acondicionador Milagros complementa el lavado y facilita el desenredado del cabello, como parte de tu rutina de cuidado.",
+    "mensaje": "No necesitas endurecer tu corazón para aprender a defender tus límites.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "CAP036",
@@ -1995,11 +2019,15 @@
   {
     "id": "CAP004",
     "nombre": "Mascarilla Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 67000,
     "imagen": "catalogo/imagenes/cap004.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Regálate un ritual sin prisas.",
+    "descripcion": "La mascarilla capilar Milagros es un tratamiento complementario al lavado, pensado para dedicar un momento adicional al cuidado del cabello.",
+    "mensaje": "Descansar no te aleja de tus metas; te permite regresar a ellas con nuevas fuerzas.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "CAP108",
@@ -3749,11 +3777,15 @@
   {
     "id": "PES110",
     "nombre": "Suero Pestanas Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 45000,
     "imagen": "catalogo/imagenes/pes110.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Una mirada que nace de la confianza.",
+    "descripcion": "El suero para pestañas Milagros complementa su cuidado cosmético. Aplica únicamente según las instrucciones del fabricante y evita el contacto directo con los ojos.",
+    "mensaje": "Mira hacia adelante sin olvidar la valentía que te trajo hasta aquí.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "FAC015",
@@ -3785,20 +3817,28 @@
   {
     "id": "FAC096",
     "nombre": "Protector Solar Sin Color Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 64500,
     "imagen": "catalogo/imagenes/fac096.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Protege tu piel, celebra tu esencia.",
+    "descripcion": "El protector solar sin color Milagros está pensado para incorporar la protección frente a la radiación solar a tu rutina facial sin añadir pigmento. Consulta el FPS y las instrucciones en el envase.",
+    "mensaje": "Cuidar tu presente es una manera de agradecerle a tu futuro.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "FAC119",
     "nombre": "Protector Solar Con Color Milagros",
-    "marca": "",
+    "marca": "Milagros",
     "precio": 64500,
     "imagen": "catalogo/imagenes/fac119.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Protección con un toque de color.",
+    "descripcion": "El protector solar con color Milagros combina protección solar y pigmento cosmético en un mismo paso de tu rutina facial. Consulta el FPS y el tono de la presentación.",
+    "mensaje": "No necesitas ocultar tu historia para sentir orgullo de la persona que eres.",
+    "verificacion": "Descripción conservadora basada en el nombre del catálogo; fórmula y presentación exactas pendientes de confirmar."
   },
   {
     "id": "FAC004",
