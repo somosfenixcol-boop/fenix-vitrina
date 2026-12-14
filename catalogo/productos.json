@@ -3524,7 +3524,11 @@
     "precio": 9500,
     "imagen": "catalogo/imagenes/maq129.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Color que acompaña tu expresión.",
+    "descripcion": "Rubor compacto Samy para realzar las mejillas y dar un toque de color a tu maquillaje, desde un look discreto hasta uno más expresivo.",
+    "mensaje": "Celebra tu manera de ver el mundo.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, duración y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ005",
@@ -3564,7 +3568,11 @@
     "precio": 11500,
     "imagen": "catalogo/imagenes/maq120.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Define cada detalle de tu mirada.",
+    "descripcion": "Betún de cejas Samy para rellenar y definir las cejas, adaptando la aplicación al estilo que prefieras.",
+    "mensaje": "Haz de tus diferencias tu firma personal.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, duración y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ052",
@@ -3647,7 +3655,11 @@
     "precio": 12500,
     "imagen": "catalogo/imagenes/maq127.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Tu maquillaje, listo para acompañarte.",
+    "descripcion": "Polvo compacto Samy para complementar el sellado del rostro y realizar retoques durante el día.",
+    "mensaje": "Encuentra belleza en tus momentos cotidianos.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, duración y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ069",
@@ -4030,7 +4042,11 @@
     "precio": 22500,
     "imagen": "catalogo/imagenes/maq128.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Maquillaje"
+    "subcategoria": "Maquillaje",
+    "frase": "Matte Touch: un acabado con personalidad.",
+    "descripcion": "Polvo suelto grande Matte Touch Samy para sellar el maquillaje y conseguir un acabado visualmente mate.",
+    "mensaje": "Avanza a tu ritmo, sin perder tu esencia.",
+    "verificacion": "Basado en nombre y marca del catálogo; tonos, ingredientes, duración y beneficios específicos pendientes de verificar."
   },
   {
     "id": "MAQ028",
