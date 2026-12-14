@@ -114,11 +114,15 @@
   {
     "id": "CAP077",
     "nombre": "Termoprotector Ritual Botanico",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 24500,
     "imagen": "catalogo/imagenes/cap077.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Estilo con intención.",
+    "descripcion": "Termoprotector Ritual Botánico para preparar el cabello antes del uso de herramientas térmicas. Aplica según las instrucciones del envase.",
+    "mensaje": "Cuidar tus límites es también cuidar las posibilidades de tu futuro.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP016",
@@ -217,11 +221,15 @@
   {
     "id": "CAP078",
     "nombre": "Mantequilla Capilar Ritual Botanico",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 29500,
     "imagen": "catalogo/imagenes/cap078.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Una pausa para consentir tu cabello.",
+    "descripcion": "Mantequilla capilar Ritual Botánico, tratamiento de textura cremosa para complementar el acondicionamiento y la suavidad del cabello.",
+    "mensaje": "No pospongas tu bienestar hasta que todas tus responsabilidades estén resueltas.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP180",
@@ -860,38 +868,54 @@
   {
     "id": "CAP066",
     "nombre": "Shampoo Cebolla Argan Ritual",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap066.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un nuevo comienzo desde la raíz.",
+    "descripcion": "Shampoo Ritual de cebolla y argán para la limpieza capilar y como complemento de una rutina de cuidado y fortalecimiento.",
+    "mensaje": "Que tus decisiones de hoy nazcan de la esperanza y no de las heridas de ayer.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP068",
     "nombre": "Shampoo Romero Ritual",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap068.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Conecta con tus raíces.",
+    "descripcion": "Shampoo de romero Ritual para limpiar el cabello y acompañar una rutina de cuidado del cuero cabelludo.",
+    "mensaje": "Incluso los caminos inesperados pueden llevarte a descubrir algo valioso.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP070",
     "nombre": "Tratamiento Aguacate Ritual",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap070.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un ritual de suavidad.",
+    "descripcion": "Tratamiento capilar de aguacate Ritual para complementar el acondicionamiento del cabello después del lavado.",
+    "mensaje": "Aprende a ofrecerte comprensión cuando las cosas no salgan como esperabas.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP071",
     "nombre": "Keratina 120Ml Ritual Botanico",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 37000,
     "imagen": "catalogo/imagenes/cap071.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Un cambio a tu propio ritmo.",
+    "descripcion": "Keratina Ritual Botánico en presentación de 120 ml, tratamiento capilar cuyo protocolo de aplicación debe seguirse conforme al etiquetado.",
+    "mensaje": "Los comienzos pequeños también merecen grandes ilusiones.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP161",
@@ -1060,11 +1084,15 @@
   {
     "id": "CAP079",
     "nombre": "Mascarilla Capilar Ritual Botanico",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 39000,
     "imagen": "catalogo/imagenes/cap079.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Regálate un momento de cuidado.",
+    "descripcion": "Mascarilla capilar Ritual Botánico para complementar el lavado con un tratamiento acondicionador.",
+    "mensaje": "Tu bienestar merece un lugar en la agenda, no solamente el tiempo que sobra.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP109",
@@ -2314,11 +2342,15 @@
   {
     "id": "CAP072",
     "nombre": "Keratina 250Ml Ritual Botanico",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 62500,
     "imagen": "catalogo/imagenes/cap072.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Haz del cuidado una elección consciente.",
+    "descripcion": "Keratina Ritual Botánico en presentación de 250 ml. Consulta las instrucciones, advertencias y compatibilidad con tratamientos previos antes de utilizarla.",
+    "mensaje": "La constancia tiene más valor que la perfección de un solo día.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP005",
@@ -2469,11 +2501,15 @@
   {
     "id": "CAP073",
     "nombre": "Keratina 1Litro Ritual Botanico",
-    "marca": "",
+    "marca": "Ritual Botánico",
     "precio": 159500,
     "imagen": "catalogo/imagenes/cap073.webp",
     "categoria": "Cuidado capilar",
-    "subcategoria": "Capilar"
+    "subcategoria": "Capilar",
+    "frase": "Transforma tu rutina con propósito.",
+    "descripcion": "Keratina Ritual Botánico en presentación de un litro. Utiliza únicamente conforme al protocolo y las precauciones indicadas por el fabricante.",
+    "mensaje": "Construye una vida en la que también tengas espacio para sentir orgullo de ti.",
+    "verificacion": "Descripción basada en la referencia del catálogo FÉNIX; ingredientes, beneficios específicos y protocolo del fabricante pendientes de verificación."
   },
   {
     "id": "CAP008",
