@@ -4531,20 +4531,28 @@
   {
     "id": "FAC001_BRUMA_PENKALOE",
     "nombre": "Bruma Penkaloe",
-    "marca": "",
+    "marca": "Penkaloe",
     "precio": 53500,
     "imagen": "catalogo/imagenes/fac001-bruma-penkaloe.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Una pausa de frescura para tu rostro.",
+    "descripcion": "Bruma facial Penkaloe, una presentación en bruma para complementar tu rutina de cuidado facial con un toque ligero de frescura.",
+    "mensaje": "Regálate momentos de calma incluso cuando el día vaya deprisa.",
+    "verificacion": "Descripción basada en el nombre y categoría facial del catálogo FÉNIX; composición, tipo de piel recomendado, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "FAC002_GEL_PENKALOE",
     "nombre": "Gel Penkaloe",
-    "marca": "",
+    "marca": "Penkaloe",
     "precio": 53500,
     "imagen": "catalogo/imagenes/fac002-gel-penkaloe.webp",
     "categoria": "Maquillaje",
-    "subcategoria": "Facial"
+    "subcategoria": "Facial",
+    "frase": "Cuida tu piel a tu propio ritmo.",
+    "descripcion": "Gel facial Penkaloe, una alternativa de textura en gel para incorporar a tu rutina de cuidado de la piel siguiendo las indicaciones del envase.",
+    "mensaje": "Tu belleza no tiene que responder a las expectativas de nadie.",
+    "verificacion": "Descripción basada en el nombre y categoría facial del catálogo FÉNIX; composición, tipo de piel recomendado, instrucciones y beneficios específicos pendientes de verificar con el fabricante."
   },
   {
     "id": "FAC096",
