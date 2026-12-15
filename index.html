@@ -721,6 +721,12 @@ body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);mar
 #fenixPanel .fenix-quote-stage{color:#efd29a;font-weight:600;font-size:12px}
 #fenixPanel .fenix-quote-summary{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:12px;line-height:1.7;border:1px solid #b59772;border-radius:8px;padding:12px}
 #fenixPanel #fenixSolicitudTexto{font-size:16px;line-height:1.5}
+</style><style id="fenix-premium-nav">
+.site-header .main-nav a,.site-header .main-nav summary{line-height:1.4}
+.site-header .fenix-nav-dropdown{border-radius:8px;border:1px solid #b59772;box-shadow:0 12px 28px #0005}
+.site-header .fenix-nav-dropdown a{padding:10px 14px}
+.site-header .header-actions button:focus-visible,.site-header .menu-toggle:focus-visible{outline:2px solid #efd29a;outline-offset:2px}
+@media(max-width:760px){.site-header .main-nav.open{max-height:calc(100dvh - 85px);overflow-y:auto;overscroll-behavior:contain}.site-header .main-nav a,.site-header .main-nav summary{min-height:44px;display:flex;align-items:center}.site-header .fenix-nav-dropdown{box-shadow:none}}
 </style></head>
 <body>
 <a class="fenix-skip" href="#fenixMain">Saltar al contenido principal</a>
@@ -731,7 +737,7 @@ body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);mar
 </div>
 
   <header class="site-header">
- <a class="logo" href="#inicio" aria-label="FÉNIX, inicio"><span class="logo-mark">♧</span><span><span class="logo-name">FÉNIX</span><span class="logo-tagline" style="display:block">RENACE A TU MANERA</span></span></a>
+ <a class="logo" href="./index.html#inicio" aria-label="FÉNIX, inicio"><span class="logo-mark">♧</span><span><span class="logo-name">FÉNIX</span><span class="logo-tagline" style="display:block">RENACE A TU MANERA</span></span></a>
 <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
   <a href="./index.html#inicio">Inicio</a>
   <details class="fenix-nav-categories"><summary>Categorías</summary><div class="fenix-nav-dropdown"><a href="./index.html?categoria=manillas">Manillas artesanales</a><a href="./index.html?categoria=accesorios">Accesorios</a><a href="./index.html?categoria=maquillaje">Maquillaje</a><a href="./index.html?categoria=capilar">Cuidado capilar</a><a href="./index.html?categoria=facial">Cuidado facial</a><a href="./index.html?categoria=corporal">Cuidado corporal</a><a href="./index.html?categoria=perfumeria">Perfumería</a><a href="./index.html?categoria=herramientas">Herramientas de belleza</a><a href="./index.html?categoria=kits">Kits y regalos</a><a href="./index.html#categorias">Ver todas las categorías</a></div></details>
@@ -759,7 +765,7 @@ body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);mar
 <span id="cartCount">0</span>
 </button>
 </div>
- <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+ <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-label="Abrir menú" aria-expanded="false">☰</button>
 </header>
 <main id="fenixMain" tabindex="-1">
 <section class="hero" id="inicio"><div class="hero-content"><p class="kicker">Más que productos</p><h1>Tu esencia.<br>Tu historia.<br><em>Tu renacer.</em></h1><p class="hero-description">Detalles que conectan contigo. Descubre joyería, accesorios, maquillaje y cuidado capilar elegidos para expresar tu estilo.</p><div class="button-row"><a class="button button-primary" href="#categorias">Descubrir 
@@ -912,12 +918,14 @@ menuToggle.addEventListener('click',function(){
  const open=mainNav.classList.toggle('open');
  menuToggle.setAttribute('aria-expanded',String(open));
  menuToggle.textContent=open?'×':'☰';
+ menuToggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
 });
 mainNav.querySelectorAll('a').forEach(function(link){
  link.addEventListener('click',function(){
   mainNav.classList.remove('open');
   menuToggle.setAttribute('aria-expanded','false');
   menuToggle.textContent='☰';
+  menuToggle.setAttribute('aria-label','Abrir menú');
  });
 });
   
@@ -2157,5 +2165,12 @@ if(typeof FENIX_CHECKOUT_HABILITADO!=="undefined" && FENIX_CHECKOUT_HABILITADO){
 </script>
 
 <div id="fenixCartNotice" role="status" aria-live="polite"></div>
-</body>
+<script>
+document.addEventListener("keydown",event=>{
+ if(event.key!=="Escape"||document.getElementById("fenixPanel")||document.querySelector("dialog[open]"))return;
+ const nav=document.getElementById("mainNav"),toggle=document.getElementById("menuToggle"),details=nav.querySelector("details[open]");
+ if(details){details.open=false;details.querySelector("summary").focus();return;}
+ if(nav.classList.contains("open")){toggle.click();toggle.focus();}
+});
+</script></body>
 </html>
