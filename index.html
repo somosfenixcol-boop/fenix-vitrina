@@ -745,6 +745,16 @@ body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);mar
 .fenix-footer .footer-links a:focus-visible{outline:2px solid #efd29a;outline-offset:3px}
 .fenix-footer .footer-bottom{line-height:1.7;padding-bottom:20px}
 @media(max-width:600px){.fenix-footer .footer-links{grid-template-columns:1fr;text-align:left;gap:16px}.fenix-footer .footer-links a{min-height:44px;margin:0;display:flex;align-items:center}}
+</style><style id="fenix-premium-interactions">
+#productosFenix .add-to-cart:not(:disabled):active,#fenixPanel .cart-primary:not(:disabled):active,.header-actions button:active{filter:brightness(.9)}
+#productosFenix .fenix-favorite[aria-pressed="true"],.ficha-fav[aria-pressed="true"]{border-color:#d7b16f}
+@media(prefers-reduced-motion:no-preference){
+.button,.add-to-cart,.cart-primary,.fenix-favorite,.ficha-fav,.header-actions button{transition:background-color .18s ease,color .18s ease,border-color .18s ease,filter .18s ease}
+#fenixPanel .fenix-panel-content{animation:fenixPanelReveal .18s ease-out}
+@keyframes fenixPanelReveal{from{opacity:.65;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(hover:hover){.fenix-cart-link:hover,.footer-links a:hover{text-decoration:underline;text-underline-offset:4px}#productosFenix .add-to-cart:not(:disabled):hover,#fenixPanel .cart-primary:not(:disabled):hover{filter:brightness(1.12)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.button,.product-card,.fenix-product,.fenix-favorite,.ficha-fav,.fenix-panel-content,#fenixCartNotice{animation:none!important;transition:none!important;transform:none!important}}
 </style></head>
 <body>
 <a class="fenix-skip" href="#fenixMain">Saltar al contenido principal</a>
