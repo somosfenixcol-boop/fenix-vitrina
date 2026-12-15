@@ -688,6 +688,21 @@ body.fenix-catalog-page #productosFenix .fenix-product h3{font-size:clamp(16px,1
 #productosFenix .fenix-favorite[aria-pressed="true"]{background:#38281b;color:#efd29a}
 #productosFenix .add-to-cart:disabled{background:#ded2c1;color:#514234;cursor:not-allowed;opacity:1}
 @media(max-width:600px){body.fenix-catalog-page #productosFenix .fenix-product-info{padding:12px 10px;gap:6px}#productosFenix .add-to-cart{font-size:11px;letter-spacing:0}}
+</style><style id="fenix-premium-detail">
+body.fenix-detail-page .ficha-layout{gap:clamp(20px,4vw,48px);align-items:start}
+body.fenix-detail-page .ficha-photo{background:#f5ead9;border-radius:12px}
+body.fenix-detail-page .ficha-photo img{aspect-ratio:1;object-fit:contain}
+body.fenix-detail-page .ficha-info{line-height:1.75;min-width:0}
+body.fenix-detail-page .ficha-info h1{font-size:clamp(28px,4vw,46px);line-height:1.15;margin:8px 0 16px}
+body.fenix-detail-page .ficha-price{font-size:clamp(25px,3vw,34px);color:#efd29a}
+body.fenix-detail-page .ficha-qty input{font-size:16px;min-height:44px;text-align:center}
+body.fenix-detail-page .ficha-info .add-to-cart,body.fenix-detail-page .ficha-fav{min-height:44px;border-radius:6px;font-family:var(--fenix-body)}
+body.fenix-detail-page .ficha-mensaje{padding:22px;border:1px solid #b59772;border-radius:10px;margin-top:24px}
+body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);margin-top:36px}
+#fichaDialog{max-width: min(92vw,850px);max-height:90vh;border:1px solid #b59772;border-radius:12px;background:#100d0a;color:#f5ead9}
+#fichaDialog img{display:block;max-height:76vh;object-fit:contain;margin:auto}
+#fichaDialog::backdrop{background:#000b}
+#fichaCerrar{min-width:44px;min-height:44px}
 </style></head>
 <body>
 <a class="fenix-skip" href="#fenixMain">Saltar al contenido principal</a>
@@ -1178,12 +1193,12 @@ function mostrarFichaFenix(){
  document.title=p.nombre+" | FÉNIX";
  const desc=document.querySelector('meta[name="description"]');
  if(desc)desc.content=String(p.descripcion||p.nombre).slice(0,160);
- const canonical=document.createElement("link");canonical.rel="canonical";canonical.href=new URL(url(p),location.href).href;document.head.appendChild(canonical);
+ const canonical=document.querySelector('link[rel="canonical"]')||document.createElement("link");canonical.rel="canonical";canonical.href=new URL(url(p),location.href).href;if(!canonical.isConnected)document.head.appendChild(canonical);
  document.getElementById("fenixCatalogTitle").textContent=nombresCatalogo[categoriaVisible(p)];
  const back=document.querySelector("#fenixCatalogHeading a");if(back)back.href="?categoria="+encodeURIComponent(categoriaVisible(p));
  const related=recomendacionesFenix(p,catalogoFenix);
- el.innerHTML=`<div class="ficha-layout"><div><button class="ficha-photo" id="fichaZoom" aria-label="Ampliar fotografía"><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></button><p class="ficha-hint">Pulsa la imagen para ampliarla</p></div><div class="ficha-info"><p class="kicker">${e(p.subcategoria)}</p><h1>${e(p.nombre)}</h1>${p.marca?'<p>'+e(p.marca)+'</p>':''}<p class="ficha-price">${money(p.precio)}</p><p class="fenix-inventory">${etiquetaInventario(p)}</p>${p.frase?'<p class="ficha-frase">'+e(p.frase)+'</p>':''}${p.descripcion?'<p>'+e(p.descripcion)+'</p>':''}<label for="fichaCantidad">Cantidad</label><div class="ficha-qty"><button id="fichaMenos" type="button" aria-label="Reducir cantidad">−</button><input id="fichaCantidad" type="number" min="1" max="99" value="1"><button id="fichaMas" type="button" aria-label="Aumentar cantidad">+</button></div><button class="add-to-cart" data-ficha="1" data-product-id="${e(p.id)}" ${estadoInventario(p)==="agotado"?"disabled":""}>${textoCompra(p)}</button><button id="fichaFav" class="ficha-fav" type="button"></button>${p.mensaje?'<div class="ficha-mensaje"><p>“'+e(p.mensaje)+'”</p><strong>F É N I X</strong><small>Renace a tu manera.</small></div>':''}</div></div><dialog id="fichaDialog"><button id="fichaCerrar" aria-label="Cerrar fotografía">×</button><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></dialog>${related.map(g=>'<section><h2 class="ficha-related-title">'+e(g.title)+'</h2><div class="ficha-related">'+g.items.map(x=>'<a class="ficha-link" href="'+url(x)+'"><img loading="lazy" decoding="async" src="'+e(x.imagen)+'" alt="'+e(x.nombre)+'"><h3>'+e(x.nombre)+'</h3><p>'+money(x.precio)+'</p></a>').join("")+'</div></section>').join("")}`;
- const q=document.getElementById("fichaCantidad");document.getElementById("fichaMenos").onclick=()=>q.value=Math.max(1,(Number(q.value)||1)-1);document.getElementById("fichaMas").onclick=()=>q.value=Math.min(Math.max(1,limiteCarrito(p)),(Number(q.value)||1)+1);
+ el.innerHTML=`<div class="ficha-layout"><div><button class="ficha-photo" id="fichaZoom" aria-label="Ampliar fotografía"><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></button><p class="ficha-hint">Pulsa la imagen para ampliarla</p></div><div class="ficha-info"><p class="kicker">${e(p.subcategoria)}</p><h1>${e(p.nombre)}</h1>${p.marca?'<p>'+e(p.marca)+'</p>':''}<p class="ficha-price">${money(p.precio)}</p><p class="fenix-inventory">${etiquetaInventario(p)}</p>${p.frase?'<p class="ficha-frase">'+e(p.frase)+'</p>':''}${p.descripcion?'<p>'+e(p.descripcion)+'</p>':''}<label for="fichaCantidad">Cantidad</label><div class="ficha-qty"><button id="fichaMenos" type="button" aria-label="Reducir cantidad">−</button><input id="fichaCantidad" type="number" min="1" max="${Math.max(1,limiteCarrito(p))}" value="1" inputmode="numeric"><button id="fichaMas" type="button" aria-label="Aumentar cantidad">+</button></div><button class="add-to-cart" data-ficha="1" data-product-id="${e(p.id)}" ${estadoInventario(p)==="agotado"?"disabled":""}>${textoCompra(p)}</button><button id="fichaFav" class="ficha-fav" type="button"></button>${p.mensaje?'<div class="ficha-mensaje"><p>“'+e(p.mensaje)+'”</p><strong>F É N I X</strong><small>Renace a tu manera.</small></div>':''}</div></div><dialog id="fichaDialog" aria-label="Fotografía ampliada"><button id="fichaCerrar" type="button" aria-label="Cerrar fotografía">×</button><img src="${e(p.imagen)}" alt="${e(p.nombre)}"></dialog>${related.map(g=>'<section><h2 class="ficha-related-title">'+e(g.title)+'</h2><div class="ficha-related">'+g.items.map(x=>'<a class="ficha-link" href="'+url(x)+'"><img loading="lazy" decoding="async" src="'+e(x.imagen)+'" alt="'+e(x.nombre)+'"><h3>'+e(x.nombre)+'</h3><p>'+money(x.precio)+'</p></a>').join("")+'</div></section>').join("")}`;
+ const q=document.getElementById("fichaCantidad");q.addEventListener("change",()=>{q.value=Math.max(1,Math.min(Math.max(1,limiteCarrito(p)),Math.floor(Number(q.value)||1)));});document.getElementById("fichaMenos").onclick=()=>q.value=Math.max(1,(Number(q.value)||1)-1);document.getElementById("fichaMas").onclick=()=>q.value=Math.min(Math.max(1,limiteCarrito(p)),(Number(q.value)||1)+1);
  const d=document.getElementById("fichaDialog");document.getElementById("fichaZoom").onclick=()=>d.showModal();document.getElementById("fichaCerrar").onclick=()=>d.close();d.onclick=ev=>{if(ev.target===d)d.close()};
  const f=document.getElementById("fichaFav");f.dataset.favoriteId=p.id;refreshFavoriteButtons();
 }
