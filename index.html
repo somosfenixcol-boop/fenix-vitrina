@@ -647,6 +647,17 @@ body.fenix-detail-page #fenixCatalogFilters{display:none!important}
 #fenixSubnav{overflow-x:auto;max-width:100%}
 }
 @media(max-width:360px){body.fenix-catalog-page:not(.fenix-detail-page) #productosFenix{grid-template-columns:minmax(0,1fr)!important}body.fenix-catalog-page #fenixCatalogFilters{grid-template-columns:minmax(0,1fr)}}
+</style><style id="fenix-premium-system">
+:root{--fenix-radius:10px;--fenix-heading:'Bodoni Moda',Georgia,serif;--fenix-body:Montserrat,Arial,sans-serif;--fenix-card-shadow:0 6px 22px rgba(0,0,0,.16);--fenix-action:#38281b;--fenix-muted:#71583e}
+#productosFenix .fenix-product h3,.ficha-info h1,.fenix-club h2,.fenix-campanas h2,.club-ideas h3,.campanas-grid h3,#fenixPanelTitle{font-family:var(--fenix-heading)!important;font-weight:500}
+.product-card,#productosFenix .fenix-product,.club-ideas article,.campanas-grid a,.ficha-photo{border-radius:var(--fenix-radius);box-shadow:var(--fenix-card-shadow)}
+.button,.cart-primary,#productosFenix .add-to-cart,.fenix-load-more{font-family:var(--fenix-body);font-weight:600;letter-spacing:.045em;border-radius:6px;min-height:44px}
+#productosFenix .add-to-cart{background:var(--fenix-action);color:var(--marfil)}
+#productosFenix .product-price,.ficha-price{font-variant-numeric:tabular-nums;font-weight:600}
+#productosFenix .fenix-product-info{line-height:1.55}
+#fenixCatalogFilters input,#fenixCatalogFilters select,#fenixPanel input:not([type=checkbox]):not([type=radio]),#fenixPanel select,#fenixPanel textarea{border-radius:6px;font-family:var(--fenix-body)}
+#fenixPanelTitle{line-height:1.2}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#productosFenix .fenix-product{transition:box-shadow .18s ease}#productosFenix .fenix-product:hover{box-shadow:0 8px 24px #0004}}
 </style></head>
 <body>
 <a class="fenix-skip" href="#fenixMain">Saltar al contenido principal</a>
