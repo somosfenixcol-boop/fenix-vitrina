@@ -703,6 +703,24 @@ body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);mar
 #fichaDialog img{display:block;max-height:76vh;object-fit:contain;margin:auto}
 #fichaDialog::backdrop{background:#000b}
 #fichaCerrar{min-width:44px;min-height:44px}
+</style><style id="fenix-premium-cart">
+#fenixPanel .cart-step{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;list-style-position:inside;padding:0;margin:0 0 18px;font-size:11px}
+#fenixPanel .cart-step li{padding:10px 5px;border-bottom:2px solid #b59772;text-align:center}
+#fenixPanel .fenix-cart-row{border:1px solid #b5977266;border-radius:10px;padding:14px;margin:10px 0}
+#fenixPanel .fenix-cart-product{display:flex;gap:12px;align-items:center}
+#fenixPanel .fenix-cart-product img{width:76px;height:76px;object-fit:contain;background:#f5ead9;border-radius:6px;flex-shrink:0}
+#fenixPanel .fenix-cart-product span{min-width:0;overflow-wrap:anywhere}
+#fenixPanel .fenix-cart-product small{display:block;margin-top:4px}
+#fenixPanel .fenix-cart-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+#fenixPanel .fenix-cart-controls button{min-width:44px;min-height:44px}
+#fenixPanel .fenix-cart-controls strong{margin-left:auto;font-variant-numeric:tabular-nums}
+#fenixPanel [data-cart-action="remove"]{min-height:44px;font-size:12px}
+#fenixPanel .cart-total{border:1px solid #b59772;border-radius:10px;padding:16px;margin-top:20px}
+#fenixPanel .cart-total>p:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+#fenixPanel .fenix-entrega{min-width:0}
+#fenixPanel .fenix-quote-stage{color:#efd29a;font-weight:600;font-size:12px}
+#fenixPanel .fenix-quote-summary{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:12px;line-height:1.7;border:1px solid #b59772;border-radius:8px;padding:12px}
+#fenixPanel #fenixSolicitudTexto{font-size:16px;line-height:1.5}
 </style></head>
 <body>
 <a class="fenix-skip" href="#fenixMain">Saltar al contenido principal</a>
@@ -1332,7 +1350,7 @@ function abrirSolicitudFenix(){
  const money=n=>"$"+n.toLocaleString("es-CO");
  const lines=rows.map(({item,p})=>p.id+" · "+p.nombre+" × "+item.quantity+" — "+money(p.precio*item.quantity));
  const summary=[...lines,"Subtotal: "+money(subtotal),"Envío: "+(envio.envio===0?"$0":"Por cotizar"),"Total: "+(envio.total===null?"Por confirmar":money(envio.total))].join("\n");
- showPanel("Solicitar cotización",'<form id="fenixSolicitud" class="fenix-entrega"><p>Entrega: '+e(modalidadesFenix[entrega.modalidad])+'</p><label>Nombre completo<input name="nombre" required maxlength="120" autocomplete="name"></label><label>Celular / WhatsApp<input name="celular" type="tel" required maxlength="30" autocomplete="tel"></label><label>Correo electrónico<input name="correo" type="email" required maxlength="150" autocomplete="email"></label>'+(entrega.modalidad==="recogida"?"":'<label>Municipio<input name="municipio" required maxlength="100" value="'+e(entrega.municipio)+'"></label><label>Departamento<input name="departamento" required maxlength="100" value="'+e(entrega.departamento)+'"></label><label>Dirección<input name="direccion" required maxlength="200"></label><label>Barrio<input name="barrio" maxlength="100"></label>')+'<label>Observaciones<textarea name="observaciones" maxlength="500"></textarea></label><pre style="white-space:pre-wrap">'+e(summary)+'</pre><label><input type="checkbox" required name="consentimiento" style="width:auto"> Autorizo el tratamiento de datos para gestionar esta solicitud según la <a href="privacidad.html" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</label><p>No se realizará ningún cobro. Tus datos se preparan en esta ventana y solo se envían cuando compartes la solicitud por WhatsApp. Evita incluir datos sensibles en observaciones.</p><button class="cart-primary" type="submit">Preparar solicitud</button><button type="button" id="fenixVolverCarrito">Volver al carrito</button></form>');
+ showPanel("Solicitar cotización",'<form id="fenixSolicitud" class="fenix-entrega"><p class="fenix-quote-stage">Paso 3 de 3 · Solicitud de cotización</p><p>Entrega: '+e(modalidadesFenix[entrega.modalidad])+'</p><label>Nombre completo<input name="nombre" required maxlength="120" autocomplete="name"></label><label>Celular / WhatsApp<input name="celular" type="tel" required maxlength="30" autocomplete="tel"></label><label>Correo electrónico<input name="correo" type="email" required maxlength="150" autocomplete="email"></label>'+(entrega.modalidad==="recogida"?"":'<label>Municipio<input name="municipio" required maxlength="100" value="'+e(entrega.municipio)+'"></label><label>Departamento<input name="departamento" required maxlength="100" value="'+e(entrega.departamento)+'"></label><label>Dirección<input name="direccion" required maxlength="200"></label><label>Barrio<input name="barrio" maxlength="100"></label>')+'<label>Observaciones<textarea name="observaciones" maxlength="500"></textarea></label><pre class="fenix-quote-summary">'+e(summary)+'</pre><label><input type="checkbox" required name="consentimiento" style="width:auto"> Autorizo el tratamiento de datos para gestionar esta solicitud según la <a href="privacidad.html" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</label><p>No se realizará ningún cobro. Tus datos se preparan en esta ventana y solo se envían cuando compartes la solicitud por WhatsApp. Evita incluir datos sensibles en observaciones.</p><button class="cart-primary" type="submit">Preparar solicitud</button><button type="button" id="fenixVolverCarrito">Volver al carrito</button></form>');
  document.getElementById("fenixVolverCarrito").onclick=abrirCarrito;
  document.getElementById("fenixSolicitud").addEventListener("submit",event=>{
  event.preventDefault();
@@ -1353,7 +1371,7 @@ function renderCarrito(panel){
  const {rows,subtotal,units}=resumenCarrito(cart,catalogoFenix);
  if(!rows.length){body.innerHTML='<p>Tu carrito está vacío.</p><a class="fenix-cart-link" href="./index.html#categorias">Seguir explorando →</a>';return;}
  const invalid=rows.some(({item,p})=>!p||item.quantity<1||item.quantity>limiteCarrito(p));
- body.innerHTML='<p class="cart-step">1. Tu selección · 2. Entrega · 3. Solicitud</p><p role="status">'+units+' unidades · '+rows.length+' referencias</p>'+rows.map(({item,p})=>{
+ body.innerHTML='<ol class="cart-step"><li>Tu selección</li><li>Entrega</li><li>Solicitud</li></ol><p role="status">'+units+' unidades · '+rows.length+' referencias</p>'+rows.map(({item,p})=>{
  const id=e(item.id),remove='<button type="button" data-cart-id="'+id+'" data-cart-action="remove">Eliminar</button>';
  if(!p)return '<article class="fenix-cart-row"><p>'+e(item.name||item.id)+' — no disponible en el catálogo</p>'+remove+'</article>';
  const limit=limiteCarrito(p),url="./index.html?categoria="+encodeURIComponent(categoriaVisible(p))+"&amp;producto="+encodeURIComponent(p.id);
