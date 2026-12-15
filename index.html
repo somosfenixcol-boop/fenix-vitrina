@@ -5,6 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#100d0a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="FÉNIX">
+<meta property="og:title" content="FÉNIX | Belleza, accesorios y detalles">
+<meta property="og:description" content="Descubre maquillaje, cuidado capilar y accesorios. Elige tus favoritos y solicita tu cotización.">
+<meta property="og:url" content="https://somosfenixcol-boop.github.io/fenix-vitrina/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FÉNIX","url":"https://somosfenixcol-boop.github.io/fenix-vitrina/","sameAs":["https://www.instagram.com/somosfenix.co/"]}</script>
 <title>FÉNIX | Tienda online de accesorios, belleza y detalles</title>
 <meta name="description" content="Descubre FÉNIX: manillas hechas a mano, accesorios, maquillaje y cuidado capilar. Encuentra detalles especiales para expresar tu estilo. Renace a tu manera.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1092,6 +1099,9 @@ function mostrarFichaFenix(){
  const e=escapeFenix, url=x=>"?categoria="+encodeURIComponent(x.categoria)+"&producto="+encodeURIComponent(x.id);
  const money=x=>x.toLocaleString("es-CO",{style:"currency",currency:"COP",maximumFractionDigits:0});
  document.title=p.nombre+" | FÉNIX";
+ const desc=document.querySelector('meta[name="description"]');
+ if(desc)desc.content=String(p.descripcion||p.nombre).slice(0,160);
+ const canonical=document.createElement("link");canonical.rel="canonical";canonical.href=new URL(url(p),location.href).href;document.head.appendChild(canonical);
  document.getElementById("fenixCatalogTitle").textContent=nombresCatalogo[categoriaVisible(p)];
  const back=document.querySelector("#fenixCatalogHeading a");if(back)back.href="?categoria="+encodeURIComponent(categoriaVisible(p));
  const related=recomendacionesFenix(p,catalogoFenix);
