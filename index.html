@@ -736,6 +736,15 @@ body.fenix-detail-page .ficha-related-title{font-family:var(--fenix-heading);mar
 #fenixPanel button:focus-visible,#fenixPanel a:focus-visible{outline:2px solid #efd29a;outline-offset:3px}
 #fenixCartNotice{background:#241a12;color:#f5ead9;border:1px solid #b59772;border-radius:8px;box-shadow:0 6px 24px #0005;max-width:calc(100vw - 24px);overflow-wrap:anywhere}
 @media(max-width:600px){#fenixPanel .fenix-panel-content{max-height:100dvh;padding-bottom:max(24px,env(safe-area-inset-bottom))}}
+</style><style id="fenix-premium-footer">
+.fenix-footer{background:#100d0a;color:#f5ead9;border-top:1px solid #b59772;padding:clamp(30px,5vw,60px) 6% 24px}
+.fenix-footer .footer-brand h2{font-family:var(--fenix-heading);font-size:38px;letter-spacing:7px}
+.fenix-footer .footer-links{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1000px;gap:28px}
+.fenix-footer .footer-links h3{font-weight:600;line-height:1.5}
+.fenix-footer .footer-links a{line-height:1.6;overflow-wrap:anywhere;padding:4px 0}
+.fenix-footer .footer-links a:focus-visible{outline:2px solid #efd29a;outline-offset:3px}
+.fenix-footer .footer-bottom{line-height:1.7;padding-bottom:20px}
+@media(max-width:600px){.fenix-footer .footer-links{grid-template-columns:1fr;text-align:left;gap:16px}.fenix-footer .footer-links a{min-height:44px;margin:0;display:flex;align-items:center}}
 </style></head>
 <body>
 <a class="fenix-skip" href="#fenixMain">Saltar al contenido principal</a>
@@ -904,7 +913,7 @@ src="PERSONALIDAD%20DE%20LA%20MARCA.png"
 </section>
   <section class="contact-section" id="contacto"><div class="section-heading"><p class="kicker">Estamos aquí para ayudarte</p><h2>Encuentra tu próximo favorito</h2><p class="section-subtitle">¿Buscas un diseño especial o quieres conocer nuestros productos?<br>Escríbenos y te ayudaremos a encontrar una opción para ti.</p><div class="button-row"><a class="button button-primary" href="https://wa.me/message/FNSRH6O3RMZLD1" target="_blank" rel="noopener noreferrer">◉&nbsp; Escribir por WhatsApp →</a><a class="button button-outline" href="https://www.instagram.com/somosfenix.co/" target="_blank" rel="noopener noreferrer">◎&nbsp; Instagram FÉNIX</a></div></div></section>
 </main>
-<footer class="site-footer"><a class="logo" href="#inicio"><span><span class="logo-name">FÉNIX</span></span></a><p class="footer-location">Renace a tu manera · Itagüí, Antioquia, Colombia</p><p class="copyright">© 2026 FÉNIX. Todos los derechos reservados.</p></footer>
+
 <a
   class="whatsapp-float"
   href="https://wa.me/message/FNSRH6O3RMZLD1"
@@ -2077,12 +2086,13 @@ if (clearFiltersButton) clearFiltersButton.addEventListener('click', () => {
 <footer class="fenix-footer">
 
   <div class="footer-brand">
-    <h2>FÉNIX</h2>
+    <h2><a href="./index.html#inicio">FÉNIX</a></h2>
     <p>Renace a tu manera</p>
     <span>Belleza, accesorios y detalles con intención.</span>
   </div>
 
   <div class="footer-links">
+    <div><h3>EXPLORA FÉNIX</h3><a href="./index.html#categorias">Nuestras categorías</a><a href="./index.html#productos">Productos destacados</a><a href="nuestra-historia.html">Nuestra historia</a><a href="./index.html#esencia">Nuestra esencia</a></div>
     <div>
       <h3>ATENCIÓN</h3>
       <a href="./index.html#club-fenix">Club FÉNIX</a>
@@ -2093,7 +2103,7 @@ if (clearFiltersButton) clearFiltersButton.addEventListener('click', () => {
 
     <div>
       <h3>INFORMACIÓN LEGAL</h3>
-      <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
+      <a href="./index.html#preguntas-frecuentes">Preguntas frecuentes</a>
       <a href="privacidad.html">Política de privacidad</a>
       <a href="envios.html">Política de envíos</a>
       <a href="cambios-y-devoluciones.html">Cambios, garantías y devoluciones</a>
@@ -2102,7 +2112,7 @@ if (clearFiltersButton) clearFiltersButton.addEventListener('click', () => {
 
   <div class="footer-bottom">
     <p>© 2026 FÉNIX. Todos los derechos reservados.</p>
-    <span>RENACE A TU MANERA</span>
+    <span>Itagüí, Antioquia, Colombia · RENACE A TU MANERA</span>
   </div>
 
 </footer>
