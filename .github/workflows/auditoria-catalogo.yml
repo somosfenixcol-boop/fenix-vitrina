@@ -1,0 +1,43 @@
+name: Auditoría del catálogo FÉNIX
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'catalogo/**'
+      - 'index.html'
+      - 'sitemap.xml'
+      - '.github/workflows/auditoria-catalogo.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar archivos y referencias
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, collections, xml.etree.ElementTree as ET
+          root = pathlib.Path.cwd()
+          products = json.loads((root/'catalogo/productos.json').read_text())
+          errors = []
+          ids = collections.Counter(p['id'] for p in products)
+          for p in products:
+              path = root / p['imagen']
+              if not path.is_file() or path.stat().st_size == 0:
+                  errors.append(f"Imagen faltante o vacía: {p['id']} {p['imagen']}")
+              if ids[p['id']] != 1:
+                  errors.append(f"ID duplicado: {p['id']}")
+              if type(p['precio']) is not int or p['precio'] <= 0:
+                  errors.append(f"Precio inválido: {p['id']}")
+          for name in ['index.html','nuestra-historia.html','privacidad.html','envios.html','cambios-y-devoluciones.html','robots.txt']:
+              if not (root/name).is_file():
+                  errors.append(f"Archivo faltante: {name}")
+          ET.parse(root/'sitemap.xml')
+          print(f"Productos revisados: {len(products)}")
+          print(f"Errores: {len(errors)}")
+          for error in errors:
+              print(error)
+          if errors:
+              raise SystemExit(1)
+          PY
